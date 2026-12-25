@@ -1,5 +1,6 @@
 import { describe, expect, test as it } from "bun:test";
 import { validate } from "../scripts/validate.ts";
+import { pack, unpack } from "../server/pack.ts";
 import { at, translate } from "../shared/content.ts";
 import {
   action,
@@ -124,4 +125,16 @@ describe("wire validation", () => {
     expect(roomPattern.test("12345678")).toBe(false);
     expect(roomPattern.test("ABCD2345")).toBe(true);
   });
+});
+
+it("lazy Worker data decoding preserves every sample, symbol and attribution", () => {
+  const packed = pack(db.entries);
+  const result = unpack(packed.manifest, packed.body);
+  expect(result.length).toBe(db.entries.length);
+  for (const [id, language] of result.entries()) {
+    const original = at(db.entries, id);
+    expect(language.samples).toEqual(original.samples);
+    expect(language.source).toEqual(original.source);
+    expect(language.id).toBe(original.id);
+  }
 });

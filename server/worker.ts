@@ -1,7 +1,8 @@
 // biome-ignore lint/correctness/noUnresolvedImports: This built-in module is supplied by workerd.
 import { DurableObject } from "cloudflare:workers";
 import raw from "../generated/deck.txt";
-import { at, isRecord, type Language } from "../shared/content.ts";
+import manifest from "../generated/manifest.txt";
+import { at, isRecord } from "../shared/content.ts";
 import { action, type Message, roomPattern } from "../shared/game.ts";
 import {
   act,
@@ -14,6 +15,7 @@ import {
   tick,
   view,
 } from "./engine.ts";
+import { unpack } from "./pack.ts";
 
 interface Env {
   ROOMS: DurableObjectNamespace<Room>;
@@ -33,7 +35,7 @@ const stateKey = "game-v1";
 let catalogCache: Catalog | undefined;
 function data(): Catalog {
   if (!catalogCache) {
-    const languages: Language[] = JSON.parse(raw);
+    const languages = unpack(manifest, raw);
     catalogCache = catalog(languages);
   }
   return catalogCache;
