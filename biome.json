@@ -98,7 +98,8 @@
       "linter": {
         "rules": {
           "correctness": {
-            "noNodejsModules": "off"
+            "noNodejsModules": "off",
+            "useQwikValidLexicalScope": "off"
           }
         }
       },
