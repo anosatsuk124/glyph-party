@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "english",
+    "name": {
+      "ja": "英語"
+    },
+    "rank": 50,
+    "tags": ["focus", "natlang", "ie", "germanic", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "The morning train usually arrives ten minutes early.",
+        "meaning": {
+          "ja": "朝の電車はたいてい10分早く到着する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Do you know where I left my umbrella yesterday?",
+        "meaning": {
+          "ja": "昨日傘をどこに置いたか知っていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "She hasn't finished reading that thick novel yet.",
+        "meaning": {
+          "ja": "彼女はその分厚い小説をまだ読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Freshly baked bread smells wonderful in the quiet kitchen.",
+        "meaning": {
+          "ja": "焼きたてのパンが静かな台所でとてもいい香りを放っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Heavy rain kept us indoors throughout the entire afternoon.",
+        "meaning": {
+          "ja": "激しい雨のせいで午後ずっと屋内にいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "We are planning to hike across the misty hills tomorrow.",
+        "meaning": {
+          "ja": "明日、霧のかかった丘を歩いて渡る予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A stray cat curled up beside the warm fireplace.",
+        "meaning": {
+          "ja": "野良猫が暖かい暖炉のそばで丸くなった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Could you speak a little more slowly, please?",
+        "meaning": {
+          "ja": "もう少しゆっくり話していただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Autumn leaves drifted gently onto the narrow stone path.",
+        "meaning": {
+          "ja": "秋の落ち葉が細い石畳の小道にふわりと舞い落ちた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I didn't expect the ocean water to feel this cold.",
+        "meaning": {
+          "ja": "海の水がこんなに冷たいとは思わなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "He always brews a pot of green tea before studying.",
+        "meaning": {
+          "ja": "彼は勉強する前にいつも緑茶をポットで淹れる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "If the clouds clear up tonight, we might see shooting stars.",
+        "meaning": {
+          "ja": "今夜雲が晴れれば、流れ星が見えるかもしれない。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "german",
+    "name": {
+      "ja": "ドイツ語"
+    },
+    "rank": 130,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Heute Morgen trinkt mein Vater eine Tasse heißen Kaffee.",
+        "meaning": {
+          "ja": "今朝、父は熱いコーヒーを一杯飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warum hast du das Fenster trotz der Kälte aufgemacht?",
+        "meaning": {
+          "ja": "寒いのにどうして窓を開けたのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Im Herbst fallen die bunten Blätter langsam von den Bäumen.",
+        "meaning": {
+          "ja": "秋になると色とりどりの葉が木々からゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ich bleibe heute zu Hause, weil es draußen stark regnet.",
+        "meaning": {
+          "ja": "外で雨が強く降っているので、今日は家にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Können Sie mir bitte den Weg zum nächsten Bahnhof zeigen?",
+        "meaning": {
+          "ja": "最寄りの駅への道を教えていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unser Hund schläft am liebsten unter dem alten Holztisch.",
+        "meaning": {
+          "ja": "うちの犬は古い木のテーブルの下で眠るのがいちばん好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Morgen fahren wir mit dem Zug nach München.",
+        "meaning": {
+          "ja": "明日、私たちは電車でミュンヘンへ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Leider habe ich keine Zeit für ein langes Gespräch.",
+        "meaning": {
+          "ja": "残念ながら長い話をする時間がない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In der kleinen Bäckerei riecht es immer nach frischem Brot.",
+        "meaning": {
+          "ja": "その小さなパン屋ではいつも焼きたてのパンの香りがする。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sie lernt seit zwei Jahren sehr fleißig Japanisch.",
+        "meaning": {
+          "ja": "彼女は2年前からとても熱心に日本語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vergiss nicht, morgen deinen Regenschirm mitzunehmen.",
+        "meaning": {
+          "ja": "明日、傘を持っていくのを忘れないようにね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Am Abend leuchten die Sterne klar über den schneebedeckten Bergen.",
+        "meaning": {
+          "ja": "夜になると星が雪に覆われた山々の上で澄んで輝く。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "dutch",
+    "name": {
+      "ja": "オランダ語"
+    },
+    "rank": 178,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Vandaag fiets ik langs de gracht naar mijn werk.",
+        "meaning": {
+          "ja": "今日、私は運河沿いを自転車で職場へ向かう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Heb je dit nieuwe boek over de zee al gelezen?",
+        "meaning": {
+          "ja": "海についてのこの新しい本はもう読みましたか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buiten waait een koude wind uit het noorden.",
+        "meaning": {
+          "ja": "外では北から冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mijn oma bakt elke zondag een lekkere appeltaart in de keuken.",
+        "meaning": {
+          "ja": "私の祖母は毎週日曜日に台所でおいしいアップルパイを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "We blijven binnen, omdat het de hele middag blijft regenen.",
+        "meaning": {
+          "ja": "午後ずっと雨が降り続いているので、私たちは家の中にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waarom draag je vandaag geen warme jas en sjaal?",
+        "meaning": {
+          "ja": "どうして今日は暖かいコートとマフラーを着ていないのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De kleine kat springt zachtjes op de groene stoel bij het raam.",
+        "meaning": {
+          "ja": "小さな猫が窓際の緑色の椅子にそっと飛び乗る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Morgenochtend vertrekt onze trein precies om acht uur.",
+        "meaning": {
+          "ja": "明日の朝、私たちの電車はちょうど8時に出発する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ik spreek een beetje Nederlands, maar ik wil nog beter worden.",
+        "meaning": {
+          "ja": "私はオランダ語を少し話せるが、もっと上手になりたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In de lente bloeien de kleurrijke tulpen overal op het veld.",
+        "meaning": {
+          "ja": "春には色とりどりのチューリップが野原のあちこちで咲く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gisteren hebben wij samen verse aardbeien op de markt gekocht.",
+        "meaning": {
+          "ja": "昨日、私たちは一緒に市場で新鮮なイチゴを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kun je het licht uitdoen voordat je gaat slapen?",
+        "meaning": {
+          "ja": "寝る前に電気を消してもらえますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "swedish",
+    "name": {
+      "ja": "スウェーデン語"
+    },
+    "rank": 179,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "På morgonen dricker jag alltid varmt kaffe vid fönstret.",
+        "meaning": {
+          "ja": "朝、私はいつも窓辺で温かいコーヒーを飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Varför snöar det fortfarande så mycket i april?",
+        "meaning": {
+          "ja": "4月なのにどうしてまだこんなに雪が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hon har aldrig varit i norra Sverige på vintern.",
+        "meaning": {
+          "ja": "彼女は冬にスウェーデン北部へ行ったことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I skogen sjunger små fåglar högt uppe i björkarna.",
+        "meaning": {
+          "ja": "森の中では小鳥たちが白樺の高い枝でさえずっている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vi ska åka tåg till Göteborg imorgon bitti.",
+        "meaning": {
+          "ja": "私たちは明日の朝早く電車でヨーテボリへ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Det gamla trähuset vid sjön tillhör mina farföräldrar.",
+        "meaning": {
+          "ja": "湖のほとりのその古い木造の家は祖父母のものだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jag tycker inte om att gå ut när det blåser kallt.",
+        "meaning": {
+          "ja": "冷たい風が吹いているときに外へ出るのは好きではない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Barnen leker glatt bland de gula höstlöven på gården.",
+        "meaning": {
+          "ja": "子どもたちは庭の黄色い落ち葉の中で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kan du hjälpa mig att hitta närmaste apotek?",
+        "meaning": {
+          "ja": "いちばん近い薬局を見つけるのを手伝ってくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Igår lagade min bror en god fisksoppa med färska örter.",
+        "meaning": {
+          "ja": "昨日、兄は新鮮なハーブを使ったおいしい魚のスープを作った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Svenska språket låter mjukt och melodiskt i mina öron.",
+        "meaning": {
+          "ja": "スウェーデン語は私の耳には柔らかく旋律的に響く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Glöm inte att stänga dörren innan du lämnar rummet.",
+        "meaning": {
+          "ja": "部屋を出る前にドアを閉めるのを忘れないで。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "norwegian",
+    "name": {
+      "ja": "ノルウェー語"
+    },
+    "rank": 200,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Jeg liker å drikke kaldt vann etter å ha løpt ute.",
+        "meaning": {
+          "ja": "外を走ったあとで冷たい水を飲むのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hvor kan jeg kjøpe fersk mat og godt brød i denne gaten?",
+        "meaning": {
+          "ja": "この通りで新鮮な食べ物とおいしいパンはどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Om vinteren legger den hvite snøen seg tungt over fjellene.",
+        "meaning": {
+          "ja": "冬には白い雪が山々の上に重く積もる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Barna leker veldig fint sammen i hagen bak det røde huset.",
+        "meaning": {
+          "ja": "子どもたちは赤い家の裏の庭でとても仲良く遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I går leste jeg den nye boken i det hyggelige kjøkkenet om kvelden.",
+        "meaning": {
+          "ja": "昨日、私は夕方に心地よい台所でその新しい本を読んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Norsk er et vakkert språk som jeg gjerne vil lære bedre.",
+        "meaning": {
+          "ja": "ノルウェー語は私がぜひもっと上手に学びたい美しい言語だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hvordan kommer vi oss raskest til skolen når det regner så mye?",
+        "meaning": {
+          "ja": "こんなに雨が降っているとき、学校へいちばん早く行くにはどうすればいいですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Den lille gutten ser en stor båt som seiler ut på fjorden.",
+        "meaning": {
+          "ja": "その小さな男の子はフィヨルドへ出ていく大きな船を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jenta baker en søt kake med grønne epler til bursdagen sin.",
+        "meaning": {
+          "ja": "その女の子は自分の誕生日のために青リンゴの甘いケーキを焼いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I morgen tidlig skal familien vår dra på tur i skogen.",
+        "meaning": {
+          "ja": "明日の朝早く、私たちの家族は森へハイキングに行く予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Det er ikke alltid lett å våkne tidlig på en mørk høstmorgen.",
+        "meaning": {
+          "ja": "暗い秋の朝に早く起きるのはいつも簡単とは限らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kan du åpne vinduet litt, for luften inne er ganske varm?",
+        "meaning": {
+          "ja": "中の空気がかなり暑いので、窓を少し開けてくれますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "danish",
+    "name": {
+      "ja": "デンマーク語"
+    },
+    "rank": 201,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "I København cykler rigtig mange mennesker på arbejde hver morgen.",
+        "meaning": {
+          "ja": "コペンハーゲンでは毎朝とても多くの人が自転車で通勤する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hvorfor har du ikke købt frisk mad og koldt vand i dag?",
+        "meaning": {
+          "ja": "どうして今日、新鮮な食べ物と冷たい水を買わなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Børnene spiller fodbold ude på græsset bag det gamle hus.",
+        "meaning": {
+          "ja": "子どもたちは古い家の裏の芝生の上でサッカーをしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Det er meget hyggeligt at drikke varm te, når det sner udenfor.",
+        "meaning": {
+          "ja": "外で雪が降っているときに温かいお茶を飲むのはとても心地よい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hun læser den nye bog om dansk sprog og historie i stuen.",
+        "meaning": {
+          "ja": "彼女は居間でデンマークの言語と歴史についての新しい本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Om efteråret falder bladene ned på den stille gade i byen.",
+        "meaning": {
+          "ja": "秋になると葉が町の静かな通りに舞い落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Min bedstemor bager en sød kage med røde æbler i aften.",
+        "meaning": {
+          "ja": "祖母は今夜、赤いリンゴの甘いケーキを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Måske bliver vejret bedre i morgen, så vi kan gå i skoven.",
+        "meaning": {
+          "ja": "たぶん明日は天気が良くなるので、森へ散歩に行けるだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Den lille pige kigger på en hvid båd, der sejler forbi broen.",
+        "meaning": {
+          "ja": "その小さな女の子は橋のそばを通り過ぎる白い船を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jeg vil gerne stille et vigtigt spørgsmål om den danske grammatik.",
+        "meaning": {
+          "ja": "デンマーク語の文法について大切な質問をひとつしたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I foråret synger fuglene tidligt mellem de grønne træer.",
+        "meaning": {
+          "ja": "春には鳥たちが緑の木々の間で早朝からさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Drengen løber hurtigt ned ad trappen for at nå sit tog.",
+        "meaning": {
+          "ja": "その男の子は電車に間に合うように階段を急いで駆け下りる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "icelandic",
+    "name": {
+      "ja": "アイスランド語"
+    },
+    "rank": 202,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Veðrið á Íslandi breytist oft á nokkrum mínútum.",
+        "meaning": {
+          "ja": "アイスランドの天気は数分のうちにしばしば変わる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ég drekk alltaf heitt kaffi áður en ég fer í vinnuna.",
+        "meaning": {
+          "ja": "私は仕事に行く前にいつも熱いコーヒーを飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mér finnst mjög gaman að lesa gamlar íslenskar bækur.",
+        "meaning": {
+          "ja": "古いアイスランド語の本を読むのはとても楽しいと思う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Af hverju opnaðir þú ekki gluggann í morgun?",
+        "meaning": {
+          "ja": "今朝どうして窓を開けなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hundurinn okkar hleypur glaður í djúpum snjó.",
+        "meaning": {
+          "ja": "私たちの犬は深い雪の中を嬉しそうに走っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Á morgun ætlum við að keyra austur að stóra fossinum.",
+        "meaning": {
+          "ja": "明日、私たちは車で東の大きな滝へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Börnin byggðu háan snjókarl úti í garðinum í gær.",
+        "meaning": {
+          "ja": "昨日、子どもたちは外の庭で背の高い雪だるまを作った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Getur þú sagt mér hvar næsta bókasafn er?",
+        "meaning": {
+          "ja": "いちばん近い図書館がどこにあるか教えていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Á haustin verða laufblöðin rauð og gul á trjánum.",
+        "meaning": {
+          "ja": "秋になると木々の葉は赤や黄色になる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hún hefur aldrei séð norðurljósin dansa á næturhimninum.",
+        "meaning": {
+          "ja": "彼女は夜空にオーロラが舞うのを一度も見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Við borðuðum ferskan fisk og soðnar kartöflur í kvöldmat.",
+        "meaning": {
+          "ja": "私たちは夕食に新鮮な魚とゆでたジャガイモを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Takk kærlega fyrir hjálpina og góða samveru í dag.",
+        "meaning": {
+          "ja": "今日の助けと楽しいひとときを本当にありがとう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "afrikaans",
+    "name": {
+      "ja": "アフリカーンス語"
+    },
+    "rank": 230,
+    "tags": ["focus", "natlang", "ie", "germanic", "analytic", "sov", "v2", "nominative"],
+    "samples": [
+      {
+        "text": "Ek verstaan nie hierdie moeilike vraag nie.",
+        "meaning": {
+          "ja": "私はこの難しい質問が理解できない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vandag skyn die warm son helder oor die groen berge.",
+        "meaning": {
+          "ja": "今日は暖かい太陽が緑の山々の上で明るく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ons het gister 'n baie lekker bobotie vir aandete geëet.",
+        "meaning": {
+          "ja": "昨日、私たちは夕食にとてもおいしいボボティーを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sal jy môre vroeg saam met ons Kaapstad toe ry?",
+        "meaning": {
+          "ja": "明日の朝早く私たちと一緒にケープタウンへ車で行きますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Die klein hond slaap rustig onder die groot boom in die tuin.",
+        "meaning": {
+          "ja": "小さな犬が庭の大きな木の下で穏やかに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoekom het hy nie sy sambreel saamgebring toe dit begin reën het nie?",
+        "meaning": {
+          "ja": "雨が降り始めたとき、どうして彼は傘を持ってこなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sy lees elke aand 'n Afrikaanse boek voordat sy gaan slaap.",
+        "meaning": {
+          "ja": "彼女は毎晩寝る前にアフリカーンス語の本を読む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In die winter waai die koue wind sterk langs die kus.",
+        "meaning": {
+          "ja": "冬には海岸沿いで冷たい風が強く吹く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baie dankie vir die pragtige blomme wat jy vir my gebring het.",
+        "meaning": {
+          "ja": "私に持ってきてくれた美しい花々を本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ek kan nog nie vlot praat nie, maar ek oefen elke dag.",
+        "meaning": {
+          "ja": "まだ流暢には話せないが、毎日練習している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Die kinders lag hard terwyl hulle in die rivier swem.",
+        "meaning": {
+          "ja": "子どもたちは川で泳ぎながら大きな声で笑っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waar kan ek goeie vars vrugte en warm brood koop?",
+        "meaning": {
+          "ja": "新鮮な果物と温かいパンはどこで買えますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "yiddish",
+    "name": {
+      "ja": "イディッシュ語"
+    },
+    "rank": 253,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "הײַנט אין דער פֿרי טרינק איך הייסן שוואַרצן קאַווע בײַם פֿענצטער.",
+        "meaning": {
+          "ja": "今朝、私は窓辺で熱いブラックコーヒーを飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "מיר לערנען זיך ייִדיש יעדן טאָג מיט גרויסער פֿרייד.",
+        "meaning": {
+          "ja": "私たちは毎日大きな喜びをもってイディッシュ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "פֿאַר וואָס רעגנט עס אַזוי שטאַרק אין מיטן זומער?",
+        "meaning": {
+          "ja": "真夏なのにどうしてこんなに激しく雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "נעכטן האָב איך געלייענט אַן אינטערעסאַנט בוך אין דער ביבליאָטעק.",
+        "meaning": {
+          "ja": "昨日、私は図書館で面白い本を読んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "די קינדער שפּילן זיך אין גאָרטן אונטערן אַלטן בוים.",
+        "meaning": {
+          "ja": "子どもたちは庭の古い木の下で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "מאָרגן וועלן מיר פֿאָרן מיט דער באַן קיין וואַרשע.",
+        "meaning": {
+          "ja": "明日、私たちは列車でワルシャワへ行く予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "איך ווייס נישט וווּ מײַן שוועסטער האָט געלייגט דעם שליסל.",
+        "meaning": {
+          "ja": "姉が鍵をどこに置いたか私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "מײַן באָבע באַקט יעדן פֿרײַטיק אַ פֿרישע חלה אין קיך.",
+        "meaning": {
+          "ja": "私の祖母は毎週金曜日に台所で焼きたてのハッラーを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "אין ווינטער פֿאַלט ווײַסער שניי אויף די שטילע גאַסן.",
+        "meaning": {
+          "ja": "冬になると静かな通りに白い雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "קענסטו מיר ביטע זאָגן וויפֿל דער זייגער איז איצט?",
+        "meaning": {
+          "ja": "今何時か教えてくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "די קאַץ שלאָפֿט רויִק אויף דער וואַרעמער סאָפֿע.",
+        "meaning": {
+          "ja": "猫は暖かいソファの上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "אַ גרויסן דאַנק פֿאַר דײַן פֿרײַנטלעכער הילף הײַנט.",
+        "meaning": {
+          "ja": "今日の親切な手助けを本当にありがとう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "spanish",
+    "name": {
+      "ja": "スペイン語"
+    },
+    "rank": 52,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "¿Dónde dejaste las llaves del coche esta mañana?",
+        "meaning": {
+          "ja": "今朝、車の鍵をどこに置いたのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En otoño las hojas amarillas caen suavemente por las calles.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が通りにそっと舞い落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mañana por la tarde viajaremos en tren hacia las montañas.",
+        "meaning": {
+          "ja": "明日の午後、私たちは電車で山へ向かって旅をする。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nunca he probado una sopa tan picante como esta.",
+        "meaning": {
+          "ja": "これほど辛いスープを味わったことは一度もない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "El perro pequeño duerme tranquilamente junto a la ventana abierta.",
+        "meaning": {
+          "ja": "小さな犬が開いた窓のそばで静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¿Por qué llueve tanto hoy si ayer hacía mucho sol?",
+        "meaning": {
+          "ja": "昨日はあんなによく晴れていたのに、どうして今日はこんなに雨が降るのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi abuelo siempre cuenta historias antiguas después de la cena.",
+        "meaning": {
+          "ja": "私の祖父は夕食のあとにいつも昔の物語を語ってくれる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quiero aprender español para leer novelas y conversar con amigos.",
+        "meaning": {
+          "ja": "小説を読んだり友人と話したりするためにスペイン語を学びたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayer compramos pan recién horneado y queso fresco en el mercado.",
+        "meaning": {
+          "ja": "昨日、私たちは市場で焼きたてのパンと新鮮なチーズを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cuando llega la primavera, los pájaros cantan desde muy temprano.",
+        "meaning": {
+          "ja": "春が来ると、鳥たちはとても早い時間からさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "No encuentro mi paraguas azul y el cielo está muy nublado.",
+        "meaning": {
+          "ja": "青い傘が見つからないのに、空はすっかり曇っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¡Qué hermosa se ve la ciudad iluminada bajo las estrellas!",
+        "meaning": {
+          "ja": "星空の下で照らされた街はなんと美しいのだろう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "french",
+    "name": {
+      "ja": "フランス語"
+    },
+    "rank": 54,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ce matin, je bois un café chaud près de la fenêtre.",
+        "meaning": {
+          "ja": "今朝、私は窓辺で温かいコーヒーを飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pourquoi n'as-tu pas pris ton parapluie avant de sortir ?",
+        "meaning": {
+          "ja": "出かける前にどうして傘を持たなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Les enfants jouent joyeusement dans le parc sous les grands arbres.",
+        "meaning": {
+          "ja": "子どもたちは公園の大きな木の下で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Demain, nous irons à la boulangerie acheter des croissants tout frais.",
+        "meaning": {
+          "ja": "明日、私たちはパン屋へ焼きたてのクロワッサンを買いに行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En hiver, la neige recouvre doucement les toits du vieux village.",
+        "meaning": {
+          "ja": "冬には雪が古い村の屋根をそっと覆う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Je ne comprends pas encore toutes les nuances de cette langue.",
+        "meaning": {
+          "ja": "私はまだこの言語のニュアンスをすべては理解していない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hier soir, nous avons regardé les étoiles au bord de la mer.",
+        "meaning": {
+          "ja": "昨夜、私たちは海辺で星空を眺めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Où se trouve la bibliothèque municipale la plus proche d'ici ?",
+        "meaning": {
+          "ja": "ここからいちばん近い市立図書館はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Un chat noir s'est endormi paisiblement sur le fauteuil rouge.",
+        "meaning": {
+          "ja": "黒い猫が赤いひじ掛け椅子の上で穏やかに眠ってしまった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Au printemps, les oiseaux chantent dès l'aube dans le jardin.",
+        "meaning": {
+          "ja": "春には夜明けとともに庭で鳥たちがさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Il pleut tellement fort aujourd'hui que les rues sont presque désertes.",
+        "meaning": {
+          "ja": "今日は雨がひどく降っているので、通りはほとんど人影がない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Merci beaucoup pour votre accueil chaleureux et vos précieux conseils.",
+        "meaning": {
+          "ja": "温かい歓迎と貴重な助言を本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "portuguese",
+    "name": {
+      "ja": "ポルトガル語"
+    },
+    "rank": 138,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Hoje de manhã tomei um café bem quente com pão fresco.",
+        "meaning": {
+          "ja": "今朝、私は焼きたてのパンと一緒にとても熱いコーヒーを飲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Por que você não trouxe o guarda-chuva se o céu está cinzento?",
+        "meaning": {
+          "ja": "空が灰色なのに、どうして傘を持ってこなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Amanhã vamos viajar de trem até uma pequena cidade nas montanhas.",
+        "meaning": {
+          "ja": "明日、私たちは山間の小さな町まで列車で旅をする。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "As crianças estão brincando felizes no jardim perto das flores.",
+        "meaning": {
+          "ja": "子どもたちは花のそばの庭で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eu gosto muito de ler livros antigos numa noite chuvosa de inverno.",
+        "meaning": {
+          "ja": "私は雨の降る冬の夜に古い本を読むのがとても好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Onde posso comprar frutas frescas e queijo artesanal neste bairro?",
+        "meaning": {
+          "ja": "この界隈で新鮮な果物と手作りチーズはどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "No outono, as folhas secas caem devagar pelas calçadas molhadas.",
+        "meaning": {
+          "ja": "秋になると乾いた葉が濡れた歩道にゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ontem à noite ouvimos o som tranquilo das ondas na praia.",
+        "meaning": {
+          "ja": "昨夜、私たちは浜辺で穏やかな波の音を聞いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "O cachorro dormiu encolhido no tapete macio da cozinha.",
+        "meaning": {
+          "ja": "犬は台所の柔らかい絨毯の上で丸くなって眠った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Estou aprendendo português porque acho essa língua cheia de música.",
+        "meaning": {
+          "ja": "この言葉は音楽に満ちていると思うので、ポルトガル語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sinto muita saudade das tardes ensolaradas na casa da minha avó.",
+        "meaning": {
+          "ja": "祖母の家で過ごした晴れた午後がとても懐かしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Os pássaros sempre cantam cedo quando o sol aparece pela janela.",
+        "meaning": {
+          "ja": "窓から太陽が顔を出すと、鳥たちはいつも早くからさえずる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "italian",
+    "name": {
+      "ja": "イタリア語"
+    },
+    "rank": 150,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Stamattina ho bevuto un caffè caldo prima di uscire di casa.",
+        "meaning": {
+          "ja": "今朝、家を出る前に温かいコーヒーを飲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Perché oggi piove così forte mentre ieri splendeva il sole?",
+        "meaning": {
+          "ja": "昨日は太陽が輝いていたのに、どうして今日はこんなに激しく雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Domani mattina prenderemo il treno veloce per andare a Firenze.",
+        "meaning": {
+          "ja": "明日の朝、私たちはフィレンツェへ行くために高速列車に乗る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Il gatto bianco dorme tranquillamente sulla poltrona vicino alla finestra.",
+        "meaning": {
+          "ja": "白い猫が窓際のひじ掛け椅子の上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In autunno le foglie dorate cadono lentamente lungo i viali del parco.",
+        "meaning": {
+          "ja": "秋になると金色の葉が公園の並木道に沿ってゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Non ho ancora finito di leggere questo romanzo così avvincente.",
+        "meaning": {
+          "ja": "私はこのとても引き込まれる小説をまだ読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dove si trova la farmacia più vicina alla stazione centrale?",
+        "meaning": {
+          "ja": "中央駅にいちばん近い薬局はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mia nonna prepara sempre una zuppa di verdure deliziosa la domenica.",
+        "meaning": {
+          "ja": "私の祖母は日曜日にいつもおいしい野菜スープを作る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Studio la lingua italiana ogni sera ascoltando musica e leggendo racconti.",
+        "meaning": {
+          "ja": "私は毎晩音楽を聴いたり短編小説を読んだりしながらイタリア語を勉強している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I bambini corrono felici sulla spiaggia costruendo grandi castelli di sabbia.",
+        "meaning": {
+          "ja": "子どもたちは浜辺で大きな砂の城を作りながら楽しそうに走り回っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In primavera gli uccelli cantano dolcemente tra i rami fioriti.",
+        "meaning": {
+          "ja": "春には花の咲いた枝の間で鳥たちがやさしくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Grazie mille per la tua gentilezza e per questa bellissima giornata.",
+        "meaning": {
+          "ja": "あなたの親切とこの素晴らしい一日に心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "romanian",
+    "name": {
+      "ja": "ルーマニア語"
+    },
+    "rank": 199,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Dimineața beau întotdeauna o cafea fierbinte lângă fereastră.",
+        "meaning": {
+          "ja": "朝、私はいつも窓のそばで熱いコーヒーを飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De ce plouă atât de tare astăzi când ieri a fost senin?",
+        "meaning": {
+          "ja": "昨日は晴れていたのに、どうして今日はこんなに激しく雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mâine vom merge cu trenul spre munții acoperiți de zăpadă.",
+        "meaning": {
+          "ja": "明日、私たちは列車で雪に覆われた山々へ向かう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Copiii se joacă veseli în parc sub copacii înalți.",
+        "meaning": {
+          "ja": "子どもたちは公園の高い木々の下で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nu am terminat încă de citit cartea aceasta foarte interesantă.",
+        "meaning": {
+          "ja": "私はこのとても面白い本をまだ読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unde pot să cumpăr pâine caldă și fructe proaspete în oraș?",
+        "meaning": {
+          "ja": "町の中で温かいパンと新鮮な果物はどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Toamna frunzele ruginii cad încet pe străzile liniștite.",
+        "meaning": {
+          "ja": "秋になると赤茶けた葉が静かな通りにゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bunica pregătește o ciorbă gustoasă de legume în bucătărie.",
+        "meaning": {
+          "ja": "祖母は台所でおいしい野菜のチョルバを作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Câinele mic doarme liniștit pe covorul moale din cameră.",
+        "meaning": {
+          "ja": "小さな犬が部屋の柔らかい絨毯の上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Învăț limba română pentru că îmi place mult sunetul ei.",
+        "meaning": {
+          "ja": "その響きがとても好きなので、私はルーマニア語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Primăvara păsările cântă devreme în grădina plină de flori.",
+        "meaning": {
+          "ja": "春には花いっぱいの庭で鳥たちが早くからさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mulțumesc din suflet pentru ajutorul tău și pentru vorbele bune.",
+        "meaning": {
+          "ja": "あなたの助けと温かい言葉に心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "catalan",
+    "name": {
+      "ja": "カタルーニャ語"
+    },
+    "rank": 252,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Avui al matí he pres un cafè amb llet mirant per la finestra.",
+        "meaning": {
+          "ja": "今朝、私は窓の外を眺めながらカフェオレを飲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Per què plou tant avui si ahir feia un sol esplèndid?",
+        "meaning": {
+          "ja": "昨日は見事な晴れだったのに、どうして今日はこんなに雨が降るのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Demà al matí agafarem el tren per anar fins a la muntanya.",
+        "meaning": {
+          "ja": "明日の朝、私たちは山まで行くために電車に乗る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ahir a la nit vam veure una pel·lícula molt bonica al cinema.",
+        "meaning": {
+          "ja": "昨夜、私たちは映画館でとても素敵な映画を観た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Els ocells canten ben d'hora entre els arbres verds del parc.",
+        "meaning": {
+          "ja": "公園の緑の木々の間で鳥たちが朝早くからさえずっている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aquesta llibreria té molts llibres antics escrits en llengua catalana.",
+        "meaning": {
+          "ja": "この書店にはカタルーニャ語で書かれた古い本がたくさんある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A la tardor les fulles cauen a poc a poc sobre la plaça tranquil·la.",
+        "meaning": {
+          "ja": "秋になると葉が静かな広場にゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "On puc comprar pa acabat de fer i formatge del país?",
+        "meaning": {
+          "ja": "焼きたてのパンと地元のチーズはどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "El gos petit dorm tranquil al costat del foc a la cuina.",
+        "meaning": {
+          "ja": "小さな犬が台所の暖炉のそばで穏やかに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "No entenc gaire bé aquesta paraula, però vull continuar aprenent.",
+        "meaning": {
+          "ja": "この言葉はあまりよく理解できないが、学び続けたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A l'estiu ens agrada nedar a l'aigua clara d'aquesta platja.",
+        "meaning": {
+          "ja": "夏にはこの浜辺の澄んだ海で泳ぐのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Moltes gràcies per la vostra ajuda i per aquest dinar tan deliciós.",
+        "meaning": {
+          "ja": "皆さんの助けとこのとてもおいしい昼食を本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "latin",
+    "name": {
+      "ja": "ラテン語"
+    },
+    "rank": 206,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "classical",
+      "fusional",
+      "sov",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Puella in horto tranquillo librum antiquum cum cura legit.",
+        "meaning": {
+          "ja": "少女は静かな庭で古い本を丁寧に読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cur hodie tam graviter pluit cum heri caelum serenum fuerit?",
+        "meaning": {
+          "ja": "昨日は空が澄んでいたのに、今日はどうしてこんなに激しく雨が降るのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cras prima luce amici nostri ad montes altos iter facient.",
+        "meaning": {
+          "ja": "明日の夜明けに、私たちの友人たちは高い山々へ旅立つだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Canis fidelis ante ianuam domus dominum suum diu exspectat.",
+        "meaning": {
+          "ja": "忠実な犬が家の戸口の前で主人を長いあいだ待っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Autumno folia flava de arboribus altis in terram cadunt.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が高い木々から地面へと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ubi in hac urbe aquam frigidam et panem recentem invenire possumus?",
+        "meaning": {
+          "ja": "この町のどこで冷たい水と焼きたてのパンを見つけられますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nautae periti stellas claras in caelo nocturno semper observant.",
+        "meaning": {
+          "ja": "熟練した船乗りたちは夜空の明るい星々をいつも観察している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Numquam antea mare tam placidum sub sole matutino vidi.",
+        "meaning": {
+          "ja": "朝の太陽の下でこれほど穏やかな海をこれまでに一度も見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Magister discipulis suis verba sapientiae clara voce explicavit.",
+        "meaning": {
+          "ja": "師は弟子たちに知恵の言葉を澄んだ声で説き明かした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vere redeunte aves laetae inter ramos virides dulce cantant.",
+        "meaning": {
+          "ja": "春が戻ると、楽しげな鳥たちが緑の枝の間で心地よくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Scribe mihi epistulam longam cum ad villam tuam perveneris.",
+        "meaning": {
+          "ja": "君の別荘に着いたら、私に長い手紙を書いてくれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pueri parvi in prato viridi post imbrem aestivum laeti ludebant.",
+        "meaning": {
+          "ja": "小さな少年たちは夏の通り雨のあと、緑の草原で楽しそうに遊んでいた。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "irish",
+    "name": {
+      "ja": "アイルランド語"
+    },
+    "rank": 203,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "celtic",
+      "fusional",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Tá an aimsir go hálainn inniu agus tá an ghrian ag taitneamh.",
+        "meaning": {
+          "ja": "今日は天気がとても良く、太陽が輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "An bhfuil tú ag foghlaim na Gaeilge le fada an lá?",
+        "meaning": {
+          "ja": "あなたは長いあいだアイルランド語を学んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ólaim cupán tae te gach maidin cois na fuinneoige.",
+        "meaning": {
+          "ja": "私は毎朝、窓辺で温かい紅茶を一杯飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chonaic mé madra beag donn ag rith sa pháirc inné.",
+        "meaning": {
+          "ja": "昨日、公園を走っている小さな茶色い犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Níl a fhios agam cá bhfuil mo leabhar nua faoi láthair.",
+        "meaning": {
+          "ja": "今、自分の新しい本がどこにあるのかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Beidh muid ag taisteal go Gaillimh ar an traein amárach.",
+        "meaning": {
+          "ja": "明日、私たちは電車でゴールウェイへ旅する予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Is maith liom a bheith ag éisteacht le ceol traidisiúnta san oíche.",
+        "meaning": {
+          "ja": "私は夜に伝統音楽を聴くのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Titeann na duilleoga buí go mall ó na crainn san fhómhar.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が木々からゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cén fáth a bhfuil sé ag cur báistí chomh trom sin inniu?",
+        "meaning": {
+          "ja": "どうして今日はあんなに激しい雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cheannaigh mo mháthair arán úr agus im blasta sa siopa beag.",
+        "meaning": {
+          "ja": "母はその小さな店で焼きたてのパンとおいしいバターを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Canann na héin go binn sna crainn ghlasa san earrach.",
+        "meaning": {
+          "ja": "春には緑の木々の中で鳥たちが美しくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Go raibh míle maith agat as do chabhair agus do chineáltas.",
+        "meaning": {
+          "ja": "あなたの助けと優しさに心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "welsh",
+    "name": {
+      "ja": "ウェールズ語"
+    },
+    "rank": 204,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "celtic",
+      "fusional",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Mae'r haul yn tywynnu'n llachar dros y mynyddoedd heddiw.",
+        "meaning": {
+          "ja": "今日は太陽が山々の上で明るく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pam mae hi'n bwrw glaw mor drwm yn y bore?",
+        "meaning": {
+          "ja": "どうして朝にこんなに激しく雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dw i'n dysgu Cymraeg bob dydd gyda fy ffrindiau.",
+        "meaning": {
+          "ja": "私は毎日友人たちと一緒にウェールズ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Roedd y gath fach yn cysgu'n dawel wrth y tân.",
+        "meaning": {
+          "ja": "小さな猫が暖炉のそばで静かに眠っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Byddwn ni'n teithio ar y trên i Gaerdydd yfory.",
+        "meaning": {
+          "ja": "明日、私たちは電車でカーディフへ旅をする。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ble galla i brynu bara ffres a chaws da yn y dref?",
+        "meaning": {
+          "ja": "町の中で焼きたてのパンとおいしいチーズはどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dydy'r plant ddim eisiau mynd i'r gwely eto heno.",
+        "meaning": {
+          "ja": "子どもたちは今夜まだベッドに行きたがっていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yn yr hydref mae'r dail melyn yn disgyn yn araf o'r coed.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が木々からゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Prynais i lyfr diddorol iawn yn y siop lyfrau ddoe.",
+        "meaning": {
+          "ja": "昨日、本屋でとても面白い本を買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mae'r adar yn canu'n hyfryd yn yr ardd yn y gwanwyn.",
+        "meaning": {
+          "ja": "春には庭で鳥たちが美しくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ydy'r dŵr yn y môr yn rhy oer i nofio ynddo?",
+        "meaning": {
+          "ja": "海の水は泳ぐには冷たすぎますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Diolch yn fawr iawn am dy help a'th garedigrwydd heddiw.",
+        "meaning": {
+          "ja": "今日のあなたの助けと優しさに心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "scottish-gaelic",
+    "name": {
+      "ja": "スコットランド・ゲール語"
+    },
+    "rank": 264,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "celtic",
+      "fusional",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Tha an t-uisge a' cur gu trom an-diugh air a' bheinn.",
+        "meaning": {
+          "ja": "今日は山で雨が激しく降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A bheil thu a' bruidhinn Gàidhlig ris a' chloinn aig an taigh?",
+        "meaning": {
+          "ja": "あなたは家で子どもたちとスコットランド・ゲール語を話していますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bha mi ag òl tì teth ri taobh na h-uinneige sa mhadainn.",
+        "meaning": {
+          "ja": "朝、私は窓辺で熱い紅茶を飲んでいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chan eil fhios agam càite a bheil mo leabhar ùr an-dràsta.",
+        "meaning": {
+          "ja": "今、自分の新しい本がどこにあるのかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bidh sinn a' coiseachd gu sàmhach ri taobh an locha a-màireach.",
+        "meaning": {
+          "ja": "明日、私たちは湖のほとりを静かに歩く予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chunnaic mi cù beag dubh a' ruith air an tràigh an-dè.",
+        "meaning": {
+          "ja": "昨日、浜辺を走っている小さな黒い犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Carson nach robh a' chlann a' cluich a-muigh sa ghàrradh?",
+        "meaning": {
+          "ja": "どうして子どもたちは外の庭で遊んでいなかったのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Is toigh leam a bhith a' leughadh sgeulachdan mu dheidhinn na mara.",
+        "meaning": {
+          "ja": "私は海についての物語を読むのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tha sneachda geal a' tuiteam gu sèimh air na craobhan sa gheamhradh.",
+        "meaning": {
+          "ja": "冬には白い雪が木々の上にそっと降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cheannaich mo sheanmhair aran ùr agus càise math anns a' bhùth.",
+        "meaning": {
+          "ja": "祖母はその店で焼きたてのパンとおいしいチーズを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bidh na h-eòin bheaga a' seinn gu binn anns an earrach.",
+        "meaning": {
+          "ja": "春には小鳥たちが美しくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tapadh leat gu mòr airson do chuideachaidh agus do chaoimhneis.",
+        "meaning": {
+          "ja": "あなたの助けと優しさに心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "basque",
+    "name": {
+      "ja": "バスク語"
+    },
+    "rank": 205,
+    "tags": [
+      "focus",
+      "natlang",
+      "isolate",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Goizean beti kafe bero bat hartzen dut leihoaren ondoan.",
+        "meaning": {
+          "ja": "朝、私はいつも窓のそばで熱いコーヒーを一杯飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zergatik ari du euria hain gogor gaur goizean?",
+        "meaning": {
+          "ja": "今朝はどうしてこんなに激しく雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bihar goizean lagunekin mendira joango gara oinez.",
+        "meaning": {
+          "ja": "明日の朝、私たちは友人たちと一緒に歩いて山へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nik ez dut oraindik liburu luze hori amaitu.",
+        "meaning": {
+          "ja": "私はまだその長い本を読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Txakur txikiak lasai lo egiten du sukaldeko alfonbra gainean.",
+        "meaning": {
+          "ja": "小さな犬が台所の絨毯の上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Non eros ditzaket ogi beroa eta gazta freskoa herri honetan?",
+        "meaning": {
+          "ja": "この村で温かいパンと新鮮なチーズはどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Udazkenean hosto horiak poliki erortzen dira zuhaitzetatik.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が木々からゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Atzo amonari lore gorri batzuk eraman nizkion etxera.",
+        "meaning": {
+          "ja": "昨日、私は祖母の家へ赤い花をいくつか持っていった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Haurrek pozik jolasten dute parkeko zuhaitz handien azpian.",
+        "meaning": {
+          "ja": "子どもたちは公園の大きな木々の下で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Euskara ikasten ari naiz, oso hizkuntza ederra iruditzen baitzait.",
+        "meaning": {
+          "ja": "とても美しい言語だと思うので、私はバスク語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Neguan elur zuriak herriko kale isilak estaltzen ditu.",
+        "meaning": {
+          "ja": "冬になると白い雪が村の静かな通りを覆う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eskerrik asko gaurko laguntzagatik eta zure adeitasunagatik.",
+        "meaning": {
+          "ja": "今日の助けとあなたの親切に心から感謝します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "greek",
+    "name": {
+      "ja": "ギリシャ語"
+    },
+    "rank": 165,
+    "tags": ["focus", "natlang", "ie", "fusional", "svo", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Κάθε πρωί πίνω έναν ζεστό καφέ δίπλα στο παράθυρο.",
+        "meaning": {
+          "ja": "毎朝、私は窓のそばで温かいコーヒーを一杯飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Γιατί βρέχει τόσο δυνατά σήμερα ενώ χθες είχε ήλιο;",
+        "meaning": {
+          "ja": "昨日は晴れていたのに、どうして今日はこんなに強く雨が降っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Αύριο το πρωί θα πάμε με το πλοίο σε ένα μικρό νησί.",
+        "meaning": {
+          "ja": "明日の朝、私たちは船で小さな島へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Δεν έχω τελειώσει ακόμα το βιβλίο που μου δάνεισες.",
+        "meaning": {
+          "ja": "あなたが貸してくれた本を私はまだ読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ο μικρός σκύλος κοιμάται ήσυχα κάτω από το μεγάλο δέντρο.",
+        "meaning": {
+          "ja": "小さな犬が大きな木の下で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Πού μπορώ να αγοράσω φρέσκο ψωμί και ώριμα φρούτα στη γειτονιά;",
+        "meaning": {
+          "ja": "この近所で焼きたてのパンと熟した果物はどこで買えますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Το φθινόπωρο τα κίτρινα φύλλα πέφτουν αργά στους ήσυχους δρόμους.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が静かな通りにゆっくりと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Η γιαγιά μου μαγειρεύει πάντα μια υπέροχη σούπα λαχανικών την Κυριακή.",
+        "meaning": {
+          "ja": "私の祖母は日曜日にいつも素晴らしい野菜スープを作る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Μαθαίνω ελληνικά επειδή αγαπώ την ιστορία και τη μουσική της Ελλάδας.",
+        "meaning": {
+          "ja": "ギリシャの歴史と音楽が大好きなので、私はギリシャ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Τα παιδιά παίζουν χαρούμενα στην παραλία κοντά στη γαλάζια θάλασσα.",
+        "meaning": {
+          "ja": "子どもたちは青い海のそばの浜辺で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Την άνοιξη τα πουλιά κελαηδούν γλυκά στον ανθισμένο κήπο.",
+        "meaning": {
+          "ja": "春には花の咲いた庭で鳥たちがやさしくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Σας ευχαριστώ πολύ για τη ζεστή φιλοξενία και τη βοήθειά σας.",
+        "meaning": {
+          "ja": "温かいおもてなしとご支援に心から感謝いたします。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ancient-greek",
+    "name": {
+      "ja": "古代ギリシャ語"
+    },
+    "rank": 207,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "classical",
+      "fusional",
+      "free-order",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ὁ γέρων ἐν τῷ κήπῳ βιβλίον παλαιὸν ἡσύχως ἀναγιγνώσκει.",
+        "meaning": {
+          "ja": "老人は庭で古い書物を静かに読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Διὰ τί τήμερον ὕει σφοδρῶς, καίπερ εὐδίας χθὲς οὔσης;",
+        "meaning": {
+          "ja": "昨日は好天だったのに、今日はどうして激しく雨が降っているのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Αὔριον ἅμα ἕῳ οἱ ναῦται πρὸς τὴν νῆσον ἀποπλεύσονται.",
+        "meaning": {
+          "ja": "明日、夜明けとともに船乗りたちはその島へ向かって出航するだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Οὐπώποτε εἶδον θάλατταν οὕτω γαληνὴν ὑπὸ τῷ ἡλίῳ.",
+        "meaning": {
+          "ja": "太陽の下でこれほど穏やかな海を私はまだ一度も見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ὁ πιστὸς κύων πρὸ τῆς θύρας τὸν δεσπότην ἀεὶ προσμένει.",
+        "meaning": {
+          "ja": "忠実な犬は戸口の前で主人をいつも待ち続けている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ποῦ δυνάμεθα ὕδωρ ψυχρὸν καὶ ἄρτον νεαρὸν ἐν τῇ ἀγορᾷ πρίασθαι;",
+        "meaning": {
+          "ja": "市場のどこで冷たい水と焼きたてのパンを買うことができますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Τοῦ φθινοπώρου τὰ φύλλα ἀπὸ τῶν ὑψηλῶν δένδρων ἐπὶ τὴν γῆν πίπτει.",
+        "meaning": {
+          "ja": "秋になると葉が高い木々から地面へと落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ὁ διδάσκαλος τοῖς μαθηταῖς λόγους σοφίας σαφῶς ἐξηγεῖται.",
+        "meaning": {
+          "ja": "師は弟子たちに知恵の言葉をわかりやすく説き明かしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ἔαρος ἐπερχομένου αἱ ὄρνιθες ἐν τοῖς κλάδοις ἡδέως ᾄδουσιν.",
+        "meaning": {
+          "ja": "春が訪れると、鳥たちは枝の間で心地よくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Μὴ ἐπιλάθῃ γράψαι μοι ἐπιστολὴν ὅταν οἴκαδε ἀφίκῃ.",
+        "meaning": {
+          "ja": "家に到着したら私に手紙を書くのを忘れないでくれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Οἱ παῖδες παρὰ τῷ ποταμῷ μετὰ τὸν ὄμβρον χαίροντες ἔπαιζον.",
+        "meaning": {
+          "ja": "少年たちは雨のあと、川のほとりで喜びながら遊んでいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Πολλὴν χάριν σοι οἶδα τῆς σῆς προθυμίας καὶ φιλίας ἕνεκα.",
+        "meaning": {
+          "ja": "あなたの熱意と友情に対して、私は深く感謝している。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

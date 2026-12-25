@@ -5,6 +5,9 @@
   "code": {
     "ja": "プログラミング"
   },
+  "natlang": {
+    "ja": "自然言語"
+  },
   "conlang": {
     "ja": "人工言語・会話"
   },
@@ -193,5 +196,260 @@
   },
   "dsl": {
     "ja": "ドメイン固有言語"
+  },
+  "ie": {
+    "ja": "インド・ヨーロッパ語族"
+  },
+  "sino-tibetan": {
+    "ja": "シナ・チベット語族"
+  },
+  "afroasiatic": {
+    "ja": "アフロ・アジア語族"
+  },
+  "niger-congo": {
+    "ja": "ニジェール・コンゴ語族"
+  },
+  "austronesian": {
+    "ja": "オーストロネシア語族"
+  },
+  "turkic": {
+    "ja": "チュルク語族"
+  },
+  "uralic": {
+    "ja": "ウラル語族"
+  },
+  "dravidian": {
+    "ja": "ドラヴィダ語族"
+  },
+  "austroasiatic": {
+    "ja": "オーストロアジア語族"
+  },
+  "kra-dai": {
+    "ja": "クラ・ダイ語族"
+  },
+  "hmong-mien": {
+    "ja": "ミャオ・ヤオ語族"
+  },
+  "mongolic": {
+    "ja": "モンゴル語族"
+  },
+  "tungusic": {
+    "ja": "ツングース語族"
+  },
+  "japonic": {
+    "ja": "日琉語族"
+  },
+  "koreanic": {
+    "ja": "朝鮮語族"
+  },
+  "nilo-saharan": {
+    "ja": "ナイル・サハラ語族"
+  },
+  "khoisan": {
+    "ja": "コイサン諸語"
+  },
+  "kartvelian": {
+    "ja": "カルトヴェリ語族"
+  },
+  "caucasian": {
+    "ja": "北コーカサス諸語"
+  },
+  "paleosiberian": {
+    "ja": "古シベリア諸語"
+  },
+  "eskimo-aleut": {
+    "ja": "エスキモー・アレウト語族"
+  },
+  "na-dene": {
+    "ja": "ナ・デネ語族"
+  },
+  "algic": {
+    "ja": "アルギック語族"
+  },
+  "iroquoian": {
+    "ja": "イロコイ語族"
+  },
+  "siouan": {
+    "ja": "スー語族"
+  },
+  "uto-aztecan": {
+    "ja": "ユト・アステカ語族"
+  },
+  "mayan": {
+    "ja": "マヤ語族"
+  },
+  "oto-manguean": {
+    "ja": "オト・マンゲ語族"
+  },
+  "quechuan": {
+    "ja": "ケチュア語族"
+  },
+  "aymaran": {
+    "ja": "アイマラ語族"
+  },
+  "tupian": {
+    "ja": "トゥピ語族"
+  },
+  "arawakan": {
+    "ja": "アラワク語族"
+  },
+  "cariban": {
+    "ja": "カリブ語族"
+  },
+  "pama-nyungan": {
+    "ja": "パマ・ニュンガン語族"
+  },
+  "papuan": {
+    "ja": "パプア諸語"
+  },
+  "isolate": {
+    "ja": "孤立した言語"
+  },
+  "creole": {
+    "ja": "クレオール言語"
+  },
+  "germanic": {
+    "ja": "ゲルマン語派"
+  },
+  "romance": {
+    "ja": "ロマンス語派"
+  },
+  "slavic": {
+    "ja": "スラヴ語派"
+  },
+  "celtic": {
+    "ja": "ケルト語派"
+  },
+  "baltic": {
+    "ja": "バルト語派"
+  },
+  "indo-aryan": {
+    "ja": "インド・アーリア語群"
+  },
+  "iranian": {
+    "ja": "イラン語群"
+  },
+  "semitic": {
+    "ja": "セム語派"
+  },
+  "cushitic": {
+    "ja": "クシ語派"
+  },
+  "berber": {
+    "ja": "ベルベル語派"
+  },
+  "bantu": {
+    "ja": "バントゥー語群"
+  },
+  "sinitic": {
+    "ja": "シナ語派"
+  },
+  "tibeto-burman": {
+    "ja": "チベット・ビルマ語派"
+  },
+  "malayo-polynesian": {
+    "ja": "マレー・ポリネシア語派"
+  },
+  "polynesian": {
+    "ja": "ポリネシア語群"
+  },
+  "finno-ugric": {
+    "ja": "フィン・ウゴル語派"
+  },
+  "isolating": {
+    "ja": "孤立語"
+  },
+  "analytic": {
+    "ja": "分析的言語"
+  },
+  "agglutinative": {
+    "ja": "膠着語"
+  },
+  "fusional": {
+    "ja": "屈折語"
+  },
+  "polysynthetic": {
+    "ja": "抱合語"
+  },
+  "nonconcatenative": {
+    "ja": "語根屈折"
+  },
+  "svo": {
+    "ja": "SVO型"
+  },
+  "sov": {
+    "ja": "SOV型"
+  },
+  "vso": {
+    "ja": "VSO型"
+  },
+  "vos": {
+    "ja": "VOS型"
+  },
+  "ovs": {
+    "ja": "OVS型"
+  },
+  "v2": {
+    "ja": "V2語順"
+  },
+  "free-order": {
+    "ja": "語順自由"
+  },
+  "nominative": {
+    "ja": "対格言語"
+  },
+  "ergative": {
+    "ja": "能格言語"
+  },
+  "active-stative": {
+    "ja": "活格言語"
+  },
+  "austronesian-align": {
+    "ja": "オーストロネシア型焦点"
+  },
+  "tonal": {
+    "ja": "声調言語"
+  },
+  "vowel-harmony": {
+    "ja": "母音調和"
+  },
+  "grammatical-gender": {
+    "ja": "文法性・名詞クラス"
+  },
+  "case-rich": {
+    "ja": "豊富な格変化"
+  },
+  "polypersonal": {
+    "ja": "複人称一致"
+  },
+  "evidentiality": {
+    "ja": "証拠性"
+  },
+  "topic-prominent": {
+    "ja": "主題優勢"
+  },
+  "classifier": {
+    "ja": "類別詞・助数詞"
+  },
+  "click": {
+    "ja": "吸着音"
+  },
+  "classical": {
+    "ja": "古典語・歴史言語"
+  },
+  "abjad": {
+    "ja": "アブジャド"
+  },
+  "abugida": {
+    "ja": "アブギダ"
+  },
+  "syllabary": {
+    "ja": "音節文字"
+  },
+  "logographic": {
+    "ja": "表語文字"
+  },
+  "rtl": {
+    "ja": "右横書き"
   }
 }

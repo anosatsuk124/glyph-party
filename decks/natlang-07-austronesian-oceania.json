@@ -1,0 +1,2422 @@
+[
+  {
+    "id": "indonesian",
+    "name": {
+      "ja": "インドネシア語"
+    },
+    "rank": 154,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "topic-prominent",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Selamat pagi, saya berangkat ke kantor naik mobil.",
+        "meaning": {
+          "ja": "おはようございます、車で会社へ向かいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Apakah Anda bisa mengantar saya ke rumah sakit?",
+        "meaning": {
+          "ja": "病院まで送っていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saya lupa membawa uang tunai ke toko buku.",
+        "meaning": {
+          "ja": "本屋へ現金を持ってくるのを忘れました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Adik saya naik sepeda ke sekolah setiap pagi.",
+        "meaning": {
+          "ja": "弟は毎朝自転車で学校へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kamar hotel ini sangat bersih dan nyaman.",
+        "meaning": {
+          "ja": "このホテルの部屋はとても清潔で快適です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Guru bahasa Indonesia menjelaskan tata bahasa dengan sabar.",
+        "meaning": {
+          "ja": "インドネシア語の先生は丁寧に文法を説明してくれます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saya menunggu bis kota di halte dekat stasiun.",
+        "meaning": {
+          "ja": "駅の近くの停留所で市バスを待っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jalan menuju bandara macet karena hujan deras.",
+        "meaning": {
+          "ja": "激しい雨のため、空港へ向かう道が渋滞しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kopi ini pahit, tetapi aromanya sangat harum.",
+        "meaning": {
+          "ja": "このコーヒーは苦いですが、香りがとても良いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Teman saya bekerja di perusahaan teknologi di Jakarta.",
+        "meaning": {
+          "ja": "友人はジャカルタのIT企業で働いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kami berencana makan siang bersama di warung depan kampus.",
+        "meaning": {
+          "ja": "大学前の食堂で一緒に昼食をとる予定です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maaf, saya belum bisa hadir di rapat sore ini.",
+        "meaning": {
+          "ja": "すみません、今日の午後の会議にはまだ出席できません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "malay",
+    "name": {
+      "ja": "マレー語"
+    },
+    "rank": 216,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "topic-prominent",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Bapa saya memandu kereta ke pejabat pada pukul lapan.",
+        "meaning": {
+          "ja": "父は8時に車で職場へ運転して行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bolehkah awak tunjukkan jalan ke hospital berdekatan?",
+        "meaning": {
+          "ja": "近くの病院への道を教えていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saya mengeluarkan wang dari bank sebelum pergi ke kedai.",
+        "meaning": {
+          "ja": "店へ行く前に銀行でお金を引き出しました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kawan saya menunggang basikal mengelilingi taman di bandar.",
+        "meaning": {
+          "ja": "友人は街の公園を自転車で走り回っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bilik tidur di rumah nenek sungguh luas dan sejuk.",
+        "meaning": {
+          "ja": "祖母の家の寝室はとても広くて涼しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cikgu itu mengajar subjek matematik dengan sangat seronok.",
+        "meaning": {
+          "ja": "その先生は数学の授業をとても楽しく教えています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kami menunggu teksi di luar stesen bas utama.",
+        "meaning": {
+          "ja": "私たちは中央バスターミナルの外でタクシーを待っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dia lewat ke mesyuarat kerana jalan raya sesak teruk.",
+        "meaning": {
+          "ja": "道路がひどく渋滞していたため、彼は会議に遅れました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kakak saya baru sahaja membeli tiket kapal terbang ke Pulau Pinang.",
+        "meaning": {
+          "ja": "姉はペナン島行きの航空券を買ったばかりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abang bekerja sebagai jurutera di sebuah syarikat tempatan.",
+        "meaning": {
+          "ja": "兄は地元の企業でエンジニアとして働いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sungguh sedap nasi lemak yang dijual di gerai tepi jalan itu.",
+        "meaning": {
+          "ja": "あの道端の屋台で売られているナシレマは本当に美味しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Awak boleh meminjam kamus ini daripada perpustakaan sekolah.",
+        "meaning": {
+          "ja": "この辞書は学校の図書館から借りることができます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "javanese",
+    "name": {
+      "ja": "ジャワ語"
+    },
+    "rank": 217,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "svo",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Sugeng enjang, kados pundi kabaripun panjenengan?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Matur nuwun sanget awit pitulunganipun.",
+        "meaning": {
+          "ja": "お力添えを本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aku arep tuku beras lan janganan ing pasar.",
+        "meaning": {
+          "ja": "私は市場で米と野菜を買うつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bapak badhe tindak dhateng Yogyakarta benjang enjang.",
+        "meaning": {
+          "ja": "父は明日の朝、ジョグジャカルタへ出かけます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bocah-bocah padha dolanan layangan ing lapangan.",
+        "meaning": {
+          "ja": "子どもたちは広場で凧揚げをして遊んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Simbah lagi ngunjuk teh anget ing ngarep omah.",
+        "meaning": {
+          "ja": "お祖父さんは家の前で温かいお茶を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aku durung mangan sega awit esuk mau.",
+        "meaning": {
+          "ja": "私は今朝からまだご飯を食べていません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngapunten, kula boten saged dugi ing pepanggihan punika.",
+        "meaning": {
+          "ja": "申し訳ありませんが、その集まりには出席できません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kowe wis rampung nggarap tugas sekolah durung?",
+        "meaning": {
+          "ja": "君はもう学校の宿題を終わらせた？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Banyu kali ing desa iki isih bening banget.",
+        "meaning": {
+          "ja": "この村の川の水はまだとても澄んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ibu lagi masak jangan asem ing pawon.",
+        "meaning": {
+          "ja": "母は台所で野菜の酸味スープを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saben sore aku mlaku-mlaku karo kancaku ing pinggir sawah.",
+        "meaning": {
+          "ja": "毎夕、私は友達と田んぼのそばを散歩します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sundanese",
+    "name": {
+      "ja": "スンダ語"
+    },
+    "rank": 288,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "svo",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Wilujeng énjing, kumaha damang sadayana?",
+        "meaning": {
+          "ja": "おはようございます、皆さんお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hatur nuhun pisan kana bantosanana.",
+        "meaning": {
+          "ja": "ご親切な助けを本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abdi badé mios ka Bandung énjing isuk.",
+        "meaning": {
+          "ja": "私は明日の朝、バンドンへ出発する予定です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuring keur maca buku carita di jero kamar.",
+        "meaning": {
+          "ja": "私は部屋の中で物語の本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Punten, dimana ari jalan ka stasion karéta?",
+        "meaning": {
+          "ja": "すみません、鉄道駅への道はどちらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Barudak téh keur ulin di buruan imah.",
+        "meaning": {
+          "ja": "子どもたちは家の庭で遊んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abdi teu acan neda sangu ti isuk kénéh.",
+        "meaning": {
+          "ja": "私は朝からまだご飯を食べていません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cai walungan di gunung ieu hérang jeung tiis pisan.",
+        "meaning": {
+          "ja": "この山の川の水はとても澄んでいて冷たいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Manéh geus meuli sayuran jeung lauk di pasar?",
+        "meaning": {
+          "ja": "君はもう市場で野菜と魚を買った？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bapa nuju ngaleueut kopi haneut di tepas.",
+        "meaning": {
+          "ja": "父は縁側で温かいコーヒーを飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hawa di Lémbang téh karasa seger unggal isuk.",
+        "meaning": {
+          "ja": "レンバンの空気は毎朝さわやかに感じられます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayeuna langitna ceudeum, sigana rék hujan gedé.",
+        "meaning": {
+          "ja": "今、空が曇っているので、どうやら大雨が降りそうです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tagalog",
+    "name": {
+      "ja": "タガログ語"
+    },
+    "rank": 182,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vso",
+      "austronesian-align",
+      "topic-prominent"
+    ],
+    "samples": [
+      {
+        "text": "Magandang umaga po, kumusta na kayo?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kumain ng mangga ang bata sa kusina.",
+        "meaning": {
+          "ja": "子どもは台所でマンゴーを食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Binasa ng estudyante ang makapal na libro.",
+        "meaning": {
+          "ja": "学生はその分厚い本を読みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bumili si Ana ng sariwang isda sa palengke.",
+        "meaning": {
+          "ja": "アナは市場で新鮮な魚を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nagluluto ng sinigang ang nanay para sa hapunan.",
+        "meaning": {
+          "ja": "母は夕食のためにシニガンを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pumunta kami sa dalampasigan noong nakaraang Linggo.",
+        "meaning": {
+          "ja": "私たちは先週の日曜日に海岸へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maraming salamat po sa inyong mainit na pagtanggap.",
+        "meaning": {
+          "ja": "温かいおもてなしを本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hindi ko pa natatapos ang aking takdang-aralin.",
+        "meaning": {
+          "ja": "私はまだ宿題を終えていません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saan po ba ang daan papunta sa estasyon ng tren?",
+        "meaning": {
+          "ja": "鉄道の駅へ行く道はどちらでしょうか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Umuulan nang malakas kaya mananatili muna kami sa bahay.",
+        "meaning": {
+          "ja": "強い雨が降っているので、しばらく家にいるつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Isinulat ni Marco ang mahabang liham para sa kaniyang guro.",
+        "meaning": {
+          "ja": "マルコは先生宛に長い手紙を書きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gusto mo bang uminom ng malamig na tubig?",
+        "meaning": {
+          "ja": "冷たい水を飲みたいですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "cebuano",
+    "name": {
+      "ja": "セブアノ語"
+    },
+    "rank": 288,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vso",
+      "austronesian-align"
+    ],
+    "samples": [
+      {
+        "text": "Maayong buntag, kumusta man ka karon?",
+        "meaning": {
+          "ja": "おはようございます、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nagbasa ang bata ug libro sa iyang kwarto.",
+        "meaning": {
+          "ja": "子どもは自分の部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gipalit ni Pedro ang preskong isda sa merkado.",
+        "meaning": {
+          "ja": "ペドロは市場で新鮮な魚を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unsa ang imong paborito nga pagkaon dinhi sa Sugbo?",
+        "meaning": {
+          "ja": "ここセブであなたの好きな食べ物は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dili ko makakuyog ninyo ugma kay daghan kog trabaho.",
+        "meaning": {
+          "ja": "明日は仕事がたくさんあるので、皆さんと一緒に行けません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Daghang salamat sa imong dakong tabang kanako.",
+        "meaning": {
+          "ja": "あなたの大きな助けに心より感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Asa man ka moadto karong hapon?",
+        "meaning": {
+          "ja": "今日の午後はどこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ganahan kaayo ko moinom ug bugnaw nga tubig.",
+        "meaning": {
+          "ja": "私は冷たい水を飲むのが大好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nagluto si Nanay ug lamian nga adobo sa kusina.",
+        "meaning": {
+          "ja": "お母さんは台所で美味しいアドボを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kini nga balay duol ra kaayo sa dagat.",
+        "meaning": {
+          "ja": "この家は海からとても近いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Miadto ang mga estudyante sa eskwelahan sayo sa buntag.",
+        "meaning": {
+          "ja": "生徒たちは朝早く学校へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maayo kaayo ang panahon karon para maglakaw-lakaw sa baybayon.",
+        "meaning": {
+          "ja": "今日は浜辺を散歩するのにとても良い天気です。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ilocano",
+    "name": {
+      "ja": "イロカノ語"
+    },
+    "rank": 288,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vso",
+      "austronesian-align"
+    ],
+    "samples": [
+      {
+        "text": "Naimbag a bigat, kumusta ka ita nga aldaw?",
+        "meaning": {
+          "ja": "おはようございます、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Agyamanak unay iti tulongmo kaniak.",
+        "meaning": {
+          "ja": "私を助けてくれて本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Agbasbasa ti ubing iti libro iti uneg ti balay.",
+        "meaning": {
+          "ja": "子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mangmangan ni Juan iti innapuy ken ikan.",
+        "meaning": {
+          "ja": "フアンはご飯と魚を食べています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saanak a makapan idiay tiendaan inton bigat.",
+        "meaning": {
+          "ja": "私は明日、店へ行くことができません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Napintas unay ti baybay idiay probinsia mi.",
+        "meaning": {
+          "ja": "私たちの故郷の海はとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gimmatang ni Maria iti presko a nateng idiay merkado.",
+        "meaning": {
+          "ja": "マリアは市場で新鮮な野菜を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sadino ti papanam ita a malem?",
+        "meaning": {
+          "ja": "今日の午後はどこへ行きますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nagluto ti nanangko iti naimas a pinakbet.",
+        "meaning": {
+          "ja": "母は美味しいピナクベットを作りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Agsursurat ti mannursuro iti pisarra para kadagiti estudiante.",
+        "meaning": {
+          "ja": "先生は生徒たちのために黒板に書いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kayatko ti uminum iti nalamiis a danum.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Napan dagiti gayyemko idiay bantay idi kalman.",
+        "meaning": {
+          "ja": "私の友達は昨日、山へ行きました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "malagasy",
+    "name": {
+      "ja": "マダガスカル語"
+    },
+    "rank": 221,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vos",
+      "austronesian-align"
+    ],
+    "samples": [
+      {
+        "text": "Manahoana tompoko, salama tsara ve ianao?",
+        "meaning": {
+          "ja": "こんにちは、お元気でいらっしゃいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mamaky boky ao an-trano ny mpianatra.",
+        "meaning": {
+          "ja": "その学生は家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mihinana vary sy laoka ny ankizy.",
+        "meaning": {
+          "ja": "子どもたちはご飯とおかずを食べています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mividy voankazo eny an-tsena ny vehivavy.",
+        "meaning": {
+          "ja": "その女性は市場で果物を買っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Manoratra taratasy ho an'ny reniny i Rabe.",
+        "meaning": {
+          "ja": "ラベは母親宛に手紙を書いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Misotro rano mangatsiaka ny lehilahy aorian'ny asa.",
+        "meaning": {
+          "ja": "その男性は仕事のあとで冷たい水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Misaotra betsaka amin'ny fanampianao.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mianatra teny malagasy isan'andro ny namako.",
+        "meaning": {
+          "ja": "私の友人は毎日マダガスカル語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vakin'ny ankizy ny tantara mahafinaritra.",
+        "meaning": {
+          "ja": "その楽しい物語は子どもたちに読まれています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mandeha any am-pianarana maraina ny zaza.",
+        "meaning": {
+          "ja": "その子どもは朝に学校へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tsy mahatakatra ny teninao aho.",
+        "meaning": {
+          "ja": "あなたの言葉が理解できません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mahandro trondro ao an-dakozia ny reniko.",
+        "meaning": {
+          "ja": "母は台所で魚を料理しています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "amis",
+    "name": {
+      "ja": "アミス語"
+    },
+    "rank": 289,
+    "tags": ["focus", "natlang", "austronesian", "agglutinative", "vso", "austronesian-align"],
+    "samples": [
+      {
+        "text": "Nga'ayay to kako, aray.",
+        "meaning": {
+          "ja": "私は元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Komaen kako to foting.",
+        "meaning": {
+          "ja": "私は魚を食べています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maolah kako a komaen to mami'.",
+        "meaning": {
+          "ja": "私はみかんを食べるのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mafana' ci mama ako a misanga' to fasiyaw.",
+        "meaning": {
+          "ja": "私の父は凧の作り方を知っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maolahay kiso a mitilid haw?",
+        "meaning": {
+          "ja": "あなたは勉強するのが好きですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Minanom kako i loma'.",
+        "meaning": {
+          "ja": "私は家で水を飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tayra cingra i Ripon.",
+        "meaning": {
+          "ja": "彼は日本へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mararid kako a maro' i lidong no kilang.",
+        "meaning": {
+          "ja": "私はよく木陰に座ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maherek to kako a malafi.",
+        "meaning": {
+          "ja": "私は夕食を食べ終えました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maroray to kako anini.",
+        "meaning": {
+          "ja": "私は今とても疲れています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maolah kako to Pangcah.",
+        "meaning": {
+          "ja": "私はアミ族の文化が好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pinaay ko toki a mafoti' kiso?",
+        "meaning": {
+          "ja": "あなたは何時に寝ますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "fijian",
+    "name": {
+      "ja": "フィジー語"
+    },
+    "rank": 289,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "isolating",
+      "analytic",
+      "vos",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Bula vinaka, o sa vakacava tiko?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vinaka vakalevu na nomu veivuke.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E kania na ika ko Jone.",
+        "meaning": {
+          "ja": "ジョネは魚を食べます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E wilika na ivola na qasenivuli.",
+        "meaning": {
+          "ja": "先生はその本を読みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E volia na uvi ko Mere mai na makete.",
+        "meaning": {
+          "ja": "メレは市場でヤムイモを買います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E gunuva na wai batabata ko Josefa.",
+        "meaning": {
+          "ja": "ジョセファは冷たい水を飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sa tiko ena vale na tinaqu.",
+        "meaning": {
+          "ja": "私の母は家にいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E raica na waqa levu ko Semi.",
+        "meaning": {
+          "ja": "セミは大きな船を見ます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Au sa lako ki na koronivuli nikua.",
+        "meaning": {
+          "ja": "私は今日、学校へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sa moce tiko na koli ena ruku ni vunikau.",
+        "meaning": {
+          "ja": "犬は木の下で眠っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E vakarautaka na kakana na marama.",
+        "meaning": {
+          "ja": "その女性は食事を準備しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sa tau tiko na uca levu ena bogi oqo.",
+        "meaning": {
+          "ja": "今夜は激しい雨が降っています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "chamorro",
+    "name": {
+      "ja": "チャモロ語"
+    },
+    "rank": 289,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vso",
+      "ergative",
+      "austronesian-align"
+    ],
+    "samples": [
+      {
+        "text": "Håfa adai, kao maolek hao påʼgo na haʼåni?",
+        "meaning": {
+          "ja": "こんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Si Yuʼus maʼåseʼ put todu i ayudåmu.",
+        "meaning": {
+          "ja": "すべての助けに心より感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ha liʼeʼ si Maria i patgon gi gimaʼ.",
+        "meaning": {
+          "ja": "マリアは家でその子どもを見ました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Humånao yuʼ para i tenda nigap.",
+        "meaning": {
+          "ja": "私は昨日、店へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Månngeʼ este i kånen yan i kelaguen.",
+        "meaning": {
+          "ja": "このご飯とケラグエンはとても美味しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kao malagoʼ hao gumimen kåfe pat hånom?",
+        "meaning": {
+          "ja": "コーヒーか水を飲みたいですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tåyaʼ salåppeʼku påʼgo na tiempo.",
+        "meaning": {
+          "ja": "今のところ私はお金を持っていません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ha bisita si Juan si nanaña gi gimaʼña.",
+        "meaning": {
+          "ja": "フアンは自分の母親を彼女の家に訪ねました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuåndo para un fåtto gi gimaʼhu?",
+        "meaning": {
+          "ja": "あなたはいつ私の家に着きますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ha tugeʼ i maʼestro i istoria gi papet.",
+        "meaning": {
+          "ja": "先生はその物語を紙に書きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ñålang yuʼ, malagoʼ yuʼ chumocho påʼgo.",
+        "meaning": {
+          "ja": "お腹が空いたので、今すぐ食べたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Guåha dångkulo na gaʼlågu gi halom i gimaʼ.",
+        "meaning": {
+          "ja": "家の中に大きな犬がいます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "maori",
+    "name": {
+      "ja": "マオリ語"
+    },
+    "rank": 218,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "polynesian",
+      "isolating",
+      "analytic",
+      "vso",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Tēnā koe, kei te pēhea koe i tēnei rā?",
+        "meaning": {
+          "ja": "こんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kei te pānui te tamaiti i tētahi pukapuka.",
+        "meaning": {
+          "ja": "その子どもは本を一冊読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I kai ngā tamariki i ngā kūmara reka.",
+        "meaning": {
+          "ja": "子どもたちは甘いクマラ芋を食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kua haere tōku whānau ki te hīkoi i te taha o te moana.",
+        "meaning": {
+          "ja": "私の家族は海辺を散歩しに出かけました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E kōrero ana te kaiako ki ngā ākonga.",
+        "meaning": {
+          "ja": "先生は生徒たちに話しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngā mihi nui ki a koe mō tō āwhina.",
+        "meaning": {
+          "ja": "あなたの助けに心から感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kei te inu te wahine i te wai mātao.",
+        "meaning": {
+          "ja": "その女性は冷たい水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I hangaia te whare hou e ngā tāngata.",
+        "meaning": {
+          "ja": "新しい家は人々によって建てられました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ka hoki mātou ki te kāinga āpōpō.",
+        "meaning": {
+          "ja": "私たちは明日、家へ帰ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kei te mahi tōku pāpā i te māra.",
+        "meaning": {
+          "ja": "私の父は畑で働いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kāore au i te mōhio ki tōna ingoa.",
+        "meaning": {
+          "ja": "私はその人の名前を知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "He tino ātaahua te rangi i tēnei ata.",
+        "meaning": {
+          "ja": "今朝の空はとても美しいです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hawaiian",
+    "name": {
+      "ja": "ハワイ語"
+    },
+    "rank": 219,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "polynesian",
+      "isolating",
+      "analytic",
+      "vso",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Aloha kakahiaka, pehea ʻoe i kēia lā?",
+        "meaning": {
+          "ja": "おはようございます、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mahalo nui loa i kou kōkua ʻana mai.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ke heluhelu nei ke keiki i ka puke ma ka hale.",
+        "meaning": {
+          "ja": "子どもは家で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua ʻai nā haumāna i ka iʻa me ka poi.",
+        "meaning": {
+          "ja": "生徒たちは魚とポイを食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hele aku nei koʻu makuahine i ka mākeke.",
+        "meaning": {
+          "ja": "私の母は市場へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E aʻo ana ke kumu i ka ʻōlelo Hawaiʻi.",
+        "meaning": {
+          "ja": "先生はハワイ語を教えています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua inu ka wahine i ka wai anuanu.",
+        "meaning": {
+          "ja": "その女性は冷たい水を飲みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ke mele nei nā manu liʻiliʻi ma luna o ke kumulāʻau.",
+        "meaning": {
+          "ja": "小さな鳥たちが木の上で歌っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻAʻole au ʻike i kona inoa piha.",
+        "meaning": {
+          "ja": "私はその人のフルネームを知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua kūʻai mai ke kāne i nā pua nani.",
+        "meaning": {
+          "ja": "その男性は美しい花を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E ʻauʻau kai ana mākou ma Waikīkī i ka ʻauinalā.",
+        "meaning": {
+          "ja": "私たちは午後にワイキキで海水浴をする予定です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "He nani loa nā kuahiwi me ke kai uliuli.",
+        "meaning": {
+          "ja": "山々と青い海はとても美しいです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "samoan",
+    "name": {
+      "ja": "サモア語"
+    },
+    "rank": 220,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "polynesian",
+      "isolating",
+      "analytic",
+      "vso",
+      "ergative"
+    ],
+    "samples": [
+      {
+        "text": "Tālofa lava, ʻo ā mai ʻoe i le asō?",
+        "meaning": {
+          "ja": "こんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Faʻafetai tele lava mo lau fesoasoani.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sā fau e le tamāloa le fale fou.",
+        "meaning": {
+          "ja": "その男性は新しい家を建てました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻO loʻo faitau e le teine le tusi i le potu.",
+        "meaning": {
+          "ja": "その少女は部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sā ʻai e le tama le iʻa ma le talo.",
+        "meaning": {
+          "ja": "その少年は魚とタロイモを食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua puʻe e le leoleo le gaoi i le pō nei.",
+        "meaning": {
+          "ja": "警察官は今夜、泥棒を捕まえました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻO loʻo aʻoaʻo e le faiāʻoga le gagana Sāmoa.",
+        "meaning": {
+          "ja": "先生はサモア語を教えています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sā inu e le fafine le vai mālūlū.",
+        "meaning": {
+          "ja": "その女性は冷たい水を飲みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E alu loʻu tinā i le mākeki taeao.",
+        "meaning": {
+          "ja": "私の母は明日、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sā kiki e le tamaʻitaʻi le polo i le malae.",
+        "meaning": {
+          "ja": "その若い女性はグラウンドでボールを蹴りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻO loʻo moe le maile i lalo o le lāʻau.",
+        "meaning": {
+          "ja": "犬は木の下で眠っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua timu tele i Apia i le taeao nei.",
+        "meaning": {
+          "ja": "今朝、アピアでは激しい雨が降りました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tongan",
+    "name": {
+      "ja": "トンガ語"
+    },
+    "rank": 290,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "polynesian",
+      "isolating",
+      "analytic",
+      "vso",
+      "ergative"
+    ],
+    "samples": [
+      {
+        "text": "Mālō e lelei, ʻoku ke fēfē hake?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mālō ʻaupito hoʻo tokoni mai.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naʻe kai ʻe he tangatá ʻa e iká.",
+        "meaning": {
+          "ja": "その男性は魚を食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻOku akoʻi ʻe he faiakó ʻa e lea faka-Tongá.",
+        "meaning": {
+          "ja": "先生はトンガ語を教えています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naʻe kata ʻa e fefiné ʻi he falé.",
+        "meaning": {
+          "ja": "その女性は家の中で笑いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻOku mohe ʻa e tamasiʻí ʻi hono lokí.",
+        "meaning": {
+          "ja": "その子どもは自分の部屋で眠っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naʻe lau ʻe he taʻahiné ʻa e tohí.",
+        "meaning": {
+          "ja": "その少女はその本を読みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻOku inu ʻe he fānaú ʻa e vai momokó.",
+        "meaning": {
+          "ja": "子どもたちは冷たい水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuo fakatau ʻe heʻeku faʻeé ʻa e siainé ʻi he māketí.",
+        "meaning": {
+          "ja": "私の母は市場でバナナを買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Te mau ʻalu ki he matātahí ʻapongipongi.",
+        "meaning": {
+          "ja": "私たちは明日、浜辺へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naʻe langa ʻe he kau tufungá ʻa e fale foʻoú.",
+        "meaning": {
+          "ja": "大工たちは新しい家を建てました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻOku māfana pea fakaʻofoʻofa ʻa e ʻeá he ʻahó ni.",
+        "meaning": {
+          "ja": "今日は暖かくて素晴らしい天気です。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tahitian",
+    "name": {
+      "ja": "タヒチ語"
+    },
+    "rank": 290,
+    "tags": [
+      "focus",
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "polynesian",
+      "isolating",
+      "analytic",
+      "vso",
+      "nominative"
+    ],
+    "samples": [
+      {
+        "text": "Ia ora na, e aha tō ʻoe huru i teie mahana?",
+        "meaning": {
+          "ja": "こんにちは、今日の調子はいかがですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Māuruuru roa i tā ʻoe tauturu.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tē taiʻo nei te tamariʻi i te puta i roto i te fare.",
+        "meaning": {
+          "ja": "子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua tamaʻa te vahine i te iʻa e te ʻuru.",
+        "meaning": {
+          "ja": "その女性は魚とパンノキの実を食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E haere tātou i te pae miti i teie avatea.",
+        "meaning": {
+          "ja": "今日の昼、みんなで浜辺へ行きましょう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tē inu nei te tāne i te pape toʻetoʻe.",
+        "meaning": {
+          "ja": "その男性は冷たい水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua hoʻo mai tōʻu metua vahine i te māʻa i te mātete.",
+        "meaning": {
+          "ja": "私の母は市場で食べ物を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E aha te parau ʻāpī i Tahiti nei?",
+        "meaning": {
+          "ja": "ここタヒチで何か新しいニュースはありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tē haʻapiʻi nei te ʻorometua i te reo Tahiti.",
+        "meaning": {
+          "ja": "先生はタヒチ語を教えています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua taʻoto te ʻūrī i raro aʻe i te tumu rāʻau.",
+        "meaning": {
+          "ja": "犬は木の下で眠りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tei hea tō ʻoe fare i teie fenua?",
+        "meaning": {
+          "ja": "この島であなたの家はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʻAita vau i ʻite i tōna iʻoa.",
+        "meaning": {
+          "ja": "私はその人の名前を知りません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "warlpiri",
+    "name": {
+      "ja": "ワルピリ語"
+    },
+    "rank": 291,
+    "tags": [
+      "focus",
+      "natlang",
+      "pama-nyungan",
+      "agglutinative",
+      "free-order",
+      "ergative",
+      "case-rich",
+      "vowel-harmony"
+    ],
+    "samples": [
+      {
+        "text": "Ngarrkangku ka wawirri pantirni.",
+        "meaning": {
+          "ja": "男がカンガルーを槍で突いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Karntangku ka watiya pakarni walkurrurlu.",
+        "meaning": {
+          "ja": "女が斧で木を切っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Malikirli ka kurdu yarlkirni.",
+        "meaning": {
+          "ja": "犬が子どもを噛んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Watingki ka karli kijirni.",
+        "meaning": {
+          "ja": "男がブーメランを投げている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngaju karna mangarri ngarni.",
+        "meaning": {
+          "ja": "私は食べ物を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nyuntu kanpa Warlpiri wangkami.",
+        "meaning": {
+          "ja": "あなたはワルピリ語を話している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wawirri ka ngarrkangku nyanyi.",
+        "meaning": {
+          "ja": "カンガルーを男が見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngapa ka kurdungku ngarni.",
+        "meaning": {
+          "ja": "子どもが水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Karntajarrarlu kapala kuyu purrami.",
+        "meaning": {
+          "ja": "二人の女性が肉を焼いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yapa kalu nyinami ngurrangka.",
+        "meaning": {
+          "ja": "人々がキャンプに座っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuyu ka ngunami warlungka.",
+        "meaning": {
+          "ja": "肉が火の中に置かれている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kurdu ka parnkami ngurrakurra.",
+        "meaning": {
+          "ja": "子どもがキャンプへ向かって走っている。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "pitjantjatjara",
+    "name": {
+      "ja": "ピチャンチャチャラ語"
+    },
+    "rank": 291,
+    "tags": ["focus", "natlang", "pama-nyungan", "agglutinative", "sov", "ergative", "case-rich"],
+    "samples": [
+      {
+        "text": "Palya, nyuntu palya?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngayulu kapiku mukuringanyi.",
+        "meaning": {
+          "ja": "私は水が欲しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Watingku ngintaka pungu.",
+        "meaning": {
+          "ja": "男がオオトカゲを打った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tjanilu wati nyangu.",
+        "meaning": {
+          "ja": "チャニはその男を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tjitjingku mai ngalkuni.",
+        "meaning": {
+          "ja": "子どもが食べ物を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Papangku kuka ngalkungu.",
+        "meaning": {
+          "ja": "犬が肉を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kungkangku kapi tjikini.",
+        "meaning": {
+          "ja": "若い女性が水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngayulu ngurakutu anu.",
+        "meaning": {
+          "ja": "私はキャンプへ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nyuntu Pitjantjatjara wangkanyi.",
+        "meaning": {
+          "ja": "あなたはピチャンチャチャラ語を話している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Minyma panya ngurangka nyinanyi.",
+        "meaning": {
+          "ja": "あの女性はキャンプに座っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Watingku malu wakanu.",
+        "meaning": {
+          "ja": "男がカンガルーを槍で突いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wiya, ngayulu ngurpa.",
+        "meaning": {
+          "ja": "いいえ、私は知りません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "dyirbal",
+    "name": {
+      "ja": "ジルバル語"
+    },
+    "rank": 291,
+    "tags": [
+      "focus",
+      "natlang",
+      "pama-nyungan",
+      "agglutinative",
+      "free-order",
+      "ergative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Bayi yara baninyu.",
+        "meaning": {
+          "ja": "その男がやって来た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balan yibi nyinanyu.",
+        "meaning": {
+          "ja": "その女は座っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bayi guda yanu.",
+        "meaning": {
+          "ja": "その犬が行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balan jugumbil bangul yaranggu balgan.",
+        "meaning": {
+          "ja": "男がその女を叩いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bayi bargan bangul yaranggu buran.",
+        "meaning": {
+          "ja": "男がワラビーを見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balan yabu bangul ngumanggu buran.",
+        "meaning": {
+          "ja": "父が母を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bayi nguma banggun yabunggu buran.",
+        "meaning": {
+          "ja": "母が父を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balam mirrany bangul yaranggu dimbanyu.",
+        "meaning": {
+          "ja": "男が食用豆を運んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balam wuju banggun yibinggu wugan.",
+        "meaning": {
+          "ja": "女が木の実や野菜の食べ物を渡した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balan bana bangul gudanggu gunyjan.",
+        "meaning": {
+          "ja": "犬が水を飲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Balan buni banggun yabunggu buran.",
+        "meaning": {
+          "ja": "母が火を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bala diban bangul yaranggu dimbanyu.",
+        "meaning": {
+          "ja": "男がその石を運んだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "arrernte",
+    "name": {
+      "ja": "アレンテ語"
+    },
+    "rank": 292,
+    "tags": ["focus", "natlang", "pama-nyungan", "agglutinative", "sov", "ergative", "case-rich"],
+    "samples": [
+      {
+        "text": "Werte, unte mwerre?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayenge apmere Mparntwele aneme.",
+        "meaning": {
+          "ja": "私はアリススプリングスに住んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Artwele renhe areke.",
+        "meaning": {
+          "ja": "その男は彼を見ました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Arelhele merne ineke.",
+        "meaning": {
+          "ja": "その女は食べ物を手に入れました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ampele kere arlkweke.",
+        "meaning": {
+          "ja": "その子どもは肉を食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tyerrtyele kwatye antyweke.",
+        "meaning": {
+          "ja": "その人は水を飲みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Artwele angepe urrperle atweke.",
+        "meaning": {
+          "ja": "その男は黒いカラスを打ちました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayenge apmere werne alheme.",
+        "meaning": {
+          "ja": "私は家へ向かって行っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nthenhe werne unte alheme?",
+        "meaning": {
+          "ja": "あなたはどこへ向かって行っていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayenge lhere werne alheme kwatye inpetyeke.",
+        "meaning": {
+          "ja": "私は水を汲みに川へ行くところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unte nthenhe arenye?",
+        "meaning": {
+          "ja": "あなたはどこの出身ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "The akngwelye areke.",
+        "meaning": {
+          "ja": "私は犬を見ました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tiwi",
+    "name": {
+      "ja": "ティウィ語"
+    },
+    "rank": 292,
+    "tags": [
+      "focus",
+      "natlang",
+      "isolate",
+      "polysynthetic",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Awungana nginja mantani?",
+        "meaning": {
+          "ja": "友よ、元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nginja pupuni?",
+        "meaning": {
+          "ja": "あなたは元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nginja paruwani?",
+        "meaning": {
+          "ja": "昨夜はよく眠れましたか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngiya wiyi ngiminyiwani.",
+        "meaning": {
+          "ja": "私はあなたを助けます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngiya wiyi parlinginari nyiminjakurluwunyi.",
+        "meaning": {
+          "ja": "私は後であなたに会いに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pilikama ngarra arimikimirtiyarri?",
+        "meaning": {
+          "ja": "なぜ彼は怒っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pilikama nyirra ampirimikimirtiyarri?",
+        "meaning": {
+          "ja": "なぜ彼女は怒っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pilikama nginja karluwu kukunari?",
+        "meaning": {
+          "ja": "なぜあなたは元気がないのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngiya timani pili ngiya waya jana yiminipirni.",
+        "meaning": {
+          "ja": "具合が悪いので故郷へ帰ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngiya ngiripirtangaya ngini nginja ngimpirimirra.",
+        "meaning": {
+          "ja": "私はあなたが語る話に静かに耳を傾けます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Murikingirlimpangirrangurlimayi.",
+        "meaning": {
+          "ja": "君と私は眠りながら歩く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warta awatuwujingimangirrakupuraji yiripuwarta.",
+        "meaning": {
+          "ja": "朝、満ち潮が引いて陸地が現れている。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "enga",
+    "name": {
+      "ja": "エンガ語"
+    },
+    "rank": 292,
+    "tags": ["focus", "natlang", "papuan", "agglutinative", "sov", "ergative", "tonal"],
+    "samples": [
+      {
+        "text": "Akali dokome mena doko pia.",
+        "meaning": {
+          "ja": "その男はその豚を打った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Enda dokome akali doko kandelyamo.",
+        "meaning": {
+          "ja": "その女はその男を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Namba anda dokona pelyo.",
+        "meaning": {
+          "ja": "私はその家へ行っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Namba endaki nelyo.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nambame akali doko kandelyo.",
+        "meaning": {
+          "ja": "私はその男を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baame pii doko langilyamo.",
+        "meaning": {
+          "ja": "彼はその言葉を語っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Enda dokome ita doko kandeya.",
+        "meaning": {
+          "ja": "その女はその木を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Namba yuu dokona epelyo.",
+        "meaning": {
+          "ja": "私はその土地へ来ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Akali dokome endaki doko nelyamo.",
+        "meaning": {
+          "ja": "その男はその水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nambame pii doko langilyo.",
+        "meaning": {
+          "ja": "私はその話を伝えている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Enda doko anda dokona peya.",
+        "meaning": {
+          "ja": "その女はその家へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Akali doko yuu dokona epeya.",
+        "meaning": {
+          "ja": "その男はその土地へ来た。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kalam",
+    "name": {
+      "ja": "カラム語"
+    },
+    "rank": 293,
+    "tags": ["focus", "natlang", "papuan", "agglutinative", "sov", "nominative"],
+    "samples": [
+      {
+        "text": "Yad am mon pk d ap ay-p-yn.",
+        "meaning": {
+          "ja": "私は薪を取りに行って運んできた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gos koŋay nŋ-b-in.",
+        "meaning": {
+          "ja": "私はいろいろ考え込んで心配している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Basd skop am kmn pk d ap ad ñb-elgp-al.",
+        "meaning": {
+          "ja": "私たちの遠い祖先は森の獲物を狩って調理して食べていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yad tap ñb nŋ-b-in.",
+        "meaning": {
+          "ja": "私はその食べ物を味見した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yad d nŋ-b-in.",
+        "meaning": {
+          "ja": "私はそれに触れて確かめた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "B ak mon tb lak g-p.",
+        "meaning": {
+          "ja": "その男は木を斧で割った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yad katp md-p-yn.",
+        "meaning": {
+          "ja": "私は家にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nuk wog g-sp.",
+        "meaning": {
+          "ja": "彼は畑の仕事をしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bin ak am tap d ap ñb-p.",
+        "meaning": {
+          "ja": "その女は食べ物を取りに行って戻って食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nad kmn nŋ-b-an.",
+        "meaning": {
+          "ja": "あなたは森の動物を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kayn ak katp ap md-p.",
+        "meaning": {
+          "ja": "その犬は家に来て居座っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yad b ak ag nŋ-b-in.",
+        "meaning": {
+          "ja": "私はその男に尋ねた。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tok-pisin",
+    "name": {
+      "ja": "トク・ピシン"
+    },
+    "rank": 262,
+    "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Moning tru, yu stap gut o nogat?",
+        "meaning": {
+          "ja": "おはようございます、元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tenkyu tru long gutpela helpim bilong yu.",
+        "meaning": {
+          "ja": "親切に助けてくれて本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi laik go long maket bilong baim pis na kaukau.",
+        "meaning": {
+          "ja": "魚とサツマイモを買いに市場へ行きたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Em i kaikai rais wantaim kumu pinis.",
+        "meaning": {
+          "ja": "彼はもうご飯と青菜を食べ終えました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ol pikinini i pilai bal long graun klostu long skul.",
+        "meaning": {
+          "ja": "子どもたちは学校の近くの広場でボール遊びをしています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yu save toktok long Tok Pisin o nogat?",
+        "meaning": {
+          "ja": "あなたはトク・ピシンを話せますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Haus bilong papa bilong mi i stap longwe liklik.",
+        "meaning": {
+          "ja": "私の父の家は少し遠くにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi no inap kam long bung tumora bikos mi gat wok.",
+        "meaning": {
+          "ja": "仕事があるので、明日の集まりには来られません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wanem nem bilong dispela ples hia?",
+        "meaning": {
+          "ja": "この場所の名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mipela i dring kolwara bihain long hatwok long gaden.",
+        "meaning": {
+          "ja": "私たちは畑での重労働のあと冷たい水を飲みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ren i pundaun strong tumas long dispela apinun.",
+        "meaning": {
+          "ja": "今日の午後はとても強い雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yumi mas lukautim gut bus na solwara bilong yumi.",
+        "meaning": {
+          "ja": "私たちは自分たちの森と海を大切にしなければなりません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

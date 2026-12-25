@@ -50,6 +50,23 @@ describe("content integrity", () => {
     for (const tag of Object.keys(tagNames)) {
       expect(db.entries.some((e) => e.tags.includes(tag))).toBe(true);
     }
+    const natlangs = db.entries.filter((e) => e.tags.includes("natlang"));
+    expect(natlangs.length).toBe(200);
+    for (const key of [
+      "japanese",
+      "english",
+      "mandarin",
+      "arabic",
+      "swahili",
+      "basque",
+      "quechua",
+      "hixkaryana",
+      "inuktitut",
+      "cherokee",
+      "sumerian",
+    ]) {
+      expect(db.byId.has(key)).toBe(true);
+    }
   });
   it("bad links, short decks, duplicate samples, missing translations, and unsupported tags fail the build", () => {
     const input = at(db.entries, 0);

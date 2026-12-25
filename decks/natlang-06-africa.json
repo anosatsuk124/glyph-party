@@ -1,0 +1,3199 @@
+[
+  {
+    "id": "amharic",
+    "name": {
+      "ja": "アムハラ語"
+    },
+    "rank": 183,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ሰላም፣ እንዴት ነህ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "በጣም አመሰግናለሁ።",
+        "meaning": {
+          "ja": "どうもありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ዛሬ ዝናብ እየዘነበ ነው።",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "አንድ ብርጭቆ ቀዝቃዛ ውሃ ስጠኝ።",
+        "meaning": {
+          "ja": "冷たい水を一杯ください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "እናቴ በየጠዋቱ ትኩስ ቡና ታፈላለች።",
+        "meaning": {
+          "ja": "母は毎朝温かいコーヒーを淹れます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ነገ ጠዋት ወደ ገበያ እሄዳለሁ።",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ትናንት ማታ አዲስ መጽሐፍ አነበብኩ።",
+        "meaning": {
+          "ja": "昨日の夜、新しい本を読みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ይህ እንጀራና ወጥ በጣም ጣፋጭ ነው።",
+        "meaning": {
+          "ja": "このインジェラとシチューはとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "እኔ ሥጋ አልበላም።",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ወደ ከተማ የሚሄደው መንገድ የትኛው ነው?",
+        "meaning": {
+          "ja": "町へ行く道はどれですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "በተራራው ላይ ቀዝቃዛ ነፋስ ይነፍሳል።",
+        "meaning": {
+          "ja": "山の上では冷たい風が吹いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ይቅርታ፣ ስምህ ማን ነው?",
+        "meaning": {
+          "ja": "すみません、お名前は何ですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tigrinya",
+    "name": {
+      "ja": "ティグリニャ語"
+    },
+    "rank": 280,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ከመይ ኣለኻ? ኣነ ደሓን እየ።",
+        "meaning": {
+          "ja": "お元気ですか？私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ብዙሕ የቐንየለይ።",
+        "meaning": {
+          "ja": "どうもありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ሎሚ ንግሆ ብዙሕ ማይ ይዘንብ ኣሎ።",
+        "meaning": {
+          "ja": "今日の朝はたくさん雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ንስኻ ሻሂ ዲኻ ትፈቱ ወይስ ቡን?",
+        "meaning": {
+          "ja": "あなたは紅茶とコーヒーのどちらが好きですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "እቲ ቆልዓ ጽቡቕ ጸባ ይፈቱ እዩ።",
+        "meaning": {
+          "ja": "その子どもはおいしい牛乳が好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ጽባሕ ናብ ዕዳጋ ክኸይድ እየ።",
+        "meaning": {
+          "ja": "明日、市場へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ኣደይ ኣብ ገዛ እንጌራ ትስንክት ኣላ።",
+        "meaning": {
+          "ja": "母は家でインジェラを焼いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ንስኻ ኣበይ ትነብር ኣለኻ?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ሎሚ ናብ ስራሕ ኣይከይድን እየ።",
+        "meaning": {
+          "ja": "今日は仕事へ行きません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ሓወይ ኣብ ቤት ትምህርቲ መጽሓፍ የንብብ ኣሎ።",
+        "meaning": {
+          "ja": "弟は学校で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "እዚ ቡን ብጣዕሚ ጥዑም እዩ።",
+        "meaning": {
+          "ja": "このコーヒーはとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "በጃኻ፣ ናብ ከተማ ዝወስድ መገዲ ኣበይ ኣሎ?",
+        "meaning": {
+          "ja": "すみませんが、町へ行く道はどこにありますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "somali",
+    "name": {
+      "ja": "ソマリ語"
+    },
+    "rank": 227,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "cushitic",
+      "agglutinative",
+      "fusional",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Subax wanaagsan, sidee tahay?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aad baad u mahadsan tahay.",
+        "meaning": {
+          "ja": "どうもありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maanta roob baa da'aya.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Shaah kulul oo caano leh baan rabaa.",
+        "meaning": {
+          "ja": "ミルク入りの温かい紅茶が欲しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hooyaday baa qado macaan karisay.",
+        "meaning": {
+          "ja": "母がおいしい昼食を作りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qiimaha muuska suuqa waa imisa?",
+        "meaning": {
+          "ja": "市場のバナナの値段はいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xalay xiddiguhu samada way ka ifayeen.",
+        "meaning": {
+          "ja": "昨夜、星々が空で輝いていました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cuntadan aad bay u macaan tahay.",
+        "meaning": {
+          "ja": "この料理はとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Anigu ma cabbo qaxwo habeenkii.",
+        "meaning": {
+          "ja": "私は夜にコーヒーを飲みません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Magacaagu waa maxay?",
+        "meaning": {
+          "ja": "あなたのお名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qorraxdu maanta aad bay u kulushahay.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saaxiibkay ayaa shaah iyo rooti keenay.",
+        "meaning": {
+          "ja": "友達がお茶とパンを持ってきました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "oromo",
+    "name": {
+      "ja": "オロモ語"
+    },
+    "rank": 228,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "cushitic",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Akkam jirta? Ani nagaa koo ti.",
+        "meaning": {
+          "ja": "お元気ですか？私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baay'ee galatoomi.",
+        "meaning": {
+          "ja": "どうもありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Har'a bokkaan roobaa jira.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lagni kun bishaan qulqulluu qaba.",
+        "meaning": {
+          "ja": "この川には澄んだ水があります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Haati koo ganama hunda buna danfisti.",
+        "meaning": {
+          "ja": "母は毎朝コーヒーを沸かします。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Boru ganama gara gabaa nan deema.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mucaan mana keessatti kitaaba dubbisaa jira.",
+        "meaning": {
+          "ja": "その子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoolaa fi re'een dirree keessa dheedaa jiru.",
+        "meaning": {
+          "ja": "羊とヤギが草原で草を食べています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ani halkan buna hin dhugu.",
+        "meaning": {
+          "ja": "私は夜にコーヒーを飲みません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maqaan kee eenyu?",
+        "meaning": {
+          "ja": "あなたのお名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Har'a qilleensi baay'ee ho'aa dha.",
+        "meaning": {
+          "ja": "今日は天気がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dhiifama, karaan gara magaalaa deemu kam?",
+        "meaning": {
+          "ja": "すみません、町へ行く道はどれですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kabyle",
+    "name": {
+      "ja": "カビル語"
+    },
+    "rank": 280,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "berber",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Azul fell-ak, amek tettiliḍ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tanemmirt aṭas ɣef tallelt-ik.",
+        "meaning": {
+          "ja": "手伝ってくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ass-a yekkat ugeffur deg taddart.",
+        "meaning": {
+          "ja": "今日は村で雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bɣiɣ ad sweɣ aman isemmaḍen.",
+        "meaning": {
+          "ja": "冷たい水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tessewway yemma seksu deg uxxam.",
+        "meaning": {
+          "ja": "母は家でクスクスを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Azekka ṣṣbeḥ ad ruḥeɣ ɣer ssuq.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yeqqar uqcic adlis deg texxamt.",
+        "meaning": {
+          "ja": "その少年は部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ur ssineɣ ara abrid ɣer temdint.",
+        "meaning": {
+          "ja": "町へ行く道を知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ččiɣ aɣrum d zzit n uzemmur.",
+        "meaning": {
+          "ja": "パンとオリーブオイルを食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Anda tzedɣeḍ di tmurt?",
+        "meaning": {
+          "ja": "この国のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Teẓriḍ ameddakel-iw deg ubrid?",
+        "meaning": {
+          "ja": "道で私の友達を見かけましたか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yeɛǧeb-iyi wučči-agi aṭas.",
+        "meaning": {
+          "ja": "この料理はとても気に入りました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tamazight",
+    "name": {
+      "ja": "タマジクト語"
+    },
+    "rank": 281,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "berber",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "ⴰⵣⵓⵍ, ⵎⴰⵏⵣⴰⴽⵉⵏ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵜⴰⵏⵎⵎⵉⵔⵜ ⴱⴰⵀⵔⴰ.",
+        "meaning": {
+          "ja": "どうもありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⴰⵙⵙⴰ ⵉⵍⵍⴰ ⵓⵏⵥⴰⵕ.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵔⵉⵖ ⴰⴷ ⵙⵡⵖ ⴰⵎⴰⵏ ⵉⵚⵎⵎⵉⴹⵏ.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⴷⴰ ⵜⵙⵙⵏⵡⴰ ⵉⵎⵎⴰ ⴰⵖⵔⵓⵎ ⴳ ⵜⴳⵎⵎⵉ.",
+        "meaning": {
+          "ja": "母は家でパンを焼いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⴰⵙⴽⴽⴰ ⴰⴷ ⴷⴷⵓⵖ ⵙ ⵓⴳⴰⴷⴰⵣ.",
+        "meaning": {
+          "ja": "明日、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⴷⴰ ⵢⴰⵇⵇⵔⴰ ⵓⵔⴱⴰ ⴰⴷⵍⵉⵙ ⴳ ⵜⵉⵏⵎⵍ.",
+        "meaning": {
+          "ja": "その少年は学校で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵓⵔ ⵔⵉⵖ ⴰⴷ ⴷⴷⵓⵖ ⴰⵙⵙⴰ.",
+        "meaning": {
+          "ja": "今日は行きたくありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵎⴰ ⵉⴳⴰⵏ ⵉⵙⵎ ⵏⵏⴽ?",
+        "meaning": {
+          "ja": "あなたのお名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵎⴰⵏⵉ ⴳ ⵜⵣⴷⵖⵜ?",
+        "meaning": {
+          "ja": "どこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⴰⵙⵙⴰ ⵜⵔⵖⴰ ⵜⴼⵓⴽⵜ ⴱⴰⵀⵔⴰ.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ⵙⵖⵉⵖ ⵜⴰⵣⴰⵔⵜ ⴷ ⵡⵓⴷⵉ ⴳ ⵓⴳⴰⴷⴰⵣ.",
+        "meaning": {
+          "ja": "市場でイチジクとバターを買いました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hausa",
+    "name": {
+      "ja": "ハウサ語"
+    },
+    "rank": 222,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ina kwana? Lafiya ƙalau.",
+        "meaning": {
+          "ja": "おはようございます。とても元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na gode ƙwarai da gaske.",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ana ruwan sama a yau.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nawa ne kuɗin wannan mangwaro?",
+        "meaning": {
+          "ja": "このマンゴーはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mahaifiyata tana dafa abinci mai daɗi a gida.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gobe da safe zan tafi kasuwa.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yaron yana karanta littafi a ɗaki.",
+        "meaning": {
+          "ja": "その男の子は部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ban taɓa ganin wannan tsuntsu ba.",
+        "meaning": {
+          "ja": "この鳥を一度も見たことがありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Menene sunanka?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A ina kake zaune?",
+        "meaning": {
+          "ja": "どこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yau rana tana da zafi sosai.",
+        "meaning": {
+          "ja": "今日は日差しがとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yaran suna ɓoye a bayan bishiya.",
+        "meaning": {
+          "ja": "子どもたちが木の後ろに隠れています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "coptic",
+    "name": {
+      "ja": "コプト語"
+    },
+    "rank": 281,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "classical",
+      "agglutinative",
+      "svo",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ϯⲣⲏⲛⲏ ⲛⲁⲕ, ⲡⲁⲥⲟⲛ.",
+        "meaning": {
+          "ja": "兄弟よ、あなたに平和がありますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ϯϣⲡϩⲙⲟⲧ ⲛⲧⲟⲟⲧⲕ ⲉⲙⲁⲧⲉ.",
+        "meaning": {
+          "ja": "あなたに深く感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲡϩⲱⲟⲩ ⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ ⲙⲡⲟⲟⲩ.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ϯⲟⲩⲱϣ ⲉⲥⲱ ⲛⲟⲩⲙⲟⲟⲩ ⲉϥⲕⲏⲃ.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲁ ⲧⲁⲙⲁⲁⲩ ⲧⲁⲙⲓⲟ ⲛⲟⲩⲟⲉⲓⲕ ϩⲙ ⲡⲏⲓ.",
+        "meaning": {
+          "ja": "母は家でパンを作りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ϯⲛⲁⲃⲱⲕ ⲉⲡϯⲙⲉ ⲛⲣⲁⲥⲧⲉ.",
+        "meaning": {
+          "ja": "明日、村へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲡϣⲏⲣⲉ ⲱϣ ⲙⲡϫⲱⲱⲙⲉ ϩⲙ ⲡⲏⲓ.",
+        "meaning": {
+          "ja": "その子どもは家で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲛϯⲥⲱ ⲛⲟⲩⲏⲣⲡ ⲁⲛ.",
+        "meaning": {
+          "ja": "私はワインを飲みません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲛⲓⲙ ⲡⲉ ⲡⲉⲕⲣⲁⲛ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲉⲕⲟⲩⲏϩ ⲧⲱⲛ?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲡⲣⲏ ϣⲁ ⲉϫⲙ ⲡⲕⲁϩ ⲙⲡⲟⲟⲩ.",
+        "meaning": {
+          "ja": "今日、太陽が大地の上に昇ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ⲁⲓⲛⲁⲩ ⲉⲡⲁϣⲃⲏⲣ ϩⲓ ⲧⲉϩⲓⲏ.",
+        "meaning": {
+          "ja": "私は道で友達を見かけました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "swahili",
+    "name": {
+      "ja": "スワヒリ語"
+    },
+    "rank": 126,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Habari za asubuhi, hujambo?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Asante sana kwa msaada wako.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bahari ina mawimbi makubwa leo.",
+        "meaning": {
+          "ja": "今日は海の波が大きいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ningependa kikombe cha chai ya tangawizi.",
+        "meaning": {
+          "ja": "ショウガ入りの紅茶を一杯いただきたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mama yangu anapika chakula kitamu jikoni.",
+        "meaning": {
+          "ja": "母は台所でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kesho asubuhi nitaenda sokoni kununua matunda.",
+        "meaning": {
+          "ja": "明日の朝、果物を買いに市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndege wadogo wanaimba juu ya mti.",
+        "meaning": {
+          "ja": "小さな鳥たちが木の上で歌っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sipendi kahawa yenye sukari nyingi.",
+        "meaning": {
+          "ja": "砂糖のたくさん入ったコーヒーは好きではありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jina lako ni nani?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unaishi wapi kwa sasa?",
+        "meaning": {
+          "ja": "今はどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Leo jua ni kali sana.",
+        "meaning": {
+          "ja": "今日は日差しがとても強いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Samahani, basi la kwenda mjini linafika saa ngapi?",
+        "meaning": {
+          "ja": "すみません、町へ行くバスは何時に到着しますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "zulu",
+    "name": {
+      "ja": "ズールー語"
+    },
+    "rank": 225,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal",
+      "click"
+    ],
+    "samples": [
+      {
+        "text": "Sawubona, unjani namhlanje?",
+        "meaning": {
+          "ja": "こんにちは、今日の調子はいかがですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngiyabonga kakhulu ngosizo lwakho.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Namhlanje imvula iyana kakhulu.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngicela amanzi abandayo, ngomile.",
+        "meaning": {
+          "ja": "冷たい水をください、喉が渇きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ugogo ulandisa abazukulu indaba emnandi.",
+        "meaning": {
+          "ja": "祖母が孫たちに楽しいお話を聞かせています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kusasa ekuseni ngizoya emakethe.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Izinkomo ziphuza amanzi emfuleni.",
+        "meaning": {
+          "ja": "牛たちが川で水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mina angiyidli inyama.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngixoxa nomngane wami esikoleni.",
+        "meaning": {
+          "ja": "私は学校で友達と話しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngizoqala umsebenzi omusha ngesonto elizayo.",
+        "meaning": {
+          "ja": "来週から新しい仕事を始めます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngabe ilanga liyashisa namhlanje?",
+        "meaning": {
+          "ja": "今日は太陽が暑いですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cha, angikwazi ukuhamba nawe manje.",
+        "meaning": {
+          "ja": "いいえ、今はあなたと一緒に行けません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "xhosa",
+    "name": {
+      "ja": "コサ語"
+    },
+    "rank": 226,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal",
+      "click"
+    ],
+    "samples": [
+      {
+        "text": "Molo, unjani? Ndiyaphila, enkosi.",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Enkosi kakhulu ngoncedo lwakho.",
+        "meaning": {
+          "ja": "ご親切な助けに本当に感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndiva imvula inetha phandle ngoku.",
+        "meaning": {
+          "ja": "今、外で雨が降っているのが聞こえます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndicela amanzi abandayo, ndinxaniwe.",
+        "meaning": {
+          "ja": "冷たい水をください、喉が渇きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Utata usebenza egadini emva kwemini.",
+        "meaning": {
+          "ja": "父は午後、庭で働いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngomso kusasa ndiza kuya evenkileni.",
+        "meaning": {
+          "ja": "明日の朝、店へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Inkwenkwe ifunda incwadi egumbini.",
+        "meaning": {
+          "ja": "その少年は部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mna andithandi ikofu enoshukela.",
+        "meaning": {
+          "ja": "私は砂糖入りのコーヒーが好きではありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndiyathanda ukuncokola nomhlobo wam.",
+        "meaning": {
+          "ja": "私は友達とおしゃべりするのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndiza kuqala umsebenzi omtsha kwiveki ezayo.",
+        "meaning": {
+          "ja": "来週から新しい仕事を始めます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hayi, akukho ngxaki kwaphela.",
+        "meaning": {
+          "ja": "いいえ、まったく問題ありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Uxolo, uhlala phi kule dolophu?",
+        "meaning": {
+          "ja": "すみません、この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "shona",
+    "name": {
+      "ja": "ショナ語"
+    },
+    "rank": 281,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Mangwanani, makadii henyu?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndinotenda zvikuru nerubatsiro rwenyu.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nhasi mvura iri kunaya zvakanyanya.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mvura yemurwizi yakachena zvikuru.",
+        "meaning": {
+          "ja": "川の水はとても澄んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Amai vangu vari kubika sadza nenyama.",
+        "meaning": {
+          "ja": "母はサザと肉を料理しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mangwana mangwanani ndichaenda kumusika.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mukomana ari kuverenga bhuku mumba.",
+        "meaning": {
+          "ja": "その少年は家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Handisati ndaona gomo rakakura kudai.",
+        "meaning": {
+          "ja": "こんなに大きな山は今まで見たことがありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zita rako ndiani?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Munogara kupi mudhorobha rino?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Huku dziri kutsvaga chikafu pachivanze.",
+        "meaning": {
+          "ja": "鶏たちが庭で餌を探しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndasvika kumusha zvakanaka nezuro manheru.",
+        "meaning": {
+          "ja": "昨日の夕方、無事に故郷へ到着しました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kinyarwanda",
+    "name": {
+      "ja": "ルワンダ語"
+    },
+    "rank": 282,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Mwaramutse, amakuru yanyu? Ni meza.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Murakoze cyane ku bufasha bwanyu.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iyi misozi ni myiza cyane mu gitondo.",
+        "meaning": {
+          "ja": "朝のこの丘陵はとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndashaka kunywa amazi akonje.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mama arateka ibiryo biryoshye mu gikoni.",
+        "meaning": {
+          "ja": "母は台所でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ejo mu gitondo nzajya ku isoko.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abana barakina umupira ku kibuga.",
+        "meaning": {
+          "ja": "子どもたちが広場でボール遊びをしています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sinshobora gusohoka kuko imvura iragwa.",
+        "meaning": {
+          "ja": "雨が降っているので外出できません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Witwa nde, nshuti yanjye?",
+        "meaning": {
+          "ja": "友達よ、あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Utuye he muri uyu mujyi?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Uyu munsi izuba riraka cyane.",
+        "meaning": {
+          "ja": "今日は太陽がとても照りつけています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nkunda kunywa icyayi gishyushye mu gitondo.",
+        "meaning": {
+          "ja": "私は朝に温かい紅茶を飲むのが好きです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "luganda",
+    "name": {
+      "ja": "ガンダ語"
+    },
+    "rank": 282,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Wasuze otya nno? Nsuze bulungi.",
+        "meaning": {
+          "ja": "おはようございます。よく眠れて元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Webale nnyo okunnyamba.",
+        "meaning": {
+          "ja": "手伝ってくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Leero enkuba etonnya nnyo.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Njagala kunywa amazzi agannyogoga.",
+        "meaning": {
+          "ja": "冷たい水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maama afumba amatooke n'ebinyebwa mu ffumbiro.",
+        "meaning": {
+          "ja": "母は台所でマトケとピーナッツソースを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Enkya ku makya nja kugenda mu katale.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abavubi bavuba ebyennyanja ku nnyanja.",
+        "meaning": {
+          "ja": "漁師たちが湖で魚を釣っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nze sirya nnyama.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Erinnya lyo ggwe ani?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Obeera wa mu kibuga kino?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Akawungeezi kano empewo ennyogoga nnyo.",
+        "meaning": {
+          "ja": "今日の夕方は風がとても涼しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buli lunaku ŋŋenda ku ssomero ne mukwano gwange.",
+        "meaning": {
+          "ja": "毎日、友達と一緒に学校へ行きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "lingala",
+    "name": {
+      "ja": "リンガラ語"
+    },
+    "rank": 282,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Mbote, sango nini? Nazali malamu.",
+        "meaning": {
+          "ja": "こんにちは、調子はどうですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Matondi mingi mpo na lisalisi na yo.",
+        "meaning": {
+          "ja": "手伝ってくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lelo mbula ezali kobeta mingi.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Masuwa ezali kotambola na ebale monene.",
+        "meaning": {
+          "ja": "船が大きな川を進んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mama azali kolamba bilei ya elengi na ndako.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lobi na ntongo nakokende na zando.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwana azali kotanga buku na kelasi.",
+        "meaning": {
+          "ja": "子どもは学校で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngai nayebi nzela yango te.",
+        "meaning": {
+          "ja": "私はその道を知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kombo na yo nani?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ofandaka wapi na engumba oyo?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bato bazali koyemba mpe kobina na feti.",
+        "meaning": {
+          "ja": "人々がお祭りで歌って踊っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Limbisa ngai, nzela ya kokende na ebale ezali wapi?",
+        "meaning": {
+          "ja": "すみません、川へ行く道はどこですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "chichewa",
+    "name": {
+      "ja": "チェワ語"
+    },
+    "rank": 283,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Moni, muli bwanji? Ndili bwino, zikomo.",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zikomo kwambiri chifukwa cha thandizo lanu.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lero mvula ikugwa kwambiri.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nsomba za m'nyanja zili zokoma kwambiri.",
+        "meaning": {
+          "ja": "湖の魚はとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Amayi anga akuphika nsima ndi ndiwo zokoma.",
+        "meaning": {
+          "ja": "母はシマとおいしいおかずを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mawa m'mawa ndidzapita ku msika.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ana akusewera panja pa nyumba.",
+        "meaning": {
+          "ja": "子どもたちが家の外で遊んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ine sindimadya nyama.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dzina lanu ndani?",
+        "meaning": {
+          "ja": "お名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mumakhala kuti m'mudzi uno?",
+        "meaning": {
+          "ja": "この村のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lero kuli kutentha kwambiri.",
+        "meaning": {
+          "ja": "今日はとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chonde, ndionetseni njira yopita ku nyanja.",
+        "meaning": {
+          "ja": "すみませんが、湖へ行く道を教えてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sesotho",
+    "name": {
+      "ja": "ソト語"
+    },
+    "rank": 283,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "bantu",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "click"
+    ],
+    "samples": [
+      {
+        "text": "Lumela, o phela joang? Ke phela hantle.",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ke a leboha haholo ka thuso ea hao.",
+        "meaning": {
+          "ja": "助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kajeno pula e a na haholo.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lehloa le khetheha lithabeng mariha.",
+        "meaning": {
+          "ja": "冬になると山々に雪が降ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mme o pheha lijo tse monate ka tlung.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hosane hoseng ke tla ea lebenkeleng.",
+        "meaning": {
+          "ja": "明日の朝、店へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pere e matha ka lebelo naheng.",
+        "meaning": {
+          "ja": "馬が草原を速く走っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nna ha ke je nama.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lebitso la hao ke mang?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "O lula kae motseng ona?",
+        "meaning": {
+          "ja": "この村のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ke tla qala mosebetsi o mocha beke e tlang.",
+        "meaning": {
+          "ja": "来週から新しい仕事を始めます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ke qetile ho ngola lengolo la ka maobane.",
+        "meaning": {
+          "ja": "昨日、手紙を書き終えました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "yoruba",
+    "name": {
+      "ja": "ヨルバ語"
+    },
+    "rank": 223,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal"
+    ],
+    "samples": [
+      {
+        "text": "Ẹ káàárọ̀, báwo ni? Àlàáfíà ni mo wà.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ẹ ṣé púpọ̀ fún ìrànlọ́wọ́ yín.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Òjò ń rọ̀ lónìí.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eélòó ni ọsàn yìí lọ́jà?",
+        "meaning": {
+          "ja": "市場でこのオレンジはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ìyá mi ń se oúnjẹ dídùn nílé.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Èmi yóò lọ sí ọjà lọ́la ní àárọ̀.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Àwọn ọmọdé ń ṣeré ní ìta ilé.",
+        "meaning": {
+          "ja": "子どもたちが家の外で遊んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Èmi kì í jẹ ẹran.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kí ni orúkọ rẹ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Níbo ni o ń gbé nínú ìlú yìí?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Oṣùpá ń tàn lójú ọ̀run lálẹ́ yìí.",
+        "meaning": {
+          "ja": "今夜は夜空に月が輝いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ẹ jọ̀wọ́, báwo ni mo ṣe lè dé ibùdó ọkọ̀?",
+        "meaning": {
+          "ja": "すみません、バス停へはどう行けばいいですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "igbo",
+    "name": {
+      "ja": "イボ語"
+    },
+    "rank": 224,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "vowel-harmony"
+    ],
+    "samples": [
+      {
+        "text": "Ụtụtụ ọma, kedu ka ị dị? Adị m mma.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Daalụ nke ukwuu maka enyemaka gị.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mmiri na-ezo taa.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Achọrọ m ịṅụ mmiri oyi.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nne m na-esi ji na ofe egusi n'ụlọ.",
+        "meaning": {
+          "ja": "母は家でヤムイモとエグシスープを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Echi n'ụtụtụ m ga-aga ahịa.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ụmụaka na-egwu egwu n'ezi.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Anaghị m eri anụ.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gịnị bụ aha gị?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ebee ka i bi n'obodo a?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ọnwa na-enwu nke ọma n'abalị a.",
+        "meaning": {
+          "ja": "今夜は月が明るく輝いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Biko, gosị m ụzọ na-aga ọdụ ụgbọala.",
+        "meaning": {
+          "ja": "すみませんが、バス停へ行く道を教えてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "akan",
+    "name": {
+      "ja": "アカン語"
+    },
+    "rank": 283,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "isolating",
+      "svo",
+      "nominative",
+      "tonal",
+      "vowel-harmony"
+    ],
+    "samples": [
+      {
+        "text": "Maakye, ɛte sɛn? Me ho yɛ.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meda wo ase paa wɔ wo mmoa ho.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɛnnɛ nsuo retɔ paa.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bɔrɔdeɛ yi yɛ sɛn wɔ dwa so?",
+        "meaning": {
+          "ja": "市場でこのプランテンはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me maame resi fufuo wɔ fie.",
+        "meaning": {
+          "ja": "母は家でフフをついています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɔkyena anɔpa merekɔ dwa so.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abɔfra no rekenkan nwoma wɔ dan mu.",
+        "meaning": {
+          "ja": "その子どもは部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me deɛ, menni nam.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wo din de sɛn?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wote he wɔ kuro yi mu?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Anadwo yi bosome no hyerɛn paa.",
+        "meaning": {
+          "ja": "今夜は月がとても明るく輝いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mepa wo kyɛw, kwan bɛn na ɛkɔ lɔre gyinabea?",
+        "meaning": {
+          "ja": "すみませんが、バス停へはどの道を行けばいいですか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ewe",
+    "name": {
+      "ja": "エウェ語"
+    },
+    "rank": 284,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal"
+    ],
+    "samples": [
+      {
+        "text": "Ŋdi na wò, efɔa? Ɛ̃, mefɔ nyuie.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？はい、元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Akpe kakaka ɖe wò kpekpeɖeŋu ta.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tsi le dzadzam egbe.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tɔdziʋu la le zɔzɔm le tɔsisi la dzi.",
+        "meaning": {
+          "ja": "小舟が川の上を進んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dada le nu ɖam le aƒe me.",
+        "meaning": {
+          "ja": "母は家で料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mayi asi me etsɔ ŋdi.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɖevi la le agbalẽ xlẽm le xɔ me.",
+        "meaning": {
+          "ja": "その子どもは部屋で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nyemeɖua lã o.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ŋkɔwò ɖe?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Afi ka nènɔna le du sia me?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɣletiviwo le keklẽm le dziƒo zã sia.",
+        "meaning": {
+          "ja": "今夜、星々が空で輝いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meɖe kuku, ʋu ʋɔ la nam.",
+        "meaning": {
+          "ja": "すみませんが、ドアを開けてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "wolof",
+    "name": {
+      "ja": "ウォロフ語"
+    },
+    "rank": 229,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "vowel-harmony",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Nanga def? Mangi fi rekk.",
+        "meaning": {
+          "ja": "お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jërëjëf bu baax ci ndimbal li.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tey dafa taw bu baax.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dama bëgg naan àttaaya bu tàng.",
+        "meaning": {
+          "ja": "温かいアタイヤ（ミントティー）が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yaay mu ngi togg ceebu jën ci kër gi.",
+        "meaning": {
+          "ja": "母は家でチェブジェンを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Suba ci teel dinaa dem marse.",
+        "meaning": {
+          "ja": "明日の朝早く市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Géej gi dafa neex lool ci ngoon.",
+        "meaning": {
+          "ja": "夕方の海はとても気持ちいいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Man duma lekk yàpp.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naka nga tudd?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fan nga dëkk ci dëkk bii?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tey jant bi dafa tàng lool.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baal ma, kañ la oto bi di ñëw?",
+        "meaning": {
+          "ja": "すみません、車はいつ来ますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "fula",
+    "name": {
+      "ja": "フラニ語"
+    },
+    "rank": 284,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "No mbadda? Jam tan, miɗo selli.",
+        "meaning": {
+          "ja": "お元気ですか？おかげさまで元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A jaaraama no feewi e ballal maa.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hannde toɓo ngoo ina toɓa no feewi.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na'i ɗii ina njara ndiyam e maayo.",
+        "meaning": {
+          "ja": "牛たちが川で水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Neene am ina defa ñaamdu welndu e nder suudu.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Janngo subaka maa mi yah luumo.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɓiɗɗo oo ina jannga deftere e nder suudu.",
+        "meaning": {
+          "ja": "その子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi anndaa innde ndee saare.",
+        "meaning": {
+          "ja": "私はこの村の名前を知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hol ko woni innde maa?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hol to koɗɗaa e ngoo wuro?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wuro ngoo ina ŋarɗi no feewi.",
+        "meaning": {
+          "ja": "この町はとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Miɗo yiɗi ƴamde ma laawol ngol yahata to maayo.",
+        "meaning": {
+          "ja": "川へ行く道をあなたに尋ねたいのですが。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "bambara",
+    "name": {
+      "ja": "バンバラ語"
+    },
+    "rank": 285,
+    "tags": [
+      "focus",
+      "natlang",
+      "niger-congo",
+      "isolating",
+      "analytic",
+      "sov",
+      "nominative",
+      "tonal"
+    ],
+    "samples": [
+      {
+        "text": "I ni sɔgɔma, i ka kɛnɛ wa?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I ni ce kosɛbɛ i ka dɛmɛ la.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sanji bɛ ka na bi.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "N ye mangoro duman san sugu la.",
+        "meaning": {
+          "ja": "私は市場でおいしいマンゴーを買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "N ba bɛ dumuni diiman tobi so kɔnɔ.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sini sɔgɔma an bɛna taa sugu la.",
+        "meaning": {
+          "ja": "明日の朝、私たちは市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Denmisɛn bɛ gafe kalan so kɔnɔ.",
+        "meaning": {
+          "ja": "子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "N tɛ sogo dun.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I tɔgɔ ye di?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I bɛ sigi min dugu nin kɔnɔ?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baji ka bon kosɛbɛ sanji waati la.",
+        "meaning": {
+          "ja": "雨季には川の水がとても多くなります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cɛ in bɛ ŋɔni fɔ ka ɲi.",
+        "meaning": {
+          "ja": "この男性はンゴニを上手に弾きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "maasai",
+    "name": {
+      "ja": "マサイ語"
+    },
+    "rank": 285,
+    "tags": [
+      "focus",
+      "natlang",
+      "nilo-saharan",
+      "agglutinative",
+      "vso",
+      "nominative",
+      "tonal",
+      "vowel-harmony",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Supa! Kaji itii taata?",
+        "meaning": {
+          "ja": "こんにちは！今日の調子はどうですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ashe oleng, olchore lai.",
+        "meaning": {
+          "ja": "友達よ、本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Keishaa enchan oleng taata.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayieu naok enkare nairobi.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eyier yeyo endaa namelok te nkang'.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eshomo olayioni airrita inkishu te nkop.",
+        "meaning": {
+          "ja": "少年は草原へ牛の放牧に行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Esoma enkerai embuku te sukulu.",
+        "meaning": {
+          "ja": "その子どもは学校で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mainos nanu enkirino.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kainyoo enkarna ino?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaji imanya iyie?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Keirowua enkolong' oleng taata.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Atodua olng'atuny te kewarie.",
+        "meaning": {
+          "ja": "夜にライオンを見ました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "luo",
+    "name": {
+      "ja": "ルオ語"
+    },
+    "rank": 285,
+    "tags": [
+      "focus",
+      "natlang",
+      "nilo-saharan",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "tonal",
+      "vowel-harmony"
+    ],
+    "samples": [
+      {
+        "text": "Oyaore, idhi nade? Adhi maber.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Erokamano ahinya kuom kony mari.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koth chwe ahinya kawuono.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rech ni en pesa adi e chiro?",
+        "meaning": {
+          "ja": "市場でこの魚はいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mama tedo kuon gi rech e dala.",
+        "meaning": {
+          "ja": "母は家でウガリと魚を料理しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abiro dhi e chiro kiny okinyi.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Winyo wer e wi yath okinyi.",
+        "meaning": {
+          "ja": "朝、鳥が木の上で歌っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "An ok achamo ring'o.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nyingi ng'a?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Idak kanye e gweng' ni?",
+        "meaning": {
+          "ja": "この村のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kawuono chieng' liet ahinya.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kiyie, nyisa yo madhi e nam.",
+        "meaning": {
+          "ja": "すみませんが、湖へ行く道を教えてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "dinka",
+    "name": {
+      "ja": "ディンカ語"
+    },
+    "rank": 286,
+    "tags": ["focus", "natlang", "nilo-saharan", "fusional", "v2", "svo", "nominative", "tonal"],
+    "samples": [
+      {
+        "text": "Cï yï bak? Ɣɛn arɛɛr apath.",
+        "meaning": {
+          "ja": "おはようございます。私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yïn aleec apɛi në kuɔnydu.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yaköl acï dɛŋ tuɛny apɛi.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɣɔk aadek pïu në wär.",
+        "meaning": {
+          "ja": "牛たちが川で水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ma athät mïïth mit në ɣöt.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nhiak abï ɣɛn la në ɣɔɔc.",
+        "meaning": {
+          "ja": "明日、私は市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meth akuën athör në ɣöt.",
+        "meaning": {
+          "ja": "子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ɣɛn acïï rïŋ cuɛt.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yïn acɔl ŋa?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yïn aciëŋ tɛn në gɛu kënë?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rɛc acï ɣɛn dɔm në wär.",
+        "meaning": {
+          "ja": "私は川で魚を捕まえました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wɛr acï ɣɛn mäthdië tïŋ në dhöl.",
+        "meaning": {
+          "ja": "昨日、私は道で友達を見かけました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kanuri",
+    "name": {
+      "ja": "カヌリ語"
+    },
+    "rank": 286,
+    "tags": ["focus", "natlang", "nilo-saharan", "agglutinative", "sov", "nominative", "tonal"],
+    "samples": [
+      {
+        "text": "Wushe, ndə kəlewa? Kəlewa.",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Askəra ngəwu bananəmro.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ku duro ngəwu sədin.",
+        "meaning": {
+          "ja": "今日は雨がたくさん降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fər də nji səyin.",
+        "meaning": {
+          "ja": "その馬は水を飲んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yanyi fatolan bəri kəji dejin.",
+        "meaning": {
+          "ja": "母は家でおいしい料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bali səbalan wu kasuwuro lengin.",
+        "meaning": {
+          "ja": "明日の朝、市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tadadə fatolan kitawu kərajin.",
+        "meaning": {
+          "ja": "その子どもは家で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wu da bukinba.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sunəm ndu?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nyi bəla adəlan ndaran nammin?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bəne adəlan kəmbal shawa mbeji.",
+        "meaning": {
+          "ja": "今夜は美しい月が出ています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Biska zawallan sawanyi rukəna.",
+        "meaning": {
+          "ja": "昨日、道で友達を見かけました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "khoekhoe",
+    "name": {
+      "ja": "コエコエ語"
+    },
+    "rank": 286,
+    "tags": [
+      "focus",
+      "natlang",
+      "khoisan",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "tonal",
+      "grammatical-gender",
+      "click"
+    ],
+    "samples": [
+      {
+        "text": "ǃGâi ǁgoas, matits hâ? ǃGâise ta ge hâ.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kai gangans sa hui-i ǃaroma.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǀNanub ge netse ra ǀapi.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǂOab ge netse kaisa ra ǂoa.",
+        "meaning": {
+          "ja": "今日は風がとても強く吹いています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ti mamas ge oms ǃnâ ǂûna ra sâi.",
+        "meaning": {
+          "ja": "母は家で料理を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǁAri ta ge ǃās ǃoa nî ǃgû.",
+        "meaning": {
+          "ja": "明日、私は町へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǀGôab ge oms ǃnâ ǂkhanisa ra khomai.",
+        "meaning": {
+          "ja": "その少年は家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tita ge ǁgan-e ǂû tama hâ.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tare-i a sa ǀons?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mâba ts ge ra ǁan?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sores ge netse kaisa ra ǀgam.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tita ge daob ǃnâ ti ǀhōba go mû.",
+        "meaning": {
+          "ja": "道で私の友達を見かけました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "juhoan",
+    "name": {
+      "ja": "ジュホアン語"
+    },
+    "rank": 287,
+    "tags": [
+      "focus",
+      "natlang",
+      "khoisan",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "click"
+    ],
+    "samples": [
+      {
+        "text": "A re ǂxai? Mi jann.",
+        "meaning": {
+          "ja": "おはようございます。私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǀAm he gǃa ku gǃa.",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi kare tci gǃu ǂʼau.",
+        "meaning": {
+          "ja": "冷たい水を飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi tai ku nǂoa msi ko tju.",
+        "meaning": {
+          "ja": "母は家で食事を作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Daʼama ku sin ǂxanu ko tju.",
+        "meaning": {
+          "ja": "子どもは家で本を見ています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ǀoa m ǃha.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hatsce o a ǃu?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A ku geʼe kore?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ǀAm ku khui ǂhi.",
+        "meaning": {
+          "ja": "太陽がとても暑いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ba koh ǁʼama msi ko nǃore.",
+        "meaning": {
+          "ja": "父は村で食べ物を買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E ku u ko ǀʼae nǃaʼan.",
+        "meaning": {
+          "ja": "私たちは大きな村へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi koh tsaʼa ju ku okxʼui ko tju.",
+        "meaning": {
+          "ja": "私は家で人が話しているのを聞きました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mauritian-creole",
+    "name": {
+      "ja": "モーリシャス・クレオール語"
+    },
+    "rank": 287,
+    "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Bonzour, kouma ou ete? Mo bien, mersi.",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mersi boukou pou ou led.",
+        "meaning": {
+          "ja": "ご協力本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lapli pe tonbe for zordi.",
+        "meaning": {
+          "ja": "今日は強い雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mo anvi bwar dilo koko fre.",
+        "meaning": {
+          "ja": "冷たいココナッツウォーターが飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mo mama pe kwi diri ek kari pwason dan lakizinn.",
+        "meaning": {
+          "ja": "母は台所でご飯と魚カレーを作っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Demin gramatin mo pou al bazar pou aste frwi.",
+        "meaning": {
+          "ja": "明日の朝、果物を買いに市場へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zanfan-la pe lir enn liv dan lakaz.",
+        "meaning": {
+          "ja": "その子どもは家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwa, mo pa manz laviann.",
+        "meaning": {
+          "ja": "私は肉を食べません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kouma ou apele?",
+        "meaning": {
+          "ja": "あなたのお名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kotsa ou reste dan sa lavil-la?",
+        "meaning": {
+          "ja": "この町のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Soley pe tape bien so zordi.",
+        "meaning": {
+          "ja": "今日は太陽がとても暑く照りつけています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eskize, ki ler bis pou al lamer pou pase?",
+        "meaning": {
+          "ja": "すみません、海へ行くバスは何時に通りますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

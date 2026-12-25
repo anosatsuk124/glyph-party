@@ -1,0 +1,2393 @@
+[
+  {
+    "id": "russian",
+    "name": {
+      "ja": "ロシア語"
+    },
+    "rank": 56,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Сегодня утром на улице выпал первый снег.",
+        "meaning": {
+          "ja": "今朝、外で初雪が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Она с удовольствием читает толстый роман у окна.",
+        "meaning": {
+          "ja": "彼女は窓辺で分厚い小説を楽しく読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мы пойдём в лес за грибами после дождя.",
+        "meaning": {
+          "ja": "雨が上がったら、私たちはキノコを採りに森へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Без тёплого чая зимой в дороге очень холодно.",
+        "meaning": {
+          "ja": "冬に旅先で温かいお茶がないととても寒い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кот тихо спит на мягкой подушке возле печки.",
+        "meaning": {
+          "ja": "猫はストーブのそばの柔らかい枕の上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ты уже успел купить свежий хлеб в булочной?",
+        "meaning": {
+          "ja": "パン屋でもう焼きたてのパンを買えた？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Этим летом наша семья поедет к морю на поезде.",
+        "meaning": {
+          "ja": "今年の夏、私たちの家族は列車で海へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Я никогда не видел такого яркого звёздного неба.",
+        "meaning": {
+          "ja": "こんなに明るい星空は今まで見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дети весело смеются и запускают бумажные кораблики в ручье.",
+        "meaning": {
+          "ja": "子どもたちは楽しそうに笑いながら、小川に紙の舟を浮かべている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дай мне, пожалуйста, ту синюю тетрадь со стола.",
+        "meaning": {
+          "ja": "机の上のあの青いノートを取ってください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Осенний ветер кружит жёлтые листья над тихой рекой.",
+        "meaning": {
+          "ja": "秋の風が静かな川の上で黄色い葉を舞い上げている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Завтра вечером мы с друзьями будем готовить борщ.",
+        "meaning": {
+          "ja": "明日の夕方、私たちは友達と一緒にボルシチを作る予定だ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "polish",
+    "name": {
+      "ja": "ポーランド語"
+    },
+    "rank": 177,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Wczesnym rankiem nad rzeką unosiła się gęsta mgła.",
+        "meaning": {
+          "ja": "早朝、川の上に濃い霧が立ち込めていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Czy widziałeś dziś w parku tę rudą wiewiórkę?",
+        "meaning": {
+          "ja": "今日、公園であの赤茶色のリスを見た？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nie mam jeszcze czasu, żeby przeczytać całą książkę.",
+        "meaning": {
+          "ja": "その本を全部読む時間がまだない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Moja babcia piecze pachnące ciasto ze śliwkami w każdą niedzielę.",
+        "meaning": {
+          "ja": "私の祖母は毎週日曜日に香り高いプラムケーキを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zimą często pijemy gorącą herbatę z miodem i cytryną.",
+        "meaning": {
+          "ja": "冬には蜂蜜とレモンを入れた熱いお茶をよく飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pociąg do Krakowa odjeżdża z trzeciego peronu o ósmej.",
+        "meaning": {
+          "ja": "クラクフ行きの列車は8時に3番ホームから出発する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dzieci budują wysoki zamek z mokrego piasku na plaży.",
+        "meaning": {
+          "ja": "子どもたちは砂浜で濡れた砂の高い城を作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gdybym miał wolny tydzień, pojechałbym w góry z przyjaciółmi.",
+        "meaning": {
+          "ja": "もし1週間休みがあれば、友達と山へ行くだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na małym stoliku leży otwarty zeszyt i zielony długopis.",
+        "meaning": {
+          "ja": "小さなテーブルの上に開いたノートと緑色のボールペンが置いてある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Słońce powoli zachodziło za ciemnym lasem sosnowym.",
+        "meaning": {
+          "ja": "太陽は暗い松林の向こうへゆっくりと沈んでいった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dziękuję ci za pomoc przy noszeniu ciężkich walizek.",
+        "meaning": {
+          "ja": "重いスーツケースを運ぶのを手伝ってくれてありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pies radośnie machał ogonem, kiedy usłyszał kroki właściciela.",
+        "meaning": {
+          "ja": "犬は飼い主の足音を聞くと、うれしそうに尻尾を振った。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ukrainian",
+    "name": {
+      "ja": "ウクライナ語"
+    },
+    "rank": 197,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Сьогодні надворі дме теплий весняний вітер.",
+        "meaning": {
+          "ja": "今日は外で暖かい春の風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Моя сестра щовечора готує запашний чай із м'ятою.",
+        "meaning": {
+          "ja": "私の姉は毎晩ミント入りの香り高いお茶をいれる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ми поїдемо до Львова наступної суботи вранці.",
+        "meaning": {
+          "ja": "私たちは来週の土曜日の朝にリヴィウへ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "На старому ґанку тихо муркоче рудий кіт.",
+        "meaning": {
+          "ja": "古い玄関ポーチで茶トラの猫が静かに喉を鳴らしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Чи ти вже прочитав цю цікаву українську повість?",
+        "meaning": {
+          "ja": "もうこの面白いウクライナの中編小説を読んだ？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Улітку на березі річки цвітуть жовті лілії.",
+        "meaning": {
+          "ja": "夏になると川岸に黄色いユリが咲く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Я не розумію, чому цей потяг так довго запізнюється.",
+        "meaning": {
+          "ja": "なぜこの列車がこんなに遅れているのか私にはわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Друже, підкажи мені, будь ласка, дорогу до бібліотеки.",
+        "meaning": {
+          "ja": "友よ、図書館への道を教えてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Восени птахи відлітають у теплі краї на південь.",
+        "meaning": {
+          "ja": "秋になると鳥たちは南の暖かい土地へ飛び立つ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Діти з радістю ліплять сніговика на подвір'ї біля школи.",
+        "meaning": {
+          "ja": "子どもたちは学校のそばの庭で楽しそうに雪だるまを作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Завтра я працюватиму в саду й саджатиму нові яблуні.",
+        "meaning": {
+          "ja": "明日、私は庭で働いて新しいリンゴの木を植えるつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "У нашому селі взимку часто падає лапатий білий сніг.",
+        "meaning": {
+          "ja": "私たちの村では冬に大きなぼたん雪がよく降る。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "czech",
+    "name": {
+      "ja": "チェコ語"
+    },
+    "rank": 198,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Včera večer jsme dlouho seděli v malé kavárně u řeky.",
+        "meaning": {
+          "ja": "昨日の夕方、私たちは川沿いの小さなカフェに長く座っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Můj mladší bratr se učí hrát na kytaru už třetí rok.",
+        "meaning": {
+          "ja": "私の弟はもう3年間ギターを弾くのを習っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kdy přijede rychlík z Brna na hlavní nádraží?",
+        "meaning": {
+          "ja": "ブルノからの急行列車はいつ中央駅に到着しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na podzim se stromy v lese zbarvují do zlatova a červena.",
+        "meaning": {
+          "ja": "秋になると森の木々は黄金色や赤色に色づく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nemohu najít klíče od bytu, asi zůstaly na stole.",
+        "meaning": {
+          "ja": "部屋のカギが見つからない。たぶんテーブルの上に残っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Babička nám upekla čerstvé koláče s tvarohem a mákem.",
+        "meaning": {
+          "ja": "祖母は私たちにフレッシュチーズとケシの実の焼きたてコラーチを焼いてくれた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Venku prší, proto si raději vezmu deštník a teplý kabát.",
+        "meaning": {
+          "ja": "外は雨が降っているので、傘と暖かいコートを持っていくことにする。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ptáci na jaře hlasitě zpívají v rozkvetlé zahradě.",
+        "meaning": {
+          "ja": "春になると鳥たちは花咲く庭で大きな声でさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kdybych měl více času, procestoval bych celou Moravu na kole.",
+        "meaning": {
+          "ja": "もっと時間があれば、自転車でモラヴィア全体を旅するだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vlk tiše přeběhl přes zasněženou cestu hluboko v horách.",
+        "meaning": {
+          "ja": "オオカミは山の奥の雪に覆われた道を静かに横切った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Prosím tě, podej mi tu sklenici studené vody.",
+        "meaning": {
+          "ja": "お願い、その冷たい水のコップを取って。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Každé ráno chodím se psem na krátkou procházku kolem rybníka.",
+        "meaning": {
+          "ja": "毎朝、犬を連れて池の周りを少し散歩する。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "serbian",
+    "name": {
+      "ja": "セルビア語"
+    },
+    "rank": 246,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Данас је топло време и људи шетају поред реке.",
+        "meaning": {
+          "ja": "今日は暖かい天気で、人々が川沿いを散歩している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Моја пријатељица ће сутра доћи из Новог Сада.",
+        "meaning": {
+          "ja": "私の女友達は明日ノヴィ・サドから来る予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Деца се радосно играју на игралишту испред зграде.",
+        "meaning": {
+          "ja": "子どもたちは建物の前の遊び場で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Да ли желиш да попијеш шољу топле кафе са мном?",
+        "meaning": {
+          "ja": "私と一緒に温かいコーヒーを一杯飲みませんか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "У нашем дворишту расте старо дрво дивље крушке.",
+        "meaning": {
+          "ja": "私たちの庭には古い野生のナシの木が生えている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Синоћ сам читао занимљиву књигу до касно у ноћ.",
+        "meaning": {
+          "ja": "昨夜、私は夜遅くまで面白い本を読んでいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ђаци пажљиво слушају учитељицу на часу историје.",
+        "meaning": {
+          "ja": "生徒たちは歴史の授業で先生の話を注意深く聞いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Немам више ситног новца у џепу за аутобуску карту.",
+        "meaning": {
+          "ja": "バス代のための小銭がもうポケットにない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "На планини је пао дубок снег и пут је затворен.",
+        "meaning": {
+          "ja": "山では深い雪が降り、道が通行止めになっている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мој деда сваког јутра чита новине и слуша радио.",
+        "meaning": {
+          "ja": "私の祖父は毎朝新聞を読み、ラジオを聴く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Пријатељу, можеш ли да ми покажеш где је железничка станица?",
+        "meaning": {
+          "ja": "友よ、鉄道の駅がどこにあるか教えてくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "У јесен лишће мења боју и полако пада на земљу.",
+        "meaning": {
+          "ja": "秋になると葉が色を変え、ゆっくり地面に落ちる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "bulgarian",
+    "name": {
+      "ja": "ブルガリア語"
+    },
+    "rank": 247,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "slavic",
+      "analytic",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Слънцето грее ярко над тихото Черно море.",
+        "meaning": {
+          "ja": "太陽が静かな黒海の上に明るく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Утре ще отидем с влак до Пловдив да разгледаме стария град.",
+        "meaning": {
+          "ja": "明日、私たちは旧市街を見て回るために列車でプロヴディフへ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Според съседите той пристигнал късно вечерта и веднага заспал.",
+        "meaning": {
+          "ja": "近所の人によると、彼は夜遅くに到着してすぐに眠ったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Всяка сутрин баба пече топла баница със сирене.",
+        "meaning": {
+          "ja": "毎朝、祖母はチーズ入りの温かいバニツァを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Книгата, която ми препоръча, се оказа много увлекателна.",
+        "meaning": {
+          "ja": "君が勧めてくれた本はとても引き込まれる内容だった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Чух, че миналата зима в планината валяло много сняг.",
+        "meaning": {
+          "ja": "聞くところによると、去年の冬は山でたくさん雪が降ったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Къде оставих чадъра си, преди да изляза от къщи?",
+        "meaning": {
+          "ja": "家を出る前に自分の傘をどこに置いただろう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Децата тичат по зелената поляна и пускат цветни хвърчила.",
+        "meaning": {
+          "ja": "子どもたちは緑の草原を走り回り、色とりどりの凧を揚げている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Той казва, че те живеели наблизо и говорели отлично български.",
+        "meaning": {
+          "ja": "彼の話では、彼らは近くに住んでいてブルガリア語をとても上手に話すそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Днес няма да вали, затова можем да се разходим в парка.",
+        "meaning": {
+          "ja": "今日は雨が降らないので、公園を散歩できる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Старият мост над реката бил построен преди повече от сто години.",
+        "meaning": {
+          "ja": "川にかかる古い橋は100年以上前に建てられたそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Можеш ли да ми подадеш солта и пресния хляб от масата?",
+        "meaning": {
+          "ja": "テーブルの上の塩と焼きたてのパンを取ってくれる？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "lithuanian",
+    "name": {
+      "ja": "リトアニア語"
+    },
+    "rank": 248,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "baltic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Šį rytą prie ežero buvo labai ramu ir šalta.",
+        "meaning": {
+          "ja": "今朝、湖のそばはとても静かで寒かった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mano sesuo kasdien skaito lietuviškus laikraščius bibliotekoje.",
+        "meaning": {
+          "ja": "私の姉は毎日図書館でリトアニア語の新聞を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vaikystėje vasaromis dažnai maudydavomės sraunioje upėje.",
+        "meaning": {
+          "ja": "子どもの頃、夏には流れの速い川でよく泳いだものだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ar žinai, kelintą valandą išvyksta traukinys į Vilnių?",
+        "meaning": {
+          "ja": "ヴィリニュス行きの列車が何時に出発するか知っていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rudenį geltoni lapai tyliai krenta ant drėgnos žemės.",
+        "meaning": {
+          "ja": "秋になると黄色い葉が湿った地面に静かに落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aš dar nebaigiau rašyti ilgo laiško savo draugui.",
+        "meaning": {
+          "ja": "私はまだ友達への長い手紙を書き終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Prieš pietus nuėjome į turgų nusipirkti šviežių obuolių ir medaus.",
+        "meaning": {
+          "ja": "昼食の前に新鮮なリンゴと蜂蜜を買いに市場へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Baltas gandras suka lizdą aukšto medžio viršūnėje.",
+        "meaning": {
+          "ja": "白いコウノトリが高い木のてっぺんに巣を作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rytoj eisime į pušyną rinkti mėlynių ir grybų.",
+        "meaning": {
+          "ja": "明日、私たちはブルーベリーとキノコを摘みに松林へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Senelis pasakojo vaikams seną pasaką apie jūros žvejį.",
+        "meaning": {
+          "ja": "祖父は子どもたちに海の漁師についての古い昔話を語って聞かせた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Šiandien pučia stiprus vėjas ir danguje kaupiasi tamsūs debesys.",
+        "meaning": {
+          "ja": "今日は強い風が吹き、空には暗い雲が集まっている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Prašau paduoti man stiklinę šalto vandens.",
+        "meaning": {
+          "ja": "冷たい水をコップ一杯取ってください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "latvian",
+    "name": {
+      "ja": "ラトビア語"
+    },
+    "rank": 249,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "baltic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "No rīta pie jūras pūta vēss un svaigs vējš.",
+        "meaning": {
+          "ja": "朝、海辺で涼しく爽やかな風が吹いていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Man šodien jāpabeidz svarīgs darbs un jāuzraksta vēstule.",
+        "meaning": {
+          "ja": "私は今日、大事な仕事を終えて手紙を書かなければならない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaimiņš stāstīja, ka naktī mežā esot bijusi liela vētra.",
+        "meaning": {
+          "ja": "隣人の話では、夜に森で大きな嵐があったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vai tu jau esi bijis jaunajā muzejā Rīgas centrā?",
+        "meaning": {
+          "ja": "リガ中心部の新しい博物館にもう行ったことがありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rudenī dzērves skaļi kliedzot lido uz dienvidiem.",
+        "meaning": {
+          "ja": "秋になるとツルは大きな声で鳴きながら南へ飛んでいく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Runā, ka nākamnedēļ sinoptiķi solot siltu un saulainu laiku.",
+        "meaning": {
+          "ja": "うわさでは、来週の気象予報士たちは暖かく晴れた天気を予報しているそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mana vecmāmiņa brīvdienās cep gardu ābolu pīrāgu.",
+        "meaning": {
+          "ja": "私の祖母は休日に美味しいリンゴパイを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bērni pagalmā spēlējas ar mazu brūnu kucēnu.",
+        "meaning": {
+          "ja": "子どもたちは中庭で小さな茶色い子犬と遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Es vēl neesmu izlasījis šo biezo grāmatu līdz beigām.",
+        "meaning": {
+          "ja": "私はまだこの分厚い本を最後まで読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ziemā aiz loga krīt baltas sniegpārslas un mirdz ledus.",
+        "meaning": {
+          "ja": "冬には窓の外で白い雪片が舞い落ち、氷がきらめく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saka, ka tas vecais kuģis drīz atgriezīšoties ostā.",
+        "meaning": {
+          "ja": "あの古い船はもうすぐ港に戻ってくるそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lūdzu, iedod man karstu tēju ar medu un citronu.",
+        "meaning": {
+          "ja": "蜂蜜とレモン入りの熱いお茶をください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "albanian",
+    "name": {
+      "ja": "アルバニア語"
+    },
+    "rank": 251,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Sot në mëngjes dielli shkëlqen mbi malet e larta.",
+        "meaning": {
+          "ja": "今朝、太陽が高い山々の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua, sa shumë borë paska rënë gjatë natës!",
+        "meaning": {
+          "ja": "わあ、夜のうちにこんなにたくさん雪が降ったのか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Motra ime po lexon një libër të bukur pranë dritares.",
+        "meaning": {
+          "ja": "私の姉は窓辺で素敵な本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nesër do të shkojmë në bregdet me familjen time.",
+        "meaning": {
+          "ja": "明日、私たちは私の家族と一緒に海岸へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ky qytet i vjetër qenka shumë më i qetë sesa mendoja.",
+        "meaning": {
+          "ja": "この古い町は思っていたよりずっと静かなんだな。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A e di se në çfarë ore niset autobusi për në Tiranë?",
+        "meaning": {
+          "ja": "ティラナ行きのバスが何時に出発するか知っていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gjyshja gatuan bukë të ngrohtë dhe byrek me spinaq çdo të diel.",
+        "meaning": {
+          "ja": "祖母は毎週日曜日に温かいパンとほうれん草のブレクを作る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zogjtë këndojnë gëzueshëm në degët e pemëve në pranverë.",
+        "meaning": {
+          "ja": "春になると鳥たちは木の枝の上で楽しそうにさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nuk kam kohë sot, sepse duhet të përfundoj punën para mbrëmjes.",
+        "meaning": {
+          "ja": "夕方までに仕事を終えなければならないので、今日は時間がない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Shqiponja e madhe fluturon lart mbi majat me borë.",
+        "meaning": {
+          "ja": "大きなワシが雪をかぶった山頂の上空を高く飛んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sipas fjalëve të tyre, ai ditka të flasë katër gjuhë të huaja.",
+        "meaning": {
+          "ja": "彼らの話によると、彼は4つの外国語を話せるそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Të lutem, më sill një gotë ujë të ftohtë nga kuzhina.",
+        "meaning": {
+          "ja": "すみません、台所から冷たい水をコップ一杯持ってきてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "finnish",
+    "name": {
+      "ja": "フィンランド語"
+    },
+    "rank": 180,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "vowel-harmony",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Tänä aamuna järven rannalla on hiljaista ja viileää.",
+        "meaning": {
+          "ja": "今朝、湖畔は静かで涼しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En ole vielä ehtinyt lukea tätä pitkää kirjaa loppuun.",
+        "meaning": {
+          "ja": "私はまだこの長い本を最後まで読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Menemmekö huomenna metsään poimimaan mustikoita ja sieniä?",
+        "meaning": {
+          "ja": "明日、ブルーベリーとキノコを摘みに森へ行きましょうか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Talvella juomme usein kuumaa teetä saunan jälkeen.",
+        "meaning": {
+          "ja": "冬にはサウナのあとに熱いお茶をよく飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Harakka istuu korkean männyn oksalla ja tarkkailee pihaa.",
+        "meaning": {
+          "ja": "カササギが高い松の枝にとまり、庭を見渡している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Syksyllä koivujen keltaiset lehdet putoavat hiljaa maahan.",
+        "meaning": {
+          "ja": "秋になるとシラカバの黄色い葉が静かに地面へ落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hän opiskelee suomea yliopistossa ja puhuu sitä jo sujuvasti.",
+        "meaning": {
+          "ja": "彼は大学でフィンランド語を学んでいて、もう流暢に話す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Juna Tampereelle lähtee raiteelta kolme kymmenen minuutin kuluttua.",
+        "meaning": {
+          "ja": "タンペレ行きの列車は10分後に3番線から出発する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ulkona sataa lunta, joten otan lämpimän takin ja pipon mukaan.",
+        "meaning": {
+          "ja": "外は雪が降っているので、暖かいコートとニット帽を持っていく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kesällä matkustamme perheen kanssa saaristoon vanhalla veneellä.",
+        "meaning": {
+          "ja": "夏に私たちは家族と一緒に古いボートで群島へ旅する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lapset rakentavat suurta lumiukkoa pihalla koulun takana.",
+        "meaning": {
+          "ja": "子どもたちは学校の裏の庭で大きな雪だるまを作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Voisitko antaa minulle lasin kylmää vettä keittiöstä?",
+        "meaning": {
+          "ja": "台所から冷たい水をコップ一杯取ってくれますか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hungarian",
+    "name": {
+      "ja": "ハンガリー語"
+    },
+    "rank": 181,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "sov",
+      "free-order",
+      "nominative",
+      "vowel-harmony",
+      "case-rich",
+      "polypersonal",
+      "topic-prominent"
+    ],
+    "samples": [
+      {
+        "text": "Ma reggel hűvös szél fúj a Duna partján.",
+        "meaning": {
+          "ja": "今朝、ドナウ川の岸辺で涼しい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Látom a könyvet az asztalon, de nem találom a szemüvegemet.",
+        "meaning": {
+          "ja": "机の上の本は見えるが、自分の眼鏡が見つからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Holnap reggel vonattal utazunk Budapestről Szegedre.",
+        "meaning": {
+          "ja": "明日の朝、私たちは列車でブダペストからセゲドへ旅する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nagyon szeretlek, és mindig számíthatsz rám.",
+        "meaning": {
+          "ja": "あなたのことをとても愛しているし、いつでも私を頼っていいよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A kis sün lassan átsétált az udvaron a sötétben.",
+        "meaning": {
+          "ja": "小さなハリネズミが暗闇の中をゆっくりと中庭を横切って歩いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ősszel a fák levelei lassan lehullanak a nedves földre.",
+        "meaning": {
+          "ja": "秋になると木の葉がゆっくりと湿った地面に落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Melyik peronról indul a gyorsvonat a Balaton felé?",
+        "meaning": {
+          "ja": "バラトン湖行きの急行列車はどのホームから出発しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Télen gyakran iszunk forró gyümölcsteát mézzel és citrommal.",
+        "meaning": {
+          "ja": "冬には蜂蜜とレモンを入れた熱いフルーツティーをよく飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A gyerekek színes papírhajókat úsztatnak a kis patakban.",
+        "meaning": {
+          "ja": "子どもたちは小さな小川に色とりどりの紙の舟を浮かべている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Még nem olvastam el azt az érdekes regényt, amelyet ajánlottál.",
+        "meaning": {
+          "ja": "君が勧めてくれたあの面白い小説をまだ読み終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kérlek, nyisd ki az ablakot, mert nagyon meleg van a szobában.",
+        "meaning": {
+          "ja": "部屋がとても暑いので、窓を開けてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A kertben tavasszal illatos virágok nyílnak a gyümölcsfák alatt.",
+        "meaning": {
+          "ja": "春になると庭の果樹の下で香り高い花々が咲く。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "estonian",
+    "name": {
+      "ja": "エストニア語"
+    },
+    "rank": 250,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Täna hommikul puhub mere ääres jahe ja värske tuul.",
+        "meaning": {
+          "ja": "今朝、海辺で涼しくて爽やかな風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naaber ütles, et homme sadavat kogu päeva tihedat lund.",
+        "meaning": {
+          "ja": "隣人の話では、明日は一日中ひどい雪が降るそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kas sa oled juba käinud uues kunstimuuseumis vanalinnas?",
+        "meaning": {
+          "ja": "旧市街の新しい美術館にもう行きましたか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ma ei ole veel jõudnud seda pikka kirja lõpuni kirjutada.",
+        "meaning": {
+          "ja": "私はまだこの長い手紙を最後まで書き終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sügisel lendavad rändlinnud parvedena soojale maale.",
+        "meaning": {
+          "ja": "秋になると渡り鳥は群れをなして暖かい土地へ飛んでいく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Räägitakse, et see vana mõis olevat ehitatud sajand tagasi.",
+        "meaning": {
+          "ja": "その古い荘園の館は1世紀前に建てられたそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Talvel joome sageli kuuma teed mee ja sidruniga.",
+        "meaning": {
+          "ja": "冬には蜂蜜とレモンを入れた熱いお茶をよく飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Väike siil kõnnib õhtul vaikselt läbi niiske rohu.",
+        "meaning": {
+          "ja": "小さなハリネズミが夕方、湿った草むらの中を静かに歩いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Homme sõidame rongiga Tartusse vanadele sõpradele külla.",
+        "meaning": {
+          "ja": "明日、私たちは列車でタルトゥの古い友人たちを訪ねに行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Õhtul jalutame koeraga läbi vaikse männimetsa järve äärde.",
+        "meaning": {
+          "ja": "夕方、私たちは犬と一緒に静かな松林を抜けて湖畔まで散歩する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lapsed ehitavad rannas märjast liivast kõrget lossi.",
+        "meaning": {
+          "ja": "子どもたちは砂浜で濡れた砂の高い城を作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Palun pane uks kinni, sest koridorist puhub külm tuul.",
+        "meaning": {
+          "ja": "廊下から冷たい風が吹いているので、ドアを閉めてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "northern-sami",
+    "name": {
+      "ja": "北部サーミ語"
+    },
+    "rank": 264,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "fusional",
+      "svo",
+      "nominative",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Odne iđđes lea čielga ja galbma dálki.",
+        "meaning": {
+          "ja": "今朝は澄んで寒い天気だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Moai manaime ikte meahccái čoaggit murjjiid.",
+        "meaning": {
+          "ja": "昨日、私たち二人はベリーを摘みに森へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mun in leat vel lohkan dán ođđa girjji.",
+        "meaning": {
+          "ja": "私はまだこの新しい本を読んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Boazu vázzá jaskadit čiekŋalis muohttaga siste.",
+        "meaning": {
+          "ja": "トナカイが深い雪の中を静かに歩いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mu oabbá orru Ruoŧas ja oahppá davvisámegiela.",
+        "meaning": {
+          "ja": "私の姉はスウェーデンに住んでいて、北部サーミ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Čakčat lasttat gahččet muorain eatnamii.",
+        "meaning": {
+          "ja": "秋になると木々から葉が地面へ落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mánát stohket šiljus ja ráhkadit stuorra muohtaolbmo.",
+        "meaning": {
+          "ja": "子どもたちは庭で遊び、大きな雪だるまを作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bussá oađđá ráfálaččat seaŋggas láse guoras.",
+        "meaning": {
+          "ja": "猫が窓のそばのベッドの上で穏やかに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gos don orut ja man guhká leat orron doppe?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、そこにどれくらい住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Boahtte vahkus mun vulggán Romssii bussain.",
+        "meaning": {
+          "ja": "来週、私はバスでトロムソへ出発する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sáhtátgo addit munnje glása galbma čázi?",
+        "meaning": {
+          "ja": "私に冷たい水をコップ一杯取ってくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dán vahkus mun ožžon guhkes reivve mu buorre ustibis.",
+        "meaning": {
+          "ja": "今週、私は親友から長い手紙をもらった。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "komi",
+    "name": {
+      "ja": "コミ語"
+    },
+    "rank": 264,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "svo",
+      "nominative",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Талун асывнас ывлаын ыркыд да сӧстӧм поводдя.",
+        "meaning": {
+          "ja": "今朝、外は涼しくて澄んだ天気だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ме радейта лыддьыны коми небӧгъяс рытнас.",
+        "meaning": {
+          "ja": "私は夕方、コミ語の本を読むのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Аски ми мунам вӧрӧ тшак да вотӧс вотны.",
+        "meaning": {
+          "ja": "明日、私たちはキノコとベリーを採りに森へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кань чӧла узьӧ шоныд пач вылын.",
+        "meaning": {
+          "ja": "猫が暖かいペチカの上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ме эг на аддзылы татшӧм мича юсӧ.",
+        "meaning": {
+          "ja": "私はこんなに美しい川をまだ見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Арнас лэбачьяс лэбзьӧны лунвывса шоныд муясӧ.",
+        "meaning": {
+          "ja": "秋になると鳥たちは南の暖かい土地へ飛び立つ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сійӧ муніс карӧ поездӧн ёртыскӧд.",
+        "meaning": {
+          "ja": "彼は自分の友達と一緒に列車で町へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Тӧвнас миян сиктын уна лым усьӧ.",
+        "meaning": {
+          "ja": "冬には私たちの村でたくさんの雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кӧні тэ олан да мый вӧчан талун?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、今日は何をしていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Челядь гажаа ворсӧны ывлаын лымйӧн.",
+        "meaning": {
+          "ja": "子どもたちは外で雪を使って楽しく遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ватӧг да няньтӧг морт оз вермы овны.",
+        "meaning": {
+          "ja": "水とパンがなければ人は生きていけない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кора, вай меным пӧсь чай да нянь.",
+        "meaning": {
+          "ja": "どうか、私に熱いお茶とパンを持ってきてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mari",
+    "name": {
+      "ja": "マリ語"
+    },
+    "rank": 265,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "finno-ugric",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Таче эрдене уремыште йӱштӧ мардеж пуалеш.",
+        "meaning": {
+          "ja": "今朝、外で冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кеҥежым ме чодырашке поҥгым да емыжым погаш коштына.",
+        "meaning": {
+          "ja": "夏になると、私たちはキノコとベリーを摘みに森へ通う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Йӱдым кугу йӱр йӱрын, корно чыла вӱдыжгӧ.",
+        "meaning": {
+          "ja": "夜に大雨が降ったようだ、道がすっかり濡れている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мый кажне кастене шокшо пӧртыштӧ марий книгам лудам.",
+        "meaning": {
+          "ja": "私は毎晩、暖かい家の中でマリ語の本を読む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Пырыс коҥга воктене пушкыдо кӱпчык ӱмбалне тыныс мала.",
+        "meaning": {
+          "ja": "猫がストーブのそばの柔らかい枕の上で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Тый кушто илет да могай йылмым тунемат?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、どの言語を学んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Шыжым кайык-влак кечывалвел могырыш чоҥештен каят.",
+        "meaning": {
+          "ja": "秋になると鳥たちは南の方へ飛んでいく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Телым мемнан ялыште шуко ош лум лумеш.",
+        "meaning": {
+          "ja": "冬には私たちの村でたくさんの白い雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ойлат, тудо теҥгече Йошкар-Олаш поезд дене каен.",
+        "meaning": {
+          "ja": "聞くところによると、彼は昨日列車でヨシュカル・オラへ行ったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мый тиде кужу серышым эше возен пытарен омыл.",
+        "meaning": {
+          "ja": "私はまだこの長い手紙を書き終えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Йоча-влак эҥер серыште пеш веселан модыт.",
+        "meaning": {
+          "ja": "子どもたちは川岸でとても楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Поро лий, мылам ик чашка шокшо чайым да мӱйым пу.",
+        "meaning": {
+          "ja": "すみません、私に熱いお茶を一杯と蜂蜜をください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "nenets",
+    "name": {
+      "ja": "ネネツ語"
+    },
+    "rank": 265,
+    "tags": [
+      "focus",
+      "natlang",
+      "uralic",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Тюку яля нумʼ сава, хаерˮ таня.",
+        "meaning": {
+          "ja": "今日はよい天気で、太陽が出ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мань ненэцяʼ вадамʼ тохолкодмʼ.",
+        "meaning": {
+          "ja": "私はネネツ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Нисями пэдаранʼ хэвы.",
+        "meaning": {
+          "ja": "私の父は森へ行ったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Вэнеко мякана хонё.",
+        "meaning": {
+          "ja": "犬がテントの中で眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сывыхана яхана ӈока сыра хаˮамӈа.",
+        "meaning": {
+          "ja": "冬にはこの土地にたくさんの雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Пыдар хуняна илен?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Маняˮ яхахана халямʼ ӈаворӈаваˮ.",
+        "meaning": {
+          "ja": "私たちは川のそばで魚を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Пихина пэдарахана сарёвы.",
+        "meaning": {
+          "ja": "夜のうちに森で雨が降ったようだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ӈацекыˮ яхаʼ вархана сянакоˮ.",
+        "meaning": {
+          "ja": "子どもたちが川岸で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Тиртяˮ нумгана тирӈаˮ.",
+        "meaning": {
+          "ja": "鳥たちが空を飛んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мань тикы хасавамʼ нидмʼ тэнеˮ.",
+        "meaning": {
+          "ja": "私はその男性を知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Нями мятʼ тоӈгу.",
+        "meaning": {
+          "ja": "私の友達がテントにやって来るだろう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "georgian",
+    "name": {
+      "ja": "ジョージア語"
+    },
+    "rank": 195,
+    "tags": [
+      "focus",
+      "natlang",
+      "kartvelian",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "დღეს დილით მთებში ცივი ქარი ქრის.",
+        "meaning": {
+          "ja": "今朝、山々では冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ბიჭმა წითელი ვაშლი შეჭამა.",
+        "meaning": {
+          "ja": "少年が赤いリンゴを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "მე შენ ძალიან კარგად გხედავ.",
+        "meaning": {
+          "ja": "私にはあなたの姿がとてもよく見える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ჩემი და ყოველ საღამოს საინტერესო წიგნს კითხულობს.",
+        "meaning": {
+          "ja": "私の姉は毎晩面白い本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "თურმე გუშინ ღამით სოფელში ბევრი თოვლი მოსულა.",
+        "meaning": {
+          "ja": "どうやら昨夜、村でたくさんの雪が降ったらしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ხვალ ჩვენ მატარებლით ბათუმში გავემგზავრებით.",
+        "meaning": {
+          "ja": "明日、私たちは列車でバトゥミへ出発する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "შავ კატას ფანჯარასთან რბილ ბალიშზე მშვიდად სძინავს.",
+        "meaning": {
+          "ja": "黒い猫が窓辺の柔らかい枕の上で穏やかに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "დედამ ბავშვებს თბილი ხაჭაპური გამოუცხო.",
+        "meaning": {
+          "ja": "母は子どもたちに温かいハチャプリを焼いてやった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "შემოდგომაზე ტყეში ყვითელი ფოთლები მიწაზე ცვივა.",
+        "meaning": {
+          "ja": "秋になると森で黄色い葉が地面に落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "სად ცხოვრობ და რამდენი წელია ქართულს სწავლობ?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、何年ジョージア語を学んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "მას ეს წერილი ჯერ არ წაუკითხავს.",
+        "meaning": {
+          "ja": "彼はこの手紙をまだ読んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "გთხოვ, მაგიდაზე დადებული ქართული ლექსიკონი მომაწოდე.",
+        "meaning": {
+          "ja": "机の上に置いてあるジョージア語の辞書を取ってください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mingrelian",
+    "name": {
+      "ja": "メグレル語"
+    },
+    "rank": 265,
+    "tags": [
+      "focus",
+      "natlang",
+      "kartvelian",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "ამდღა ოჭუმარეს ბჟა ტიბუთ ანათენს დო ზუღა რჩქალი რე.",
+        "meaning": {
+          "ja": "今朝、太陽が暖かく照り、海は穏やかだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ბაღანაქ ჭითა უშქური ოჭკომუ.",
+        "meaning": {
+          "ja": "子どもが赤いリンゴを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "მა სი ძალამი მიჸორქ.",
+        "meaning": {
+          "ja": "私はあなたのことをとても愛している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "უჩა კატუს ტიბუ ჸუდეს რჩქალას ლურს.",
+        "meaning": {
+          "ja": "黒い猫が暖かい家の中で静かに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "მუმაქ გოღა წყარმალუშა მიდართუ დო დიდი ჩხომი ოჭოფუ.",
+        "meaning": {
+          "ja": "父は昨日川へ行き、大きな魚を捕まえた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ჩქი ირ დღას მარგალური ნინას ვგურაფულენთ.",
+        "meaning": {
+          "ja": "私たちは毎日メグレル語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ჩქინი ჯიმა გოღა სერით ჸუდეშა მურთუმუ.",
+        "meaning": {
+          "ja": "私たちの兄は昨夜、家に帰ってきたそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "სო ცხოვრენქ დო მუ ჯოხო სქან ოფუტეს?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、あなたの村の名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "დიდაქ ჸუდეს ტიბუ ღომი დო ქობალი გაკეთუ.",
+        "meaning": {
+          "ja": "母は家で温かいゴミとパンを作った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "გვალას ზოთონჯის ბრელი ჩე თირი მოურს.",
+        "meaning": {
+          "ja": "冬になると山にたくさんの白い雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "მა თე შარა ვა მიჩქუ, ქომიწი სო რე ოფუტე.",
+        "meaning": {
+          "ja": "私はこの道を知らないので、村がどこか教えてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ჩე ჯოღორი ჸუდეშ წოხოლე ბაღანეფწკუმა ლაჸაფენს.",
+        "meaning": {
+          "ja": "白い犬が家の前で子どもたちと遊んでいる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "chechen",
+    "name": {
+      "ja": "チェチェン語"
+    },
+    "rank": 266,
+    "tags": [
+      "focus",
+      "natlang",
+      "caucasian",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "grammatical-gender",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Тахана Ӏуьйранна арахь шийла мох хьоькху.",
+        "meaning": {
+          "ja": "今朝、外で冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "КӀанта цӀен Ӏаж биира.",
+        "meaning": {
+          "ja": "少年が赤いリンゴを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Селхана буьйсанна юьртахь дукха ло деана.",
+        "meaning": {
+          "ja": "昨夜、村でたくさんの雪が降ったらしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ас хӀора дийнахь нохчийн мотт Ӏамабо.",
+        "meaning": {
+          "ja": "私は毎日チェチェン語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ӏаьржа цициг цӀа чохь дижна ду.",
+        "meaning": {
+          "ja": "黒い猫が家の中で眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Нанас берашна довха бепиг дира.",
+        "meaning": {
+          "ja": "母は子どもたちに温かいパンを作った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Хьо мичахь веха, хьан цӀе хӀун ю?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、お名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Кхана тхо хьуьнха гӀур ду.",
+        "meaning": {
+          "ja": "明日、私たちは森へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сан ваша тахана Соьлжа-ГӀала вахна.",
+        "meaning": {
+          "ja": "私の兄は今日グロズヌイへ行ったそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Суна хӀара некъ ца хаьа.",
+        "meaning": {
+          "ja": "私はこの道を知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Бераш уьйтӀахь кӀайн жӀаьлица ловзу.",
+        "meaning": {
+          "ja": "子どもたちは庭で白い犬と遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дехар ду, суна цхьа кад мерза чай лохьа.",
+        "meaning": {
+          "ja": "お願い、私に美味しいお茶を一杯ください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "avar",
+    "name": {
+      "ja": "アヴァル語"
+    },
+    "rank": 266,
+    "tags": [
+      "focus",
+      "natlang",
+      "caucasian",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Жакъа радал къватӀиб цӀорораб гьури пулеб буго.",
+        "meaning": {
+          "ja": "今朝、外で冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Васас багӀараб гӀеч кванана.",
+        "meaning": {
+          "ja": "少年が赤いリンゴを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дица щибаб къоялъ авар мацӀ лъазабулеб буго.",
+        "meaning": {
+          "ja": "私は毎日アヴァル語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ЧӀегӀераб кето рокъоб кьижун буго.",
+        "meaning": {
+          "ja": "黒い猫が家の中で眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Эбелалъ лъималазе хинаб чед бежана.",
+        "meaning": {
+          "ja": "母は子どもたちに温かいパンを焼いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Мун киса вачӀарав, дур цӀар щиб?",
+        "meaning": {
+          "ja": "あなたはどこから来て、お名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Метер ниж шагьаралде ине руго.",
+        "meaning": {
+          "ja": "明日、私たちは町へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Хасало магӀарухъ гӀемер хъахӀаб гӀазу бала.",
+        "meaning": {
+          "ja": "冬には山地でたくさんの白い雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дида гьаб нух лъаларо.",
+        "meaning": {
+          "ja": "私はこの道を知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Лъимал ахикь рохун хӀалел руго.",
+        "meaning": {
+          "ja": "子どもたちは庭で楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дир яцалъ сон дие халатаб кагъат хъвана.",
+        "meaning": {
+          "ja": "私の姉は昨日、私に長い手紙を書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ихдал хӀанчӀи зобалазда роржунел руго.",
+        "meaning": {
+          "ja": "春になると鳥たちが空を飛んでいる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "abkhaz",
+    "name": {
+      "ja": "アブハズ語"
+    },
+    "rank": 266,
+    "tags": [
+      "focus",
+      "natlang",
+      "caucasian",
+      "polysynthetic",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Иахьа шьыжьымҭан адәахьы аԥша хьшәашәа асуеит.",
+        "meaning": {
+          "ja": "今朝、外で冷たい風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Аҷкәын аҵәа ҟаԥшь ифеит.",
+        "meaning": {
+          "ja": "少年が赤いリンゴを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сара уара бзиа узбоит.",
+        "meaning": {
+          "ja": "私はあなたのことを愛している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сара есыҽны аԥсуа бызшәа сҵоит.",
+        "meaning": {
+          "ja": "私は毎日アブハズ語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ацгәы еиқәаҵәа аҩны аҟны ицәоуп.",
+        "meaning": {
+          "ja": "黒い猫が家の中で眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Сара ари амҩа здыруам.",
+        "meaning": {
+          "ja": "私はこの道を知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Уара уабанхои, насгьы аус уабауеи?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、どこで働いていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Уаҵәы ҳара ақалақь ахь ҳцоит.",
+        "meaning": {
+          "ja": "明日、私たちは町へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Аӡын ашьхақәа рҟны асы рацәаны иауеит.",
+        "meaning": {
+          "ja": "冬には山々でたくさんの雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ахәыҷқәа ашҭаҿы ихәмаруеит.",
+        "meaning": {
+          "ja": "子どもたちは庭で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Лара иацы саламшәҟәык лҩит.",
+        "meaning": {
+          "ja": "彼女は昨日、手紙を一通書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ааԥын аҵысқәа ажәҩан аҿы иԥыруеит.",
+        "meaning": {
+          "ja": "春になると鳥たちが空を飛んでいる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "armenian",
+    "name": {
+      "ja": "アルメニア語"
+    },
+    "rank": 196,
+    "tags": [
+      "focus",
+      "natlang",
+      "ie",
+      "agglutinative",
+      "fusional",
+      "sov",
+      "nominative",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Այսօր առավոտյան սարերում զով ու մաքուր քամի է փչում։",
+        "meaning": {
+          "ja": "今朝、山々では涼しくて澄んだ風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Իմ քույրը ամեն երեկո պատուհանի մոտ հետաքրքիր գիրք է կարդում։",
+        "meaning": {
+          "ja": "私の姉は毎晩窓辺で面白い本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Վաղը մենք գնացքով կգնանք Գյումրի։",
+        "meaning": {
+          "ja": "明日、私たちは列車でギュムリへ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Որտե՞ղ ես ապրում և քանի՞ տարի է, որ հայերեն ես սովորում։",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、何年間アルメニア語を学んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Սև կատուն խաղաղ քնած է տաք վառարանի կողքին։",
+        "meaning": {
+          "ja": "黒い猫が暖かいストーブのそばで穏やかに眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Երեկ իմ ընկերը ինձ երկար նամակ գրեց Երևանից։",
+        "meaning": {
+          "ja": "昨日、私の友達がエレバンから私に長い手紙を書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Աշնանը ծառերի դեղին տերևները կամաց-կամաց թափվում են գետնին։",
+        "meaning": {
+          "ja": "秋になると木の黄色い葉がゆっくりと地面に落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ես դեռ չեմ կարդացել այս նոր վեպը մինչև վերջ։",
+        "meaning": {
+          "ja": "私はまだこの新しい小説を最後まで読んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ձմռանը մեր գյուղում շատ ձյուն է գալիս։",
+        "meaning": {
+          "ja": "冬には私たちの村でたくさんの雪が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Երեխաները բակում ուրախ խաղում են փոքրիկ շան հետ։",
+        "meaning": {
+          "ja": "子どもたちは庭で小さな犬と楽しそうに遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Տատիկը ամեն կիրակի թարմ հաց ու քաղցր գաթա է թխում։",
+        "meaning": {
+          "ja": "祖母は毎週日曜日に焼きたてのパンと甘いガタを焼く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Խնդրում եմ, բացիր պատուհանը, որպեսզի թարմ օդ մտնի սենյակ։",
+        "meaning": {
+          "ja": "部屋に新鮮な空気が入るように、窓を開けてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "maltese",
+    "name": {
+      "ja": "マルタ語"
+    },
+    "rank": 267,
+    "tags": [
+      "focus",
+      "natlang",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Dal-għodu x-xemx tiddi fuq il-baħar kaħlani u kalm.",
+        "meaning": {
+          "ja": "今朝、太陽が青く穏やかな海の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Oħti qiegħda taqra ktieb interessanti ħdejn it-tieqa.",
+        "meaning": {
+          "ja": "私の姉は窓辺で面白い本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ilbieraħ ktibt ittra twila lil ħabibi li jgħix Għawdex.",
+        "meaning": {
+          "ja": "昨日、私はゴゾ島に住む友達に長い手紙を書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Għada se mmorru bil-vapur lejn il-Belt Valletta.",
+        "meaning": {
+          "ja": "明日、私たちは船でバレッタ市へ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Għadni ma qrajtx il-kotba kollha li xtrajt il-ġimgħa l-oħra.",
+        "meaning": {
+          "ja": "私は先週買った本をまだ全部読んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Is-sajjieda ħarġu kmieni filgħodu bid-dgħajjes ikkuluriti tagħhom.",
+        "meaning": {
+          "ja": "漁師たちは色とりどりの小舟で朝早く海へ出た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fejn tgħix u kemm ilek titgħallem il-Malti?",
+        "meaning": {
+          "ja": "あなたはどこに住んでいて、どのくらいマルタ語を学んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "It-tfal qegħdin jilagħbu fil-ġnien ma' kelb żgħir kannella.",
+        "meaning": {
+          "ja": "子どもたちは庭で小さな茶色い犬と遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fix-xitwa spiss nieħdu kafè sħun u ħobż biż-żejt wara x-xogħol.",
+        "meaning": {
+          "ja": "冬には仕事のあとに熱いコーヒーとホブス・ビッゼイトをよく楽しむ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ma nafx fejn ħallejt iċ-ċwievet tad-dar qabel ma ħriġt.",
+        "meaning": {
+          "ja": "家を出る前に家のカギをどこに置いたか分からない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fir-rebbiegħa l-għasafar ikantaw fis-siġar ħodor tal-kampanja.",
+        "meaning": {
+          "ja": "春になると鳥たちが田舎の緑の木々の中でさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jekk jogħġbok, ġibli tazza ilma kiesaħ mill-kċina.",
+        "meaning": {
+          "ja": "すみません、台所から冷たい水をコップ一杯持ってきてください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

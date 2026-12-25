@@ -1,0 +1,2938 @@
+[
+  {
+    "id": "greenlandic",
+    "name": {
+      "ja": "グリーンランド語"
+    },
+    "rank": 258,
+    "tags": [
+      "focus",
+      "natlang",
+      "eskimo-aleut",
+      "polysynthetic",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Kalaallisut oqalussinnaavunga.",
+        "meaning": {
+          "ja": "私はグリーンランド語を話すことができます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qanoq ateqarpit?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Piniartup qilalugaq takuaa.",
+        "meaning": {
+          "ja": "猟師がシロイルカを見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Arnap atuagaq atuarpaa.",
+        "meaning": {
+          "ja": "女性が本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Asavakkit.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ullumi sila kusanarpoq.",
+        "meaning": {
+          "ja": "今日は天気が良いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nuummi najugaqarpunga.",
+        "meaning": {
+          "ja": "私はヌークに住んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qimmeq illumut iserpoq.",
+        "meaning": {
+          "ja": "犬が家の中に入った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaffisorusuppunga.",
+        "meaning": {
+          "ja": "私はコーヒーが飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meeqqat silami pinnguarput.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Siku aakkiartorpoq.",
+        "meaning": {
+          "ja": "氷がだんだん溶けている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aqagu atuarfimmukassaanga.",
+        "meaning": {
+          "ja": "明日、学校へ行きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "inuktitut",
+    "name": {
+      "ja": "イヌクティトゥット語"
+    },
+    "rank": 259,
+    "tags": [
+      "focus",
+      "natlang",
+      "eskimo-aleut",
+      "polysynthetic",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ᐃᓄᒃᑎᑐᑦ ᐃᓕᓐᓂᐊᖅᑐᖓ.",
+        "meaning": {
+          "ja": "私はイヌクティトゥット語を学んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᑭᓇᐅᕕᑦ?",
+        "meaning": {
+          "ja": "あなたは誰ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᖃᓄᐃᑉᐱᑦ?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᖃᓄᐃᙱᑦᑐᖓ.",
+        "meaning": {
+          "ja": "私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐃᖃᓗᖕᓂ ᓄᓇᖃᖅᑐᖓ.",
+        "meaning": {
+          "ja": "私はイカルイトに住んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᓇᓃᑉᐱᑦ?",
+        "meaning": {
+          "ja": "あなたはどこにいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐅᓪᓗᒥ ᓯᓚ ᐱᐅᔪᖅ.",
+        "meaning": {
+          "ja": "今日は天気が良い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐊᖑᑎᐅᑉ ᓇᓄᖅ ᑕᑯᔭᖓ.",
+        "meaning": {
+          "ja": "男がホッキョクグマを見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐊᕐᓇᐅᑉ ᐃᖃᓗᒃ ᓂᕆᔭᖓ.",
+        "meaning": {
+          "ja": "女性が魚を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᕿᒻᒥᖅ ᐃᒡᓗᒧᑦ ᐃᑎᖅᑐᖅ.",
+        "meaning": {
+          "ja": "犬が家の中に入った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᓄᑕᖅᑲᑦ ᓯᓚᒥ ᐱᙳᐊᖅᑐᑦ.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᖃᐅᑉᐸᑦ ᐃᒡᓗᓕᖕᒧᑦ ᐊᐅᓪᓚᕐᓂᐊᖅᑐᖓ.",
+        "meaning": {
+          "ja": "明日イグルーリクへ出発します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "yupik",
+    "name": {
+      "ja": "ユピック語"
+    },
+    "rank": 293,
+    "tags": [
+      "focus",
+      "natlang",
+      "eskimo-aleut",
+      "polysynthetic",
+      "sov",
+      "ergative",
+      "polypersonal",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Yugtun qaneryugngaunga.",
+        "meaning": {
+          "ja": "私はユピック語を話すことができます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waqaa, caqercit?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kina atren?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Angutem qimugta tangrraa.",
+        "meaning": {
+          "ja": "男が犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Arnam neqa neraa.",
+        "meaning": {
+          "ja": "女性が魚を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tuntuvak kuigmi mer'uq.",
+        "meaning": {
+          "ja": "ヘラジカが川で水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ernerpak ella assirtuq.",
+        "meaning": {
+          "ja": "今日は天気が良い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mikelnguut elitnaurvigmun ayagtut.",
+        "meaning": {
+          "ja": "子どもたちが学校へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unuaqu Mamterillermun ayagciqua.",
+        "meaning": {
+          "ja": "明日ベセルへ行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qimugta enemi qavartuq.",
+        "meaning": {
+          "ja": "犬が家の中で眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Arnaq ayalliniuq.",
+        "meaning": {
+          "ja": "どうやらその女性は出発したらしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wiinga elitnaurvigmi caliunga.",
+        "meaning": {
+          "ja": "私は学校で働いている。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "navajo",
+    "name": {
+      "ja": "ナバホ語"
+    },
+    "rank": 254,
+    "tags": [
+      "focus",
+      "natlang",
+      "na-dene",
+      "polysynthetic",
+      "sov",
+      "nominative",
+      "tonal",
+      "polypersonal",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Yáʼátʼééh, háágóóshąʼ díníyá?",
+        "meaning": {
+          "ja": "こんにちは、どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Diné bizaad yáshtiʼ.",
+        "meaning": {
+          "ja": "私はナバホ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Shí éí Kii yinishyé.",
+        "meaning": {
+          "ja": "私の名前はキーです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ashkii atʼééd yiyiiłtsą́.",
+        "meaning": {
+          "ja": "少年が少女を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Łį́į́ʼ dzaanééz yiztał.",
+        "meaning": {
+          "ja": "馬がラバを蹴った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Shí tó yishdlą́.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chʼiyáán yishą́.",
+        "meaning": {
+          "ja": "私は食べ物を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Béeso shaa níʼaah.",
+        "meaning": {
+          "ja": "私にお金をください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naaltsoos shaa níłtsoos.",
+        "meaning": {
+          "ja": "私にその紙を渡してください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tó shaa níkaah.",
+        "meaning": {
+          "ja": "私に水を一杯ください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Díí jį́ nahałtin.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Díí hooghan éí ayóo nizhóní.",
+        "meaning": {
+          "ja": "この家は本当に美しい。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tlingit",
+    "name": {
+      "ja": "トリンギット語"
+    },
+    "rank": 293,
+    "tags": [
+      "focus",
+      "natlang",
+      "na-dene",
+      "polysynthetic",
+      "sov",
+      "active-stative",
+      "tonal",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Waa sá iyatee?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "X̱at yakʼéi, gunałchéesh.",
+        "meaning": {
+          "ja": "私は元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waa sá iwasáakw?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lingít x̱ʼéináx̱ yoo x̱ʼax̱atánk.",
+        "meaning": {
+          "ja": "私はトリンギット語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Goodéi sá yigóot?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hítdei x̱waagút.",
+        "meaning": {
+          "ja": "私は家へ歩いて行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "X̱áat x̱wax̱áa.",
+        "meaning": {
+          "ja": "私は鮭を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Héen x̱wadanáa.",
+        "meaning": {
+          "ja": "私は水を飲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ḵáach xóots awsitéen.",
+        "meaning": {
+          "ja": "男がヒグマを見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yáa yakyee ḵuwakʼéi.",
+        "meaning": {
+          "ja": "今日は天気が良い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kéetł hít yíkxʼ wootaa.",
+        "meaning": {
+          "ja": "犬が家の中で眠った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ax̱ éesh hít yíkxʼ yatee.",
+        "meaning": {
+          "ja": "私の父は家の中にいる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "cree",
+    "name": {
+      "ja": "クリー語"
+    },
+    "rank": 294,
+    "tags": [
+      "focus",
+      "natlang",
+      "algic",
+      "polysynthetic",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ᑖᓂᓯ, ᑖᓂᑌ ᐁ ᐃᑐᐦᑌᔭᐣ?",
+        "meaning": {
+          "ja": "こんにちは、どこへ行きますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᓇᒨᔭ ᓈᐣᑕᐤ, ᓂᓇᓈᐢᑯᒧᐣ᙮",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐊᐱᓰᐢ ᓂᓀᐦᐃᔭᐚᐣ᙮",
+        "meaning": {
+          "ja": "私は少しクリー語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᑖᓂᓯ ᐁ ᐃᓯᔩᐦᑳᓱᔭᐣ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᑭᓵᑭᐦᐃᑎᐣ᙮",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᓈᐯᓯᐢ ᐊᑎᒷ ᐚᐸᒣᐤ᙮",
+        "meaning": {
+          "ja": "少年が犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐃᐢᑵᐤ ᒪᓯᓇᐦᐃᑲᐣ ᐚᐸᐦᑕᒼ᙮",
+        "meaning": {
+          "ja": "女性が本を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᓂᐱᐩ ᓂᒥᓂᐦᒁᐣ᙮",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐊᓅᐦᐨ ᑳ ᑮᓯᑳᐠ ᒥᔪ ᑮᓯᑳᐤ᙮",
+        "meaning": {
+          "ja": "今日は良い天気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐊᐚᓯᓴᐠ ᐚᐢᑲᐦᐃᑲᓂᕽ ᒣᑕᐍᐘᐠ᙮",
+        "meaning": {
+          "ja": "子どもたちが家で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᐚᐸᐦᑭ ᐆᑌᓈᕽ ᓂᑲ ᐃᑐᐦᑖᐣ᙮",
+        "meaning": {
+          "ja": "明日、町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᑭᓇᓈᐢᑯᒥᑎᐣ ᐁ ᐑᒋᐦᐃᔭᐣ᙮",
+        "meaning": {
+          "ja": "手伝ってくれてありがとう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ojibwe",
+    "name": {
+      "ja": "オジブウェー語"
+    },
+    "rank": 294,
+    "tags": [
+      "focus",
+      "natlang",
+      "algic",
+      "polysynthetic",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Boozhoo, aaniin ezhi-ayaayan?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nimino-ayaa, miigwech.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aaniin ezhinikaazoyan?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bangii nindanishinaabem.",
+        "meaning": {
+          "ja": "私は少しオジブウェー語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gizaagi'in.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aandi ezhaayan?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gwiiwizens owaabamaan animoshan.",
+        "meaning": {
+          "ja": "少年が犬を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ikwe owaabandaan mazina'igan.",
+        "meaning": {
+          "ja": "女性が本を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nibi niminikwe.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nongom mino-giizhigad.",
+        "meaning": {
+          "ja": "今日は良い天気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Abinoojiinyag odaminowag agwajiing.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waabang oodenaang ninga-izhaa.",
+        "meaning": {
+          "ja": "明日、町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "cherokee",
+    "name": {
+      "ja": "チェロキー語"
+    },
+    "rank": 260,
+    "tags": [
+      "focus",
+      "natlang",
+      "iroquoian",
+      "polysynthetic",
+      "sov",
+      "active-stative",
+      "tonal",
+      "polypersonal",
+      "evidentiality",
+      "syllabary"
+    ],
+    "samples": [
+      {
+        "text": "ᎣᏏᏲ, ᏙᎯᏧ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᏙᎯᏉ, ᏩᏙ.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎦᏙ ᏕᏣᏙᎠ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᏣᎳᎩ ᏥᏬᏂᎭ.",
+        "meaning": {
+          "ja": "私はチェロキー語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎬᎨᏳᎢ.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎭᏢ ᏫᎮᎦ?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎠᎹ ᎦᏗᏔᏍᎦ.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎠᎵᏍᏓᏴᏗ ᏥᎩᎠ.",
+        "meaning": {
+          "ja": "私はご飯を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎠᏍᎦᏯ ᎩᏟ ᎠᎪᏩᏘᎭ.",
+        "meaning": {
+          "ja": "男が犬を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎠᎨᏯ ᎪᏪᎵ ᎠᎪᎵᏰᎠ.",
+        "meaning": {
+          "ja": "女性が本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎪᎯ ᎢᎦ ᎠᎦᏍᎦ.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᎠᏧᏣ ᎤᏬᏂᏎᎢ.",
+        "meaning": {
+          "ja": "少年が話したそうだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mohawk",
+    "name": {
+      "ja": "モホーク語"
+    },
+    "rank": 295,
+    "tags": [
+      "focus",
+      "natlang",
+      "iroquoian",
+      "polysynthetic",
+      "free-order",
+      "active-stative",
+      "tonal",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Shé:kon, skén:nen ken?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Skén:nen, niá:wen.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Oh ní:ioht tsi iesá:iats?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kanienʼkéha katá:tis.",
+        "meaning": {
+          "ja": "私はモホーク語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Konnorónhkhwa.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaʼ wáhshe?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ohné:kanos khnekíhrha.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waʼkatékhoni.",
+        "meaning": {
+          "ja": "私は食事をした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Waʼkenonhsahní:nonʼ.",
+        "meaning": {
+          "ja": "私は家を買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Érhar rá:taʼs.",
+        "meaning": {
+          "ja": "犬が眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ón:wa wenhniserá:te iokennó:res.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iakón:kwe iekhwí:sonhs.",
+        "meaning": {
+          "ja": "女性が料理を作っている。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "lakota",
+    "name": {
+      "ja": "ラコタ語"
+    },
+    "rank": 295,
+    "tags": [
+      "focus",
+      "natlang",
+      "siouan",
+      "polysynthetic",
+      "sov",
+      "active-stative",
+      "polypersonal",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Háu, tókheškhe yaúŋ he?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tȟaŋyáŋ waúŋ, philámayaye.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tókheškhe eníčiyapi he?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lakȟótiya wówaglaka.",
+        "meaning": {
+          "ja": "私はラコタ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tȟečhíȟila.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tókhiya lá he?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hokšíla kiŋ šúŋka waŋ waŋyáŋke.",
+        "meaning": {
+          "ja": "少年が一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wíŋyaŋ kiŋ wówapi waŋ yawá.",
+        "meaning": {
+          "ja": "女性が一冊の本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mní blatkáŋ.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lé aŋpétu kiŋ maǧážu.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wakȟáŋyeža kiŋ tȟaŋkál škátapi.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wičháša kiŋ hiyú škhé.",
+        "meaning": {
+          "ja": "その男は出発したそうだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "nahuatl",
+    "name": {
+      "ja": "ナワトル語"
+    },
+    "rank": 255,
+    "tags": [
+      "focus",
+      "natlang",
+      "uto-aztecan",
+      "polysynthetic",
+      "vso",
+      "nominative",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Cualli tonalli, quen timoyetztica?",
+        "meaning": {
+          "ja": "こんにちは、いかがお過ごしですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cualli ninemi, tlazohcamati.",
+        "meaning": {
+          "ja": "元気に暮らしています、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quen motoca?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nehhuatl nitlahtoa nahuatlahtolli.",
+        "meaning": {
+          "ja": "私はナワトル語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nimitztlazohtla.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Campa tiyauh?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quitta in oquichtli in itzcuintli.",
+        "meaning": {
+          "ja": "男が犬を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quipohua in cihuatl in amoxtli.",
+        "meaning": {
+          "ja": "女性が本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Niqui in cecec atl.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Axcan quiahui.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mahuiltiah in pipiltin in calpan.",
+        "meaning": {
+          "ja": "子どもたちが家の庭で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Moztla niyaz altepec.",
+        "meaning": {
+          "ja": "明日、町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hopi",
+    "name": {
+      "ja": "ホピ語"
+    },
+    "rank": 295,
+    "tags": [
+      "focus",
+      "natlang",
+      "uto-aztecan",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Lolma, um hintsaki?",
+        "meaning": {
+          "ja": "こんにちは、何をしていますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nu' pas lolma, askwali.",
+        "meaning": {
+          "ja": "私はとても元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Um hin maatsiwa?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nu' Hopilàvayit tuwi'yta.",
+        "meaning": {
+          "ja": "私はホピ語を知っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nu' kìimi nìma.",
+        "meaning": {
+          "ja": "私は家へ帰るところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tìiyo pòokot tuwa.",
+        "meaning": {
+          "ja": "少年が犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Màana pìikit tuumoyta.",
+        "meaning": {
+          "ja": "少女がピキパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nu' kùuyit hiiko.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pu' yòoyoki.",
+        "meaning": {
+          "ja": "今、雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tsatsayom tutuqaykìive tùuqayya.",
+        "meaning": {
+          "ja": "子どもたちは学校で勉強している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tàaqa yaw pitu.",
+        "meaning": {
+          "ja": "その男が到着したそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qavongvaq nu' Orayvimi nìmani.",
+        "meaning": {
+          "ja": "明日、私はオライビへ帰るつもりだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "yucatec-maya",
+    "name": {
+      "ja": "ユカテク・マヤ語"
+    },
+    "rank": 296,
+    "tags": [
+      "focus",
+      "natlang",
+      "mayan",
+      "agglutinative",
+      "vos",
+      "ergative",
+      "tonal",
+      "polypersonal",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Bix a beel?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maʼalob, yuum boʼotik.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bix a kʼaabaʼ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kin tʼanik maaya tʼaan.",
+        "meaning": {
+          "ja": "私はマヤ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In yaakumech.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tuʼux ka bin?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Táan in wukʼik jaʼ.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Táan in jaantik waaj.",
+        "meaning": {
+          "ja": "私はトルティーヤを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu yilaj le peekʼ le xiiboʼ.",
+        "meaning": {
+          "ja": "その男はその犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tin manaj óoxpʼéel naloʼob.",
+        "meaning": {
+          "ja": "私はトウモロコシを三本買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bejlaʼeʼ táan u kʼáaxal jaʼ.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Táan u báaxal le paalaloʼob teʼ táankaboʼ.",
+        "meaning": {
+          "ja": "子どもたちが庭で遊んでいる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kiche",
+    "name": {
+      "ja": "キチェ語"
+    },
+    "rank": 296,
+    "tags": [
+      "focus",
+      "natlang",
+      "mayan",
+      "agglutinative",
+      "vos",
+      "vso",
+      "ergative",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Saqarik, la utz awach?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Utz nuwach, maltyox.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jas abʼiʼ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kinchʼaw pa kʼicheʼ.",
+        "meaning": {
+          "ja": "私はキチェ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Katinloqʼoqʼej.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jawijeʼ katbʼe wi?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xril le tzʼiʼ le achi.",
+        "meaning": {
+          "ja": "その男はその犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xutij le wa le ixoq.",
+        "meaning": {
+          "ja": "その女性はその食べ物を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kintij joron.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kamik tajin kubʼan jabʼ.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Keʼetzʼan le akʼalabʼ pa bʼe.",
+        "meaning": {
+          "ja": "子どもたちが道で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chweʼq kinbʼe pa tinamit.",
+        "meaning": {
+          "ja": "明日、町へ行きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "zapotec",
+    "name": {
+      "ja": "サポテク語"
+    },
+    "rank": 296,
+    "tags": ["focus", "natlang", "oto-manguean", "analytic", "vso", "nominative", "tonal"],
+    "samples": [
+      {
+        "text": "Padiuxhi, ximodo nuuluʼ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Galán nuaaʼ, xquíxepeʼ.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xí laluʼ?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Riniéʼ diidxazá.",
+        "meaning": {
+          "ja": "私はサポテク語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nadxieeʼ lii.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Paraa cheluʼ?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Biiyaʼ nguiiu ca biʼcuʼ ca.",
+        "meaning": {
+          "ja": "その男はその犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cayó gunaa ca gueta.",
+        "meaning": {
+          "ja": "その女性がトルティーヤを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cayéʼbe nisa.",
+        "meaning": {
+          "ja": "彼はその水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yanna dxi cayaba nisaguié.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Caquíte ca baʼduʼ ca.",
+        "meaning": {
+          "ja": "子どもたちが遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Guixíʼ ziaaʼ guidxi.",
+        "meaning": {
+          "ja": "明日、町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mixtec",
+    "name": {
+      "ja": "ミシュテク語"
+    },
+    "rank": 297,
+    "tags": [
+      "focus",
+      "natlang",
+      "oto-manguean",
+      "isolating",
+      "analytic",
+      "vso",
+      "nominative",
+      "tonal"
+    ],
+    "samples": [
+      {
+        "text": "Naxa ndóo ní?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Váʼa ndóo rí.",
+        "meaning": {
+          "ja": "私は元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naxa nání ní?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Káʼan rí tuʼun savi.",
+        "meaning": {
+          "ja": "私はミシュテク語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kúʼvi ini rí yóʼó.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Míí xáʼan ní?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nixini chàa inà.",
+        "meaning": {
+          "ja": "男が犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xíxi ñàʼa staa.",
+        "meaning": {
+          "ja": "女性がトルティーヤを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xíʼi rí nducha.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vina kúun savi.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kúsɨkɨ suchi veʼe.",
+        "meaning": {
+          "ja": "子どもたちが家で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Teèn kìʼin rí ñuu.",
+        "meaning": {
+          "ja": "明日、町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "quechua",
+    "name": {
+      "ja": "ケチュア語"
+    },
+    "rank": 193,
+    "tags": [
+      "focus",
+      "natlang",
+      "quechuan",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "polypersonal",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Allillanchu kachkanki?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Allillanmi kachkani, sulpayki.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Imataq sutiyki?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qusqu runasimita rimani.",
+        "meaning": {
+          "ja": "私はクスコのケチュア語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ñuqaqa qanta munakuyki.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maytataq richkanki?",
+        "meaning": {
+          "ja": "どこへ行くところですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qhariqa allquta rikurqanmi.",
+        "meaning": {
+          "ja": "男は犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warmiqa tʼantata mikhuchkan.",
+        "meaning": {
+          "ja": "女性はパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chiri unuta upyachkani.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kunan pʼunchayqa parachkanmi.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Paqarinqa Qusquta ripunqas.",
+        "meaning": {
+          "ja": "彼は明日クスコへ発つそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Irqikunaqa kʼikllupi pukllachkankuchá.",
+        "meaning": {
+          "ja": "子どもたちは通りで遊んでいるのだろう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kichwa",
+    "name": {
+      "ja": "キチュア語"
+    },
+    "rank": 297,
+    "tags": [
+      "focus",
+      "natlang",
+      "quechuan",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "polypersonal",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Alli puncha, imashinalla kanki?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Allillami kani, yupaychani.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kampa shutika imatak kan?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ñukaka kichwa shimita rimani.",
+        "meaning": {
+          "ja": "私はキチュア語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ñukaka kanta kuyani.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Maymantak rikunki?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Karika shuk allkuta rikurkami.",
+        "meaning": {
+          "ja": "男が一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warmika mushuk kamuta killkakatikun.",
+        "meaning": {
+          "ja": "女性が新しい本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chiri yakuta upyakuni.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kunanka tamyakunmi.",
+        "meaning": {
+          "ja": "今は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wawakunaka pampapi pukllakunkuna.",
+        "meaning": {
+          "ja": "子どもたちが広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kayaka payka Kituman rinkashi.",
+        "meaning": {
+          "ja": "明日、彼はキトへ行くそうだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "aymara",
+    "name": {
+      "ja": "アイマラ語"
+    },
+    "rank": 257,
+    "tags": [
+      "focus",
+      "natlang",
+      "aymaran",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "case-rich",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Aski urukipana, kamisaki?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Walikïsktwa, yuspagara.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kunas sutimaxa?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nayax aymar arstwa.",
+        "meaning": {
+          "ja": "私はアイマラ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nayax jumar munsmawa.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kawkirus saraskta?",
+        "meaning": {
+          "ja": "どこへ行っているのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chachax anur uñjiwa.",
+        "meaning": {
+          "ja": "男は犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warmix tʼantʼ manqʼaskiwa.",
+        "meaning": {
+          "ja": "女性はパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Thaya um umasktwa.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jichhürux jalluskiwa.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wawanakax anqan anatasipkiwa.",
+        "meaning": {
+          "ja": "子どもたちは外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qharürux markar saräwa.",
+        "meaning": {
+          "ja": "明日、私は町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "guarani",
+    "name": {
+      "ja": "グアラニー語"
+    },
+    "rank": 256,
+    "tags": [
+      "focus",
+      "natlang",
+      "tupian",
+      "agglutinative",
+      "svo",
+      "active-stative",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Mbaʼéichapa reiko?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aiko porã, aguyje.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mbaʼéichapa nderéra?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Che pyʼỹi añeʼẽ guaraníme.",
+        "meaning": {
+          "ja": "私はよくグアラニー語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rohayhu.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Moõpa reho?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Karai ohecha peteĩ jagua.",
+        "meaning": {
+          "ja": "男が一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuña omoñeʼẽ peteĩ aranduka.",
+        "meaning": {
+          "ja": "女性が一冊の本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Che haʼu y roʼysã.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koʼág̃a oky hína.",
+        "meaning": {
+          "ja": "今、雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mitãnguéra oñembosarái okápe.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koʼẽrõ ag̃uahẽta Paraguaype.",
+        "meaning": {
+          "ja": "明日、私はアスンシオンに到着します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "nheengatu",
+    "name": {
+      "ja": "ニェエンガトゥ語"
+    },
+    "rank": 298,
+    "tags": [
+      "focus",
+      "natlang",
+      "tupian",
+      "agglutinative",
+      "svo",
+      "active-stative",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Mayé taá resasá?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Puranga, kuekatú.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mayé taá nerera?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ixé anheẽ nheengatu.",
+        "meaning": {
+          "ja": "私はニェエンガトゥ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ixé asaisú indé.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mamé taá resú?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Apigawa umaã yepé yawara.",
+        "meaning": {
+          "ja": "男が一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kunhã uú pirá.",
+        "meaning": {
+          "ja": "女性が魚を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ixé aú í irusanga.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuíri amana ukuy.",
+        "meaning": {
+          "ja": "今、雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kurumĩ-itá umusarãi paraná rembeíwa upé.",
+        "meaning": {
+          "ja": "子どもたちが川辺で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wiránde ixé asú kuri tawá kití.",
+        "meaning": {
+          "ja": "明日、私は町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mapudungun",
+    "name": {
+      "ja": "マプチェ語"
+    },
+    "rank": 298,
+    "tags": [
+      "focus",
+      "natlang",
+      "isolate",
+      "polysynthetic",
+      "svo",
+      "nominative",
+      "polypersonal",
+      "evidentiality"
+    ],
+    "samples": [
+      {
+        "text": "Mari mari, chumngechi müleymi?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Küme mülen, chaltumay.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chem pingeymi?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iñche mapudunguken.",
+        "meaning": {
+          "ja": "私はマプチェ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Piwkeyeyu.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chew amuaymi?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ti wentru pefi ti trewa.",
+        "meaning": {
+          "ja": "その男はその犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ti domo imekey kofke.",
+        "meaning": {
+          "ja": "その女性はパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iñche putumeken wütre ko.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fachantü mawünmekey.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pu pichikeche awkantumekeyngün wekun.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wiya akurkey tañi peñi.",
+        "meaning": {
+          "ja": "昨日、私の兄が到着したそうだ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "wayuu",
+    "name": {
+      "ja": "ワユ語"
+    },
+    "rank": 298,
+    "tags": [
+      "focus",
+      "natlang",
+      "arawakan",
+      "agglutinative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Jamaya pia?",
+        "meaning": {
+          "ja": "お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Anashi maʼi taya.",
+        "meaning": {
+          "ja": "私はとても元気です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kasa pünülia?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aashajaashi taya wayuunaiki.",
+        "meaning": {
+          "ja": "私はワユ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aishi pia tapüla.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jalamüinshi pia?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Neʼrüin chi toolokai chi erükai.",
+        "meaning": {
+          "ja": "その男はその犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eküsü tü jietkat maiki.",
+        "meaning": {
+          "ja": "その女性はトウモロコシを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Asüshi taya wüin samatüsü.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Soʼu kaʼikat tüü ojutüsü juya.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ashaitüshii na tepichikana anooipaʼa.",
+        "meaning": {
+          "ja": "子どもたちが外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wattaʼa oʼuneechi taya miichimüin.",
+        "meaning": {
+          "ja": "明日、私は家へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "garifuna",
+    "name": {
+      "ja": "ガリフナ語"
+    },
+    "rank": 299,
+    "tags": [
+      "focus",
+      "natlang",
+      "arawakan",
+      "agglutinative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Buiti binafi, ida biña?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buidu niña, seremein.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ká biri?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Adimurehatina garífuna.",
+        "meaning": {
+          "ja": "私はガリフナ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hínsiñetibu nun.",
+        "meaning": {
+          "ja": "あなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Halía boudin?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aríhati eyeri aban auli.",
+        "meaning": {
+          "ja": "男が一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eígatu würi ereba.",
+        "meaning": {
+          "ja": "女性がキャッサバパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Atátina duna.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Uguñe áhuyatu huya.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ahúraratiñu iráhüñü tidan muna.",
+        "meaning": {
+          "ja": "子どもたちが家の中で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Haruga noudinba ubúrugün.",
+        "meaning": {
+          "ja": "明日、私は町へ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hixkaryana",
+    "name": {
+      "ja": "ヒシュカリヤナ語"
+    },
+    "rank": 299,
+    "tags": ["focus", "natlang", "cariban", "agglutinative", "ovs", "nominative", "polypersonal"],
+    "samples": [
+      {
+        "text": "Toto yonoye kamara.",
+        "meaning": {
+          "ja": "ジャガーが男を食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Toto yahosiye kamara.",
+        "meaning": {
+          "ja": "ジャガーが男を捕まえた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuraha yonyhoryeno biryekomo.",
+        "meaning": {
+          "ja": "少年が弓を作った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kanawa yonyhoryeyaha toto.",
+        "meaning": {
+          "ja": "男がカヌーを作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kana yanimno biryekomo.",
+        "meaning": {
+          "ja": "少年が魚を捕まえた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tuna yano wosi.",
+        "meaning": {
+          "ja": "女性が水を汲んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nomokno biryekomo.",
+        "meaning": {
+          "ja": "少年がやって来た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ntono wosi owto hona.",
+        "meaning": {
+          "ja": "女性が村へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nmanhono toto.",
+        "meaning": {
+          "ja": "男が踊った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Toto yonye wosi.",
+        "meaning": {
+          "ja": "女性が男を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wtoyaha owto hona.",
+        "meaning": {
+          "ja": "私は村へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Onoki nomokno?",
+        "meaning": {
+          "ja": "誰が来たのか？"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "zuni",
+    "name": {
+      "ja": "ズニ語"
+    },
+    "rank": 299,
+    "tags": ["focus", "natlang", "isolate", "agglutinative", "sov", "nominative"],
+    "samples": [
+      {
+        "text": "Keshhi, koʼma toʼ kʼokshi?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoʼ kʼokshi, elahkwa.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koʼma toʼ shiʼi?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoʼ shiwiʼma pe:ye.",
+        "meaning": {
+          "ja": "私はズニ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoʼ tom ante:shema.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoppi toʼ a:ne?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoʼ kʼyawe tu:tu.",
+        "meaning": {
+          "ja": "私は水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "O:tsʼi watsita u:na.",
+        "meaning": {
+          "ja": "男が犬を見ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "O:kya mulo i:to.",
+        "meaning": {
+          "ja": "女性がパンを食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La:kʼi lhi:toye.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chawe ikʼoshna:we.",
+        "meaning": {
+          "ja": "子どもたちが遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Te:wani hoʼ kya:kwen a:nʼanna.",
+        "meaning": {
+          "ja": "明日、私は家へ帰るつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "haitian-creole",
+    "name": {
+      "ja": "ハイチ語"
+    },
+    "rank": 261,
+    "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Bonjou, kijan ou ye?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwen byen, mèsi anpil.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kijan ou rele?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwen pale kreyòl ayisyen.",
+        "meaning": {
+          "ja": "私はハイチ語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwen renmen ou anpil.",
+        "meaning": {
+          "ja": "私はあなたのことがとても好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ki kote ou prale?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gason an te wè yon chen.",
+        "meaning": {
+          "ja": "その男の子は一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fanm nan ap li yon liv.",
+        "meaning": {
+          "ja": "その女性は一冊の本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwen ap bwè dlo frèt.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jodi a lapli ap tonbe.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Timoun yo ap jwe deyò a.",
+        "meaning": {
+          "ja": "子どもたちは外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Demen mwen pral ale Pòtoprens.",
+        "meaning": {
+          "ja": "明日、私はポルトープランスへ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "papiamento",
+    "name": {
+      "ja": "パピアメント語"
+    },
+    "rank": 300,
+    "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative", "tonal"],
+    "samples": [
+      {
+        "text": "Bon dia, kon ta bai?",
+        "meaning": {
+          "ja": "おはようございます、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ta bon, masha danki.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kon yama bo?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ta papia papiamentu.",
+        "meaning": {
+          "ja": "私はパピアメント語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ta stima bo.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unda bo ta bai?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E hòmber a mira un kachó.",
+        "meaning": {
+          "ja": "その男は一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E muhé ta lesa un buki.",
+        "meaning": {
+          "ja": "その女性は一冊の本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ta bebe awa friu.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Awe áwaseru ta kai.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E muchanan ta hunga pafó.",
+        "meaning": {
+          "ja": "子どもたちは外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mañan lo mi bai Willemstad.",
+        "meaning": {
+          "ja": "明日、私はウィレムスタットへ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sranan-tongo",
+    "name": {
+      "ja": "スラナン語"
+    },
+    "rank": 300,
+    "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Odi, fa yu de?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi de bun, grantangi.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fa yu nen?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi e taki Sranan Tongo.",
+        "meaning": {
+          "ja": "私はスラナン語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi lobi yu.",
+        "meaning": {
+          "ja": "私はあなたを愛しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pe yu e go?",
+        "meaning": {
+          "ja": "どこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A man ben si wan dagu.",
+        "meaning": {
+          "ja": "その男は一匹の犬を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A uma e leisi wan buku.",
+        "meaning": {
+          "ja": "その女性は一冊の本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi e dringi kowru watra.",
+        "meaning": {
+          "ja": "私は冷たい水を飲んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tide alen e fadon.",
+        "meaning": {
+          "ja": "今日は雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Den pikin e prei na dorosei.",
+        "meaning": {
+          "ja": "子どもたちは外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tamara mi o go na Paramaribo.",
+        "meaning": {
+          "ja": "明日、私はパラマリボへ行くつもりです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

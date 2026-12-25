@@ -1,0 +1,2841 @@
+[
+  {
+    "id": "japanese",
+    "name": {
+      "ja": "日本語"
+    },
+    "rank": 49,
+    "tags": [
+      "focus",
+      "natlang",
+      "japonic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "classifier",
+      "syllabary",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "雨降って地固まる。",
+        "meaning": {
+          "ja": "困難や揉め事を経た後は、かえって基盤が強固になる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "急がば回れ。",
+        "meaning": {
+          "ja": "急いでいるときほど、危険な近道より安全な遠回りを選ぶほうが早く着く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "情けは人の為ならず。",
+        "meaning": {
+          "ja": "他人に親切にしておくと、めぐりめぐって自分の利益になって返ってくる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "石の上にも三年。",
+        "meaning": {
+          "ja": "辛くても辛抱強く続ければ、やがて必ず成果が出る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "灯台下暗し。",
+        "meaning": {
+          "ja": "すぐ身近にある物事ほど、かえって気づきにくいものだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "猿も木から落ちる。",
+        "meaning": {
+          "ja": "どれほど熟練した名人であっても、ときには失敗することがある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "二兎を追う者は一兎をも得ず。",
+        "meaning": {
+          "ja": "欲張って二つのものを同時に狙うと、結局どちらも手に入らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "花より団子。",
+        "meaning": {
+          "ja": "見た目の風流さよりも、実用性や実益を優先すること。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "案ずるより産むが易し。",
+        "meaning": {
+          "ja": "事前にあれこれ心配するより、実際にやってみると案外たやすい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "塵も積もれば山となる。",
+        "meaning": {
+          "ja": "わずかなものでも長く積み重ねれば、やがて大きなものになる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "笑う門には福来る。",
+        "meaning": {
+          "ja": "いつも明るく笑顔が絶えない家庭には、自然と幸運が舞い込む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "焼け石に水。",
+        "meaning": {
+          "ja": "わずかな努力や援助では、大きな困難の前ではほとんど効果がない。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-japanese",
+    "name": {
+      "ja": "古典日本語"
+    },
+    "rank": 210,
+    "tags": [
+      "focus",
+      "natlang",
+      "japonic",
+      "cjk",
+      "classical",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "syllabary",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "昔、都のほとりにいと貧しき翁住みけり。",
+        "meaning": {
+          "ja": "昔、都の近くにとても貧しい老人が住んでいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "秋の夕暮れこそ、ことにあはれ深けれ。",
+        "meaning": {
+          "ja": "秋の夕暮れこそが、とりわけしみじみとした趣が深い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "夜更けに雨降り出でければ、旅人みな宿を求めぬ。",
+        "meaning": {
+          "ja": "夜更けに雨が降り出したので、旅人たちはみな宿を求めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "この山を越えば、やがて海の見ゆべし。",
+        "meaning": {
+          "ja": "この山を越えたなら、まもなく海が見えることだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "月影清く澄みて、虫の声ぞ庭に満ちたる。",
+        "meaning": {
+          "ja": "月の光が清らかに澄んで、虫の声が庭いっぱいに満ちている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "世の移ろひは定めなきものなり。",
+        "meaning": {
+          "ja": "世の中の移り変わりは定まりのないものである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "いまだ見ぬ遠き国へ赴かむと思ふ。",
+        "meaning": {
+          "ja": "まだ見たことのない遠い国へ旅立とうと思う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "人の情けをば、いかでか忘るべき。",
+        "meaning": {
+          "ja": "人から受けた親切を、どうして忘れることができようか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "童ども、川辺にて石を拾ひつつ遊び侍り。",
+        "meaning": {
+          "ja": "子どもたちが、川辺で石を拾いながら遊んでおります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "今ごろ、故郷の桜は盛りなるらむ。",
+        "meaning": {
+          "ja": "今ごろ、故郷の桜は満開になっていることだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "かの文を繰り返し読みつれど、その心を得ず。",
+        "meaning": {
+          "ja": "あの手紙を繰り返し読んだのだが、その真意が理解できない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "風いと激しく吹きたれば、舟を出すこと叶はず。",
+        "meaning": {
+          "ja": "風がとても激しく吹いているので、舟を出すことができない。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "okinawan",
+    "name": {
+      "ja": "沖縄語"
+    },
+    "rank": 275,
+    "tags": [
+      "focus",
+      "natlang",
+      "japonic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "syllabary"
+    ],
+    "samples": [
+      {
+        "text": "めんそーれー。",
+        "meaning": {
+          "ja": "いらっしゃいませ。ようこそお越しくださいました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "にふぇーでーびる。",
+        "meaning": {
+          "ja": "ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ぐすーよー、ちゅー うがなびら。",
+        "meaning": {
+          "ja": "皆様、こんにちは。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "わんねー うちなーんちゅ やいびーん。",
+        "meaning": {
+          "ja": "私は沖縄の人です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ちゅらうみ やいびーん。",
+        "meaning": {
+          "ja": "美しい海ですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "うりー いっぺー まーさいびーん。",
+        "meaning": {
+          "ja": "それはとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "くゎっちーさびたん。",
+        "meaning": {
+          "ja": "ごちそうさまでした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ちゅーや いっぺー あちさん どー。",
+        "meaning": {
+          "ja": "今日はとても暑いよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ちゅーや あみぬ ふいびーん。",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "いちゃりば ちょーでー。",
+        "meaning": {
+          "ja": "一度出会えば、みな兄弟のようなものだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "まくとぅそーけー なんくるないさ。",
+        "meaning": {
+          "ja": "誠実に正しい行いをしていれば、自然とよい結果になる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "あんまーぬ ちゅくたる じゅーしーや まーさん。",
+        "meaning": {
+          "ja": "お母さんが作った炊き込みご飯はおいしい。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "korean",
+    "name": {
+      "ja": "韓国語"
+    },
+    "rank": 118,
+    "tags": [
+      "focus",
+      "natlang",
+      "koreanic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "오늘 날씨가 정말 맑고 따뜻하네요.",
+        "meaning": {
+          "ja": "今日の天気は本当に晴れていて暖かいですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "저는 매일 아침 따뜻한 커피를 한 잔 마십니다.",
+        "meaning": {
+          "ja": "私は毎朝、温かいコーヒーを一杯飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "지하철역까지 걸어서 십 분쯤 걸려요.",
+        "meaning": {
+          "ja": "地下鉄の駅まで歩いて10分ほどかかります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "주말에 친구들과 함께 산에 올라갈 예정입니다.",
+        "meaning": {
+          "ja": "週末に友達と一緒に山へ登る予定です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "이 식당의 김치찌개는 매콤하면서도 깊은 맛이 나요.",
+        "meaning": {
+          "ja": "この食堂のキムチチゲはピリ辛でありながら深い味わいがします。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "도서관에서 한국 역사에 관한 책을 두 권 빌렸습니다.",
+        "meaning": {
+          "ja": "図書館で韓国の歴史に関する本を2冊借りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "시간이 날 때마다 공원에서 천천히 산책하는 걸 좋아해요.",
+        "meaning": {
+          "ja": "時間があるたびに公園でゆっくり散歩するのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "죄송하지만 서울역으로 가는 버스를 어디서 타야 하나요?",
+        "meaning": {
+          "ja": "すみませんが、ソウル駅へ行くバスはどこで乗ればいいですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "비가 갑자기 많이 내려서 우산을 쓰고 집으로 돌아왔어요.",
+        "meaning": {
+          "ja": "雨が急にたくさん降ったので、傘を差して家に帰りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "어머니께서 정성껏 차려 주신 저녁밥을 맛있게 먹었습니다.",
+        "meaning": {
+          "ja": "母が心を込めて用意してくれた夕食をおいしく食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "새로 시작한 외국어 공부가 생각보다 훨씬 재미있어요.",
+        "meaning": {
+          "ja": "新しく始めた外国語の勉強が思ったよりずっと面白いです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "오랜만에 고향에 내려가서 가족들과 즐거운 시간을 보냈습니다.",
+        "meaning": {
+          "ja": "久しぶりに故郷へ帰って、家族と楽しい時間を過ごしました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "jeju",
+    "name": {
+      "ja": "済州語"
+    },
+    "rank": 275,
+    "tags": [
+      "focus",
+      "natlang",
+      "koreanic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "혼저 옵서예, 잘도 반갑수다.",
+        "meaning": {
+          "ja": "ようこそいらっしゃいました、とても嬉しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "어드레 감수광?",
+        "meaning": {
+          "ja": "どちらへ行かれるのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "폭싹 속았수다, 고맙수다.",
+        "meaning": {
+          "ja": "本当にお疲れさまでした、ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "이 국이 맨도롱 또똣허난 잘도 맛좋수다.",
+        "meaning": {
+          "ja": "このスープはちょうどよく温かくて、とてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "오늘 바당 물빛이 잘도 곱수다.",
+        "meaning": {
+          "ja": "今日の海の水の色がとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "밥 하영 먹읍서예.",
+        "meaning": {
+          "ja": "ご飯をたくさん召し上がってください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "느영나영 함께 오름에 올라가게마씸.",
+        "meaning": {
+          "ja": "君と僕とで一緒に小山へ登りましょう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "요즘 펜안하우꽈?",
+        "meaning": {
+          "ja": "最近お元気でお過ごしですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "어멍이 밭에서 지실을 하영 캐와수다.",
+        "meaning": {
+          "ja": "お母さんが畑でジャガイモをたくさん掘ってきました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "무사 경 햄수광?",
+        "meaning": {
+          "ja": "どうしてそんなことをなさっているのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "이녁 집이 어드메우꽈?",
+        "meaning": {
+          "ja": "あなたのお宅はどちらですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "호꼼만 지드립서, 금방 가쿠다.",
+        "meaning": {
+          "ja": "少しだけお待ちください、すぐに行きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ainu",
+    "name": {
+      "ja": "アイヌ語"
+    },
+    "rank": 263,
+    "tags": [
+      "focus",
+      "natlang",
+      "isolate",
+      "cjk",
+      "polysynthetic",
+      "sov",
+      "nominative",
+      "polypersonal"
+    ],
+    "samples": [
+      {
+        "text": "Irankarapte.",
+        "meaning": {
+          "ja": "こんにちは。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iyayraykere.",
+        "meaning": {
+          "ja": "ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pirka cise ne.",
+        "meaning": {
+          "ja": "りっぱな家ですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ku=kor seta pirka.",
+        "meaning": {
+          "ja": "私の犬は賢くてよい犬だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aynu itak ku=eywanke.",
+        "meaning": {
+          "ja": "私はアイヌ語を使います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wakka ku=ku rusuy.",
+        "meaning": {
+          "ja": "私は水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "E=kor kotan hunak ta an ya?",
+        "meaning": {
+          "ja": "あなたの村はどこにありますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nisatta kim un ku=arpa kusu ne.",
+        "meaning": {
+          "ja": "明日、私は山へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tan aep kera an ruwe ne.",
+        "meaning": {
+          "ja": "この食べ物はとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A=kor ekasi uwepeker ye.",
+        "meaning": {
+          "ja": "私たちのおじいさんが昔話を語ります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tanto sirpirka wa ku=yaykopuntek.",
+        "meaning": {
+          "ja": "今日は天気がよくて嬉しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tan pirka cep ci=e kusu ne.",
+        "meaning": {
+          "ja": "私たちはこのおいしい魚を食べます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "nivkh",
+    "name": {
+      "ja": "ニヴフ語"
+    },
+    "rank": 275,
+    "tags": [
+      "focus",
+      "natlang",
+      "paleosiberian",
+      "isolate",
+      "polysynthetic",
+      "sov",
+      "nominative",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Ньи чо иньд'.",
+        "meaning": {
+          "ja": "私は魚を食べます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ньи чаӽ рад'.",
+        "meaning": {
+          "ja": "私は水を飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ты тыф урд'.",
+        "meaning": {
+          "ja": "この家はよい家です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Иф тыфтоӽ п'рыд'.",
+        "meaning": {
+          "ja": "彼（彼女）は家へやって来た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Эғлӈ қ'од'.",
+        "meaning": {
+          "ja": "赤ちゃんが眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Оғла эрироӽ вид'.",
+        "meaning": {
+          "ja": "子どもが川へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ымык луд'.",
+        "meaning": {
+          "ja": "お母さんが歌っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ытык пила му ныд'.",
+        "meaning": {
+          "ja": "お父さんが大きな舟を作っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Нивх мен к'ерқ амад'.",
+        "meaning": {
+          "ja": "二人の人が海を眺めている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Қань мор тыфух хумд'.",
+        "meaning": {
+          "ja": "二匹の犬が家にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ньи п'итығ уруд'.",
+        "meaning": {
+          "ja": "私は本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Му мим эриух хумд'.",
+        "meaning": {
+          "ja": "二艘の舟が川にある。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mandarin",
+    "name": {
+      "ja": "中国語（普通話）"
+    },
+    "rank": 51,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "我昨天在书店买了三本关于历史的书。",
+        "meaning": {
+          "ja": "私は昨日本屋で歴史に関する本を3冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "桌子上正放着一杯刚泡好的绿茶。",
+        "meaning": {
+          "ja": "テーブルの上には、淹れたての緑茶が一杯置いてあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "你以前去过北京的长城吗？",
+        "meaning": {
+          "ja": "あなたは以前、北京の万里の長城へ行ったことがありますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "外面下着大雨，出门的时候别忘了带伞。",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、出かけるときに傘を忘れないでください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "那家老字号面馆的牛肉面非常受欢迎。",
+        "meaning": {
+          "ja": "あの老舗の麺屋の牛肉麺はとても人気があります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "弟弟已经把今天的作业全部写完了。",
+        "meaning": {
+          "ja": "弟はもう今日の宿題をすべて書き終えました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "公园的湖边有两只白猫在晒太阳。",
+        "meaning": {
+          "ja": "公園の湖のほとりで、二匹の白い猫が日向ぼっこをしています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "明天早上八点，我们要坐高铁去上海出差。",
+        "meaning": {
+          "ja": "明日の朝8時に、私たちは高速鉄道で上海へ出張に行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "这部电影我早就看过了，结局特别感人。",
+        "meaning": {
+          "ja": "この映画はもうだいぶ前に見ましたが、結末がとても感動的でした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "春天到了，河岸两旁的柳树全都发芽了。",
+        "meaning": {
+          "ja": "春が来て、川岸の両側の柳の木がすっかり芽吹きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "麻烦给我一张从这里到机场的直达车票。",
+        "meaning": {
+          "ja": "ここから空港までの直通乗車券を1枚お願いします。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "他在中国生活了五年，普通话说得十分流利。",
+        "meaning": {
+          "ja": "彼は中国に5年間住んでいて、普通話をとても流暢に話します。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "cantonese",
+    "name": {
+      "ja": "広東語"
+    },
+    "rank": 211,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "你今日食咗飯未呀？",
+        "meaning": {
+          "ja": "あなたは今日もうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "我好鍾意同屋企人去酒樓飲茶。",
+        "meaning": {
+          "ja": "私は家族と一緒に中華レストランへ飲茶に行くのが大好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "唔該，請問地鐵站喺邊度呀？",
+        "meaning": {
+          "ja": "すみません、地下鉄の駅はどこにありますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "佢而家喺房入面睇緊一本好睇嘅書。",
+        "meaning": {
+          "ja": "彼（彼女）は今、部屋の中で面白い本を読んでいるところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "呢間茶餐廳嘅奶茶真係好好飲。",
+        "meaning": {
+          "ja": "この茶餐廳のミルクティーは本当においしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "聽日落雨嘅話，我哋就唔去行山喇。",
+        "meaning": {
+          "ja": "もし明日雨が降ったら、私たちはハイキングに行かないことにします。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "你喺度做緊乜嘢呀？",
+        "meaning": {
+          "ja": "あなたはここで何をしているのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "尋日我喺旺角買咗幾件新衫。",
+        "meaning": {
+          "ja": "昨日、私は旺角で新しい服を何着か買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "唔好意思，我而家冇時間同你傾偈。",
+        "meaning": {
+          "ja": "すみません、今はあなたとおしゃべりする時間がありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "呢啲水果好新鮮，買啲返屋企食啦。",
+        "meaning": {
+          "ja": "これらの果物はとても新鮮なので、少し買って家に帰って食べましょう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "佢講廣東話講得好流利，完全聽唔出係外國人。",
+        "meaning": {
+          "ja": "彼（彼女）は広東語がとても流暢で、外国人だとはまったくわかりません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "多謝你幫咗我咁大個忙。",
+        "meaning": {
+          "ja": "こんなに大きな助けをしてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "min-nan",
+    "name": {
+      "ja": "台湾語（閩南語）"
+    },
+    "rank": 276,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "逐家好，你食飽未？",
+        "meaning": {
+          "ja": "皆さんこんにちは、もうご飯は食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "歹勢，請問火車頭欲按怎行？",
+        "meaning": {
+          "ja": "すみません、鉄道の駅へはどう歩いて行けばよいですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "阮兜佇海邊，風景真媠。",
+        "meaning": {
+          "ja": "私の家は海辺にあって、景色がとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "今仔日的天氣足好，咱做伙去散步好無？",
+        "meaning": {
+          "ja": "今日はとてもよい天気なので、みんなで一緒に散歩に行きませんか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "伊這馬佇灶跤煮暗頓，芳貢貢。",
+        "meaning": {
+          "ja": "彼（彼女）は今、台所で夕食を作っていて、とてもいい匂いがします。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "你買遐爾濟物件，提會動無？",
+        "meaning": {
+          "ja": "あなたはそんなにたくさん物を買って、持ち運べますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "我毋知影伊明仔載敢會來。",
+        "meaning": {
+          "ja": "私は彼（彼女）が明日来るかどうか知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "這碗牛肉麵真好食，閣袂傷貴。",
+        "meaning": {
+          "ja": "この一杯の牛肉麺は本当においしくて、しかも高すぎません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "你佇遮看啥物書看得遐爾入神？",
+        "meaning": {
+          "ja": "あなたはここで何の本をそんなに熱心に読んでいるのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "昨昏落大雨，我煞袂記得紮雨傘。",
+        "meaning": {
+          "ja": "昨日大雨が降ったのに、私はうっかり傘を持って行くのを忘れました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "阮阿媽逐工透早攏去公園運動。",
+        "meaning": {
+          "ja": "私のおばあちゃんは毎朝早くにいつも公園へ運動に行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "多謝恁遮爾熱情款待，予阮真歡喜。",
+        "meaning": {
+          "ja": "皆さんがこんなに温かくもてなしてくださり、私たちはとても嬉しいです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "wu",
+    "name": {
+      "ja": "上海語（呉語）"
+    },
+    "rank": 276,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "侬今朝早饭吃过了伐？",
+        "meaning": {
+          "ja": "あなたは今朝もう朝ご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "阿拉老欢喜勒海公园里向散步个。",
+        "meaning": {
+          "ja": "私は公園の中で散歩するのがとても好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "请教一声，去外滩哪能走？",
+        "meaning": {
+          "ja": "ちょっとお尋ねしますが、外灘へはどう行けばいいですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "伊勒海屋里向吃茶看报纸。",
+        "meaning": {
+          "ja": "彼（彼女）は家でお茶を飲みながら新聞を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "搿家点心店个小笼包咪道交关好。",
+        "meaning": {
+          "ja": "この点心店の小籠包は味がとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "我勿晓得伊明朝来勿来。",
+        "meaning": {
+          "ja": "私は彼（彼女）が明日来るかどうか知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "侬勒海寻啥个物事呀？",
+        "meaning": {
+          "ja": "あなたはここで何を探しているのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "今朝天老热个，出去白相要当心点。",
+        "meaning": {
+          "ja": "今日はとても暑いので、外へ遊びに行くときは気をつけてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "昨朝夜里落了一夜天个大雨。",
+        "meaning": {
+          "ja": "昨日の夜は一晩中大雨が降りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "真勿好意思，我今朝呒没辰光陪侬去。",
+        "meaning": {
+          "ja": "本当に申し訳ありません、今日はあなたと一緒に行く時間がありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "阿拉上海闲话听起来老糯、老好听个。",
+        "meaning": {
+          "ja": "私たちの上海語は聞くととてもやわらかくて心地よい響きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "谢谢侬帮阿拉忙，真叫过意勿去。",
+        "meaning": {
+          "ja": "手伝ってくださってありがとう、本当に恐縮です。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hakka",
+    "name": {
+      "ja": "客家語"
+    },
+    "rank": 276,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "𠊎會講客話，也會聽一點點仔。",
+        "meaning": {
+          "ja": "私は客家語を話せますし、少し聞き取ることもできます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "恁仔細，承蒙汝這下幫𠊎恁大个忙。",
+        "meaning": {
+          "ja": "ありがとうございます、今こんなに大きく助けてくださって感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "今晡日天時蓋好，山項个風景盡靚。",
+        "meaning": {
+          "ja": "今日は天気がとてもよくて、山の上の景色がとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "汝食朝吂？共下來食碗粄條好無？",
+        "meaning": {
+          "ja": "もう朝ご飯は食べましたか。一緒に粄條（米麺）を一杯食べませんか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "佢這下在屋下看書，無出門。",
+        "meaning": {
+          "ja": "彼（彼女）は今、家で本を読んでいて、外出していません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "請問汝係哪位人？屋下在苗栗係無？",
+        "meaning": {
+          "ja": "失礼ですが、あなたはどちらの出身ですか。実家は苗栗ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𠊎毋知佢天光日愛去哪位。",
+        "meaning": {
+          "ja": "私は彼（彼女）が明日どこへ行くつもりなのか知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "阿婆煮个客家小炒蓋香、蓋好食。",
+        "meaning": {
+          "ja": "おばあちゃんが作る客家小炒はとても香ばしくておいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "汝在該位看麼个，看得恁歡喜？",
+        "meaning": {
+          "ja": "あなたはそこで何を見てそんなに嬉しそうにしているのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "昨晡日暗晡落大雨，𠊎無帶遮仔。",
+        "meaning": {
+          "ja": "昨日の夜に大雨が降ったのに、私は傘を持って行きませんでした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "毋使客氣，大家坐下來啉杯擂茶啦。",
+        "meaning": {
+          "ja": "遠慮しないで、みんな座って擂茶を一杯飲みましょう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "天時暗咧，𠊎愛早兜仔轉屋下去。",
+        "meaning": {
+          "ja": "暗くなってきたので、私は少し早めに家へ帰らなければなりません。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-chinese",
+    "name": {
+      "ja": "漢文（古典中国語）"
+    },
+    "rank": 209,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "sinitic",
+      "cjk",
+      "classical",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "知之者不如好之者，好之者不如樂之者。",
+        "meaning": {
+          "ja": "物事を知っている者はそれを好む者に及ばず、好む者はそれを楽しむ者に及ばない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "人非生而知之者，孰能無惑？",
+        "meaning": {
+          "ja": "人は生まれながらにすべてを知っているわけではないのだから、誰が迷いを持たずにいられようか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "山不在高，有仙則名；水不在深，有龍則靈。",
+        "meaning": {
+          "ja": "山は高さにあるのではなく仙人がいれば名高くなり、水は深さにあるのではなく龍がいれば霊験あらたかになる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "春風既至，百花盛開，遊人莫不歡喜焉。",
+        "meaning": {
+          "ja": "春風がすでに吹き、さまざまな花が咲き誇り、訪れる人で喜ばない者はいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "君子務本，本立而道生。",
+        "meaning": {
+          "ja": "徳のある人は物事の根本に努める。根本が定まってこそ、正しい道が生じるのである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "千里之行，始於足下。",
+        "meaning": {
+          "ja": "千里もの遠い道のりも、まずは足元の一歩から始まる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "不登高山，不知天之高也；不臨深溪，不知地之厚也。",
+        "meaning": {
+          "ja": "高い山に登らなければ天の高さはわからず、深い谷に臨まなければ大地の厚さはわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "逝者如斯夫，不舍晝夜。",
+        "meaning": {
+          "ja": "過ぎ去るものは川の流れのように、昼も夜も止まることがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "玉不琢，不成器；人不學，不知道。",
+        "meaning": {
+          "ja": "玉も磨かなければ器にならず、人も学ばなければ道理を知ることはない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "豈敢忘故人之厚恩乎？",
+        "meaning": {
+          "ja": "どうして昔なじみの友人から受けた厚い恩義を忘れることができようか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "老翁日暮歸家，見燈火猶明，乃大悅矣。",
+        "meaning": {
+          "ja": "老人が夕暮れに家へ帰ると、灯火がまだ明るくともっているのを見て、大いに喜んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "美哉，江南之秋色也！雖畫工弗能盡寫其妙。",
+        "meaning": {
+          "ja": "なんと美しいことか、江南の秋の景色は。どれほどすぐれた絵師でもその妙趣を描き尽くすことはできない。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tibetan",
+    "name": {
+      "ja": "チベット語"
+    },
+    "rank": 213,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "tonal",
+      "evidentiality",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "བཀྲ་ཤིས་བདེ་ལེགས།",
+        "meaning": {
+          "ja": "こんにちは。（吉祥と幸福がありますように）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ང་བོད་པ་ཡིན།",
+        "meaning": {
+          "ja": "私はチベット人です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཁོང་དགེ་རྒན་རེད།",
+        "meaning": {
+          "ja": "あの方は先生です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཅོག་ཙེའི་སྒང་ལ་དེབ་གཅིག་འདུག",
+        "meaning": {
+          "ja": "机の上に本が一冊あります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ངས་ཞོགས་པ་རྟག་པར་ཇ་འཐུང་གི་ཡོད།",
+        "meaning": {
+          "ja": "私は毎朝いつもお茶を飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཁོང་གིས་བོད་ཡིག་སྦྱོང་གི་འདུག",
+        "meaning": {
+          "ja": "あの方はチベット語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "དེ་རིང་གནམ་གཤིས་ཧ་ཅང་ཡག་པོ་འདུག",
+        "meaning": {
+          "ja": "今日は天気がとてもよいですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཁ་སང་ངས་ཁྲོམ་ནས་ཀུ་ཤུ་ཉོས་པ་ཡིན།",
+        "meaning": {
+          "ja": "昨日、私は市場でりんごを買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "སང་ཉིན་ང་ལྷ་ས་ལ་འགྲོ་གི་ཡིན།",
+        "meaning": {
+          "ja": "明日、私はラサへ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཕྱི་ལོགས་ལ་ཁ་བ་བབས་སོང་།",
+        "meaning": {
+          "ja": "外に雪が降りました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "བོད་ལ་རི་མཐོན་པོ་མང་པོ་ཡོད་རེད།",
+        "meaning": {
+          "ja": "チベットには高い山がたくさんあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཐུགས་རྗེ་ཆེ་གནང་།",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "burmese",
+    "name": {
+      "ja": "ビルマ語"
+    },
+    "rank": 212,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "isolating",
+      "analytic",
+      "sov",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "မင်္ဂလာပါ။",
+        "meaning": {
+          "ja": "こんにちは。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ကျေးဇူးအများကြီးတင်ပါတယ်။",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ကျွန်တော် မြန်မာစကားကို လေ့လာနေပါတယ်။",
+        "meaning": {
+          "ja": "私はビルマ語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ဒီနေ့ ရာသီဥတု အရမ်းကောင်းပါတယ်။",
+        "meaning": {
+          "ja": "今日は天気がとてもよいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ကျွန်မ မနက်တိုင်း လက်ဖက်ရည် တစ်ခွက် သောက်ပါတယ်။",
+        "meaning": {
+          "ja": "私は毎朝、お茶を一杯飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "မနေ့က ဈေးမှာ သစ်သီးတွေ အများကြီး ဝယ်ခဲ့တယ်။",
+        "meaning": {
+          "ja": "昨日、市場で果物をたくさん買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "မနက်ဖြန် ရန်ကုန်မြို့ကို ရထားနဲ့ သွားမယ်။",
+        "meaning": {
+          "ja": "明日、ヤンゴン市へ列車で行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ဒီစားသောက်ဆိုင်က မုန့်ဟင်းခါးက အရမ်းအရသာရှိတယ်။",
+        "meaning": {
+          "ja": "この食堂のモヒンガーはとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "စားပွဲပေါ်မှာ စာအုပ် သုံးအုပ် တင်ထားပါတယ်။",
+        "meaning": {
+          "ja": "机の上に本が三冊置いてあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ဘူတာရုံကို ဘယ်လိုသွားရမလဲ ခင်ဗျာ။",
+        "meaning": {
+          "ja": "駅へはどう行けばよいでしょうか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "အပြင်မှာ မိုးအရမ်းရွာနေလို့ ထီးယူသွားပါ။",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、傘を持って行ってください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ညနေခင်းမှာ ပန်းခြံထဲ လမ်းလျှောက်ရတာ ပျော်ဖို့ကောင်းတယ်။",
+        "meaning": {
+          "ja": "夕方に公園の中を散歩するのは楽しいです。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "dzongkha",
+    "name": {
+      "ja": "ゾンカ語"
+    },
+    "rank": 277,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "tonal",
+      "evidentiality",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ཀུ་ཟུ་བཟང་པོ་ལགས།",
+        "meaning": {
+          "ja": "こんにちは。（お身体は健やかですか）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "བཀའ་དྲིན་ཆེ་ལགས།",
+        "meaning": {
+          "ja": "ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ང་འབྲུག་པ་ཨིན།",
+        "meaning": {
+          "ja": "私はブータン人です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཁོ་སློབ་དཔོན་མེན།",
+        "meaning": {
+          "ja": "彼は先生ではありません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ང་ཐིམ་ཕུག་ལུ་སྡོདཔ་ཨིན།",
+        "meaning": {
+          "ja": "私はティンプーに住んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ང་བཅས་རྫོང་ཁ་སླབ་ཚུགསཔ་ཨིན།",
+        "meaning": {
+          "ja": "私たちはゾンカ語を話すことができます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ད་རིས་གནམ་གཤིས་གནམ་མེད་ས་མེད་ལེགས་ཤོམ་འདུག",
+        "meaning": {
+          "ja": "今日は天気がとてもよいですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཨེ་མ་དར་ཚིལ་འདི་ཞིམ་ཏོག་ཏོ་ཨིན་པས།",
+        "meaning": {
+          "ja": "このエマダツィ（唐辛子とチーズの煮込み）はとてもおいしいですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཁྱོད་ག་ཏེ་ལུ་འགྱོཝ་ཨིན་ན།",
+        "meaning": {
+          "ja": "あなたはどこへ行くのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ནངས་པ་ང་སློབ་གྲྭ་ལུ་འགྱོ་ནི་ཨིན།",
+        "meaning": {
+          "ja": "明日、私は学校へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཕྱི་ཁར་ཆརཔ་རྐྱབ་དེས།",
+        "meaning": {
+          "ja": "外で雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ང་གིས་ཞོགས་པ་ཨ་རྟག་ར་ལཱ་འབདཝ་ཨིན།",
+        "meaning": {
+          "ja": "私は毎朝いつも仕事をします。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "newar",
+    "name": {
+      "ja": "ネワール語"
+    },
+    "rank": 277,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "classifier",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ज्वजलपा, छिगु नां छु खः?",
+        "meaning": {
+          "ja": "こんにちは、あなたのお名前は何ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "सुभाय्, छिं जितः तसकं ग्वाहालि यानादिल।",
+        "meaning": {
+          "ja": "ありがとうございます、私をとても助けてくださいました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "जि नेवाः खः, जि नेपाल भाषा ल्हाये सः।",
+        "meaning": {
+          "ja": "私はネワール人で、ネワール語を話すことができます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "थ्व जिगु सफू मखु, पासायागु खः।",
+        "meaning": {
+          "ja": "これは私の本ではなく、友達のものです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "व तःधंगु छेँय् जिमि अजि च्वनादी।",
+        "meaning": {
+          "ja": "あの大きな家には私たちのおばあさんが住んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "जिं ख्वाउँ लः त्वना।",
+        "meaning": {
+          "ja": "私は冷たい水を飲みました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "छं जा नया ला?",
+        "meaning": {
+          "ja": "あなたはもうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "कन्हय् जि येँय् वने।",
+        "meaning": {
+          "ja": "明日、私はカトマンズへ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "थौं वा वयाच्वन, छेँय् हे च्वने।",
+        "meaning": {
+          "ja": "今日は雨が降っているので、家にいようと思います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "वं छेँय् सफू ब्वनाच्वन।",
+        "meaning": {
+          "ja": "彼（彼女）は家で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "जिगु छेँय् छम्ह चिधंम्ह खिचा दु।",
+        "meaning": {
+          "ja": "私の家には小さな犬が一匹います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "म्हिगः जिं पसलं निगू न्हूगु सफू न्याना।",
+        "meaning": {
+          "ja": "昨日、私はお店で新しい本を二冊買いました。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "manipuri",
+    "name": {
+      "ja": "マニプリ語"
+    },
+    "rank": 278,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "tonal",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ꯈꯨꯔꯨꯝꯖꯔꯤ꯫",
+        "meaning": {
+          "ja": "こんにちは。（敬意をもってご挨拶申し上げます）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯊꯥꯒꯠꯆꯔꯤ꯫",
+        "meaning": {
+          "ja": "ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?",
+        "meaning": {
+          "ja": "あなたのお名前は何と言いますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯑꯩ ꯃꯩꯇꯩꯂꯣꯟ ꯇꯝꯂꯤ꯫",
+        "meaning": {
+          "ja": "私はマニプリ語を学んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯉꯁꯤ ꯅꯣꯡ ꯆꯨꯔꯤ꯫",
+        "meaning": {
+          "ja": "今日は雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯑꯩ ꯏꯁꯤꯡ ꯊꯛꯅꯤꯡꯏ꯫",
+        "meaning": {
+          "ja": "私は水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯑꯩ ꯆꯥꯛ ꯆꯥꯔꯦ꯫",
+        "meaning": {
+          "ja": "私はもう食事を済ませました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯍꯌꯦꯡ ꯑꯩ ꯏꯝꯐꯥꯜꯗꯥ ꯆꯠꯀꯅꯤ꯫",
+        "meaning": {
+          "ja": "明日、私はインパールへ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯃꯍꯥꯛ ꯂꯥꯏꯔꯤꯛ ꯄꯥꯔꯤ꯫",
+        "meaning": {
+          "ja": "彼（彼女）は本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯌꯥꯝꯅꯥ ꯐꯖꯩ꯫",
+        "meaning": {
+          "ja": "ロクタク湖はとても美しいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯉꯔꯥꯡ ꯑꯩ ꯀꯩꯊꯦꯜꯗꯥ ꯆꯠꯈꯤ꯫",
+        "meaning": {
+          "ja": "昨日、私は市場へ行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ꯑꯩꯒꯤ ꯌꯨꯝ ꯆꯤꯡ ꯃꯅꯥꯛꯇꯥ ꯂꯩ꯫",
+        "meaning": {
+          "ja": "私の家は山の近くにあります。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mizo",
+    "name": {
+      "ja": "ミゾ語"
+    },
+    "rank": 278,
+    "tags": [
+      "focus",
+      "natlang",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "tonal"
+    ],
+    "samples": [
+      {
+        "text": "Chibai, i dam em?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ka lawm e.",
+        "meaning": {
+          "ja": "ありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mizo ṭawng ka zir mek a ni.",
+        "meaning": {
+          "ja": "私はミゾ語を学んでいるところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vawiin chu khua a ṭha hle mai.",
+        "meaning": {
+          "ja": "今日は天気がとてもよいですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tui vawt ka in duh.",
+        "meaning": {
+          "ja": "私は冷たい水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chaw ka ei tawh.",
+        "meaning": {
+          "ja": "私はもうご飯を食べました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Naktukah Aizawlah ka kal ang.",
+        "meaning": {
+          "ja": "明日、私はアイゾールへ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kan in chu tlang chungah a awm.",
+        "meaning": {
+          "ja": "私たちの家は山の上にあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nimin khan lehkhabu pahnih ka lei.",
+        "meaning": {
+          "ja": "昨日、私は本を二冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zirtirtuin naupangte chu thawnthu a hrilh.",
+        "meaning": {
+          "ja": "先生が子どもたちに物語を話して聞かせます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pawnah ruah a sur nasa hle.",
+        "meaning": {
+          "ja": "外は雨が激しく降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ka ṭhianpa nen zing tin kan leng ṭhin.",
+        "meaning": {
+          "ja": "私は友達と毎朝いつも散歩に出かけます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "vietnamese",
+    "name": {
+      "ja": "ベトナム語"
+    },
+    "rank": 152,
+    "tags": [
+      "focus",
+      "natlang",
+      "austroasiatic",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Hôm nay thời tiết thật mát mẻ và dễ chịu.",
+        "meaning": {
+          "ja": "今日は天気がとても涼しくて心地よいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mỗi sáng tôi đều uống một ly cà phê sữa đá.",
+        "meaning": {
+          "ja": "毎朝、私はいつもアイスミルクコーヒーを一杯飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xin lỗi, cho tôi hỏi đường đi ra nhà ga gần nhất ạ.",
+        "meaning": {
+          "ja": "すみません、一番近い駅へ行く道を教えていただけますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tôi vừa mua hai quyển sách về lịch sử Việt Nam ở hiệu sách.",
+        "meaning": {
+          "ja": "私は本屋でベトナムの歴史に関する本を2冊買ったところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bát phở bò ở quán này nước dùng rất đậm đà và thơm ngon.",
+        "meaning": {
+          "ja": "この店の牛肉フォーはスープがとてもコクがあっておいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngoài trời đang mưa to, bạn nhớ mang theo ô nhé.",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、傘を忘れずに持って行ってくださいね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cuối tuần này gia đình tôi sẽ đi du lịch ở vịnh Hạ Long.",
+        "meaning": {
+          "ja": "今週末、私の家族はハロン湾へ旅行に行く予定です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Con mèo trắng đang nằm ngủ ngon lành trên ghế gỗ.",
+        "meaning": {
+          "ja": "白い猫が木の椅子の上で気持ちよさそうに眠っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tôi đã học tiếng Việt được hai năm rồi nhưng vẫn cần luyện nói nhiều hơn.",
+        "meaning": {
+          "ja": "私はベトナム語を2年間勉強していますが、まだまだ話す練習が必要です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buổi chiều, nhiều người thích đi dạo quanh hồ Hoàn Kiếm.",
+        "meaning": {
+          "ja": "午後になると、多くの人がホアンキエム湖の周りを散歩するのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cảm ơn bạn rất nhiều vì đã giúp đỡ tôi nhiệt tình như vậy.",
+        "meaning": {
+          "ja": "こんなに親切に助けてくださって本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chợ sáng ở quê tôi bán rất nhiều rau củ và trái cây tươi ngon.",
+        "meaning": {
+          "ja": "私の故郷の朝市では、新鮮でおいしい野菜や果物がたくさん売られています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "khmer",
+    "name": {
+      "ja": "クメール語"
+    },
+    "rank": 214,
+    "tags": [
+      "focus",
+      "natlang",
+      "austroasiatic",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "classifier",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "សួស្តី តើអ្នកសុខសប្បាយជាទេ?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "អរគុណច្រើនណាស់។",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ខ្ញុំកំពុងរៀនភាសាខ្មែរ។",
+        "meaning": {
+          "ja": "私はクメール語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ថ្ងៃនេះអាកាសធាតុល្អណាស់។",
+        "meaning": {
+          "ja": "今日は天気がとてもよいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ខ្ញុំចូលចិត្តផឹកកាហ្វេទឹកកកនៅពេលព្រឹក។",
+        "meaning": {
+          "ja": "私は朝にアイスコーヒーを飲むのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ម្ហូបខ្មែរនៅហាងនេះឆ្ងាញ់ណាស់។",
+        "meaning": {
+          "ja": "この店のクメール料理はとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "សូមទោស តើផ្លូវទៅផ្សារធំថ្មីនៅឯណា?",
+        "meaning": {
+          "ja": "すみません、セントラルマーケットへ行く道はどこですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ម្សិលមិញខ្ញុំបានទិញសៀវភៅពីរក្បាល។",
+        "meaning": {
+          "ja": "昨日、私は本を二冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ថ្ងៃស្អែកពួកយើងនឹងទៅលេងប្រាសាទអង្គរវត្ត។",
+        "meaning": {
+          "ja": "明日、私たちはアンコールワット寺院へ遊びに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "នៅខាងក្រៅកំពុងមានភ្លៀងធ្លាក់ខ្លាំង។",
+        "meaning": {
+          "ja": "外では強い雨が降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ផ្ទះរបស់ខ្ញុំនៅជិតទន្លេមេគង្គ។",
+        "meaning": {
+          "ja": "私の家はメコン川の近くにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "កូនឆ្មាពណ៌សកំពុងដេកនៅលើតុ។",
+        "meaning": {
+          "ja": "白い子猫が机の上で眠っています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "mon",
+    "name": {
+      "ja": "モン語"
+    },
+    "rank": 278,
+    "tags": [
+      "focus",
+      "natlang",
+      "austroasiatic",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "မ္ၚဵုရအဴ၊ ဗှ်ေမံၚ်မိပ်မံၚ်ဟာ?",
+        "meaning": {
+          "ja": "こんにちは、お元気でお過ごしですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "တၚ်ဂုဏ်ဗွဲမလောန်ရ။",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "အဲဂှ် ကောန်ဂကူမန်ရ။",
+        "meaning": {
+          "ja": "私はモン族の人間です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "အဲဗ္တောန်ဒၟံၚ် အရေဝ်မန်ရ။",
+        "meaning": {
+          "ja": "私はモン語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "အဲမိက်ဂွံသုၚ် ဍာ်ဂံက်ဂံက်ရ။",
+        "meaning": {
+          "ja": "私は冷たい水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ဗှ်ေစပုၚ်တုဲရဟာ?",
+        "meaning": {
+          "ja": "あなたはもうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "သ္ၚိအဲနွံဇရေၚ်ၜဳရ။",
+        "meaning": {
+          "ja": "私の家は川の近くにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "တ္ၚဲဏအ် ဗြဲဂူဒၟံၚ်ဗွဲမလောန်ရ။",
+        "meaning": {
+          "ja": "今日は雨が激しく降っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ဍေဟ်ဗှ်ဒၟံၚ်လိက် ပ္ဍဲသ္ၚိရ။",
+        "meaning": {
+          "ja": "彼（彼女）は家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "တ္ၚဲယး ပိုယ်ကြက်အာဖျာရ။",
+        "meaning": {
+          "ja": "明日、私たちは市場へ行くつもりです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "အဲရာန်လဝ်လိက် ၜါအုပ်ရ။",
+        "meaning": {
+          "ja": "私は本を二冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ကၠဵုဍောတ်မွဲ နွံပ္ဍဲသ္ၚိပိုယ်ရ။",
+        "meaning": {
+          "ja": "小さな犬が一匹、私たちの家にいます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "thai",
+    "name": {
+      "ja": "タイ語"
+    },
+    "rank": 153,
+    "tags": [
+      "focus",
+      "natlang",
+      "kra-dai",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "topic-prominent",
+      "classifier",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "สวัสดีครับ วันนี้อากาศแจ่มใสและเย็นสบายมากเลย",
+        "meaning": {
+          "ja": "こんにちは、今日は晴れていてとても涼しく快適ですね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ขอบคุณมากนะครับที่ช่วยแนะนำเส้นทางให้ผม",
+        "meaning": {
+          "ja": "道を案内してくださって本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ผมกำลังเรียนภาษาไทยเพราะอยากคุยกับเพื่อนคนไทยได้",
+        "meaning": {
+          "ja": "タイ人の友達と話せるようになりたいので、タイ語を勉強しています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ทุกเช้าฉันชอบดื่มกาแฟร้อนหนึ่งแก้วก่อนออกไปทำงาน",
+        "meaning": {
+          "ja": "毎朝、仕事に出かける前に温かいコーヒーを一杯飲むのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ขอโทษนะครับ สถานีรถไฟฟ้าที่ใกล้ที่สุดไปทางไหนครับ",
+        "meaning": {
+          "ja": "すみません、一番近いスカイトレインの駅はどちらですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "เมื่อวานนี้ฉันไปซื้อหนังสือภาษาไทยมาสองเล่มที่ร้านหนังสือ",
+        "meaning": {
+          "ja": "昨日、私は本屋でタイ語の本を二冊買ってきました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "อาหารไทยร้านนี้อร่อยมาก โดยเฉพาะต้มยำกุ้งรสชาติเข้มข้น",
+        "meaning": {
+          "ja": "この店のタイ料理はとてもおいしく、特にトムヤムクンは濃厚な味わいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "พรุ่งนี้พวกเราจะนั่งรถไฟไปเที่ยวเมืองเชียงใหม่ด้วยกัน",
+        "meaning": {
+          "ja": "明日、私たちは一緒に列車に乗ってチェンマイへ旅行に行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ข้างนอกฝนกำลังตกหนัก อย่าลืมพกร่มไปด้วยนะ",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、傘を持って行くのを忘れないでね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "แมวสีขาวตัวนั้นกำลังนอนหลับสบายอยู่บนโซฟา",
+        "meaning": {
+          "ja": "あの白い猫はソファの上で気持ちよさそうに眠っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ตอนเย็นผู้คนมากมายมักจะมาวิ่งออกกำลังกายที่สวนสาธารณะ",
+        "meaning": {
+          "ja": "夕方になると、多くの人が公園へランニングをしによく来ます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "บ้านของฉันอยู่ไม่ไกลจากแม่น้ำเจ้าพระยา ลมพัดเย็นตลอดวัน",
+        "meaning": {
+          "ja": "私の家はチャオプラヤー川から遠くなく、一日中涼しい風が吹きます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "lao",
+    "name": {
+      "ja": "ラオ語"
+    },
+    "rank": 215,
+    "tags": [
+      "focus",
+      "natlang",
+      "kra-dai",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "classifier",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ່?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ຂອບໃຈຫຼາຍໆເດີ້ທີ່ຊ່ວຍເຫຼືອຂ້ອຍ",
+        "meaning": {
+          "ja": "私を助けてくれて本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ຂ້ອຍກຳລັງຮຽນພາສາລາວຢູ່",
+        "meaning": {
+          "ja": "私はラオ語を勉強しているところです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ມື້ນີ້ອາກາດດີຫຼາຍ ທ້ອງຟ້າແຈ່ມໃສ",
+        "meaning": {
+          "ja": "今日は天気がとてもよくて、空が澄み渡っています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ອາຫານລາວຢູ່ຮ້ານນີ້ແຊບຫຼາຍ ໂດຍສະເພາະຕຳໝາກຫຸ່ງ",
+        "meaning": {
+          "ja": "この店のラオス料理はとてもおいしく、特にパパイヤサラダが絶品です。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ຂໍໂທດ ຕະຫຼາດເຊົ້າໄປທາງໃດ?",
+        "meaning": {
+          "ja": "すみません、タラートサオ（朝市）へはどちらへ行けばよいですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ທຸກໆເຊົ້າຂ້ອຍມັກດື່ມກາເຟລາວໜຶ່ງຈອກ",
+        "meaning": {
+          "ja": "毎朝、私はラオスコーヒーを一杯飲むのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ມື້ວານນີ້ຂ້ອຍໄດ້ຊື້ປຶ້ມສອງຫົວຢູ່ຮ້ານຂາຍປຶ້ມ",
+        "meaning": {
+          "ja": "昨日、私は本屋で本を二冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ມື້ອື່ນພວກເຮົາຈະເດີນທາງໄປທ່ຽວຫຼວງພະບາງ",
+        "meaning": {
+          "ja": "明日、私たちはルアンパバーンへ旅行に出かけます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ຂ້າງນອກຝົນກຳລັງຕົກແຮງ ຢ່າລືມເອົາຄັນຮົ່ມໄປນຳ",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、傘を持って行くのを忘れないでください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ເຮືອນຂອງຂ້ອຍຢູ່ໃກ້ແມ່ນ້ຳຂອງ",
+        "meaning": {
+          "ja": "私の家はメコン川の近くにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ແມວນ້ອຍສີຂາວກຳລັງນອນຫຼັບຢູ່ເທິງຕັ່ງ",
+        "meaning": {
+          "ja": "白い子猫が椅子の上で眠っています。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "zhuang",
+    "name": {
+      "ja": "チワン語"
+    },
+    "rank": 279,
+    "tags": [
+      "focus",
+      "natlang",
+      "kra-dai",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Mwngz ndei, mwngz gwn haeux liux mbouj?",
+        "meaning": {
+          "ja": "こんにちは、もうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gou dwg boux Cuengh, gou gangj ndaej Vahcuengh.",
+        "meaning": {
+          "ja": "私はチワン族で、チワン語を話すことができます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De youq ndaw ranz doeg saw.",
+        "meaning": {
+          "ja": "彼（彼女）は家の中で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gou ciengj gwn raemx.",
+        "meaning": {
+          "ja": "私は水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngoenzneix mbwn ndei lai.",
+        "meaning": {
+          "ja": "今日は天気がとてもよいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngoenzneix doek fwn lai, dou youq ranz.",
+        "meaning": {
+          "ja": "今日は雨が激しく降っているので、私たちは家にいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngoenzcog gou bae haw cwx bya.",
+        "meaning": {
+          "ja": "明日、私は市場へ魚を買いに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ngoenzvaiz de cwx song boenq saw moq.",
+        "meaning": {
+          "ja": "昨日、彼（彼女）は新しい本を二冊買いました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ranz gou youq henz dah.",
+        "meaning": {
+          "ja": "私の家は川のほとりにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ndaw ranz gou miz duz ma hau ndeu.",
+        "meaning": {
+          "ja": "私の家には白い犬が一匹います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mwngz bae gizlawz?",
+        "meaning": {
+          "ja": "あなたはどこへ行くのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Raeuz doxcaeq hag Vahcuengh ba!",
+        "meaning": {
+          "ja": "みんなで一緒にチワン語を勉強しましょう！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hmong",
+    "name": {
+      "ja": "フモン語"
+    },
+    "rank": 279,
+    "tags": [
+      "focus",
+      "natlang",
+      "hmong-mien",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Nyob zoo, koj puas noj qab nyob zoo?",
+        "meaning": {
+          "ja": "こんにちは、お元気でお過ごしですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ua tsaug ntau rau koj txoj kev pab.",
+        "meaning": {
+          "ja": "あなたの助けに本当に感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuv tab tom kawm hais lus Hmoob.",
+        "meaning": {
+          "ja": "私はフモン語を話す練習をしています。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hnub no huab cua zoo heev.",
+        "meaning": {
+          "ja": "今日は天気がとてもよいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kuv xav haus dej txias.",
+        "meaning": {
+          "ja": "私は冷たい水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koj puas tau noj mov lawm?",
+        "meaning": {
+          "ja": "あなたはもうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nws tab tom nyeem ib phau ntawv nyob hauv tsev.",
+        "meaning": {
+          "ja": "彼（彼女）は家の中で一冊の本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tag kis peb yuav mus ncig pem roob.",
+        "meaning": {
+          "ja": "明日、私たちは山の上へ遊びに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nag hmo kuv mus yuav ob phau ntawv tshiab.",
+        "meaning": {
+          "ja": "昨日、私は新しい本を二冊買いに行きました。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sab nraud tab tom los nag hnyav, tsis txhob tawm mus.",
+        "meaning": {
+          "ja": "外は強い雨が降っているので、外へ出ないでください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Peb lub tsev nyob ze lub roob ntsuab.",
+        "meaning": {
+          "ja": "私たちの家は緑の山の近くにあります。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Koj mus qhov twg?",
+        "meaning": {
+          "ja": "あなたはどこへ行くのですか。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "iu-mien",
+    "name": {
+      "ja": "ミエン語"
+    },
+    "rank": 279,
+    "tags": [
+      "focus",
+      "natlang",
+      "hmong-mien",
+      "isolating",
+      "analytic",
+      "svo",
+      "nominative",
+      "tonal",
+      "classifier"
+    ],
+    "samples": [
+      {
+        "text": "Meih longx nyei fai?",
+        "meaning": {
+          "ja": "こんにちは、お元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Laengz zingh meih!",
+        "meaning": {
+          "ja": "本当にありがとうございます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yie hnamv gorngv Iu Mienh waac.",
+        "meaning": {
+          "ja": "私はミエン語を話すのが好きです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yie oix hop wuom.",
+        "meaning": {
+          "ja": "私は水が飲みたいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meih nyanc hnaangx aqv fai?",
+        "meaning": {
+          "ja": "あなたはもうご飯を食べましたか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ninh yiem biauv doqc sou.",
+        "meaning": {
+          "ja": "彼（彼女）は家で本を読んでいます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Meih mingh haaix deix?",
+        "meaning": {
+          "ja": "あなたはどこへ行くのですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yie maiv hiuv ninh mingh haaix deix.",
+        "meaning": {
+          "ja": "私は彼（彼女）がどこへ行ったのか知りません。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ih hnoi yie mingh maai i bunv siang sou.",
+        "meaning": {
+          "ja": "今日、私は新しい本を二冊買いに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ninh zoux nyei hnaangx longx nyanc.",
+        "meaning": {
+          "ja": "彼（彼女）が作った料理はとてもおいしいです。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yie nyei biauv maaih yietc dauh juv.",
+        "meaning": {
+          "ja": "私の家には犬が一匹います。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yie mbuo hoqc Iu Mienh waac duqv longx.",
+        "meaning": {
+          "ja": "私たちはミエン語を上手に学んでいます。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]
