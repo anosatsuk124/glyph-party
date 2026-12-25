@@ -41,7 +41,7 @@
     }
   },
   "files": {
-    "includes": ["**", "!!**/generated", "!!**/dist", "!!**/.wrangler", "!!**/.cloudflare"]
+    "includes": ["**", "!!**/generated", "!!**/dist", "!!**/.cloudflare"]
   },
   "assist": {
     "actions": {
