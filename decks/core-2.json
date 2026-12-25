@@ -1,0 +1,5780 @@
+[
+  {
+    "id": "vala",
+    "name": {
+      "ja": "Vala"
+    },
+    "rank": 90,
+    "tags": ["code", "typed", "oop", "modern", "focus"],
+    "samples": [
+      {
+        "text": "stdout.printf(\"%d\", 19 + 2);",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 - 3);",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 2 * 19);",
+        "meaning": {
+          "ja": "数値 38 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", (3 + 19) * 2);",
+        "meaning": {
+          "ja": "数値 44 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 * 3 - 2);",
+        "meaning": {
+          "ja": "数値 55 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 + 2 * 3);",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", (19 - 2) * (3 + 1));",
+        "meaning": {
+          "ja": "数値 68 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 2 * 2 + 3 * 3);",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 - (2 + 3));",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", (19 + 3) * (2 + 2));",
+        "meaning": {
+          "ja": "数値 88 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 * 2 + 3 - 2);",
+        "meaning": {
+          "ja": "数値 39 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 3 * 2 * 3);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 0 - (3 + 19));",
+        "meaning": {
+          "ja": "数値 -22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 * 19 - 2 * 2);",
+        "meaning": {
+          "ja": "数値 357 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "stdout.printf(\"%d\", 19 + 19 + 19);",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "odin",
+    "name": {
+      "ja": "Odin"
+    },
+    "rank": 91,
+    "tags": ["code", "systems", "typed", "modern", "focus"],
+    "samples": [
+      {
+        "text": "fmt.println(21 + 3)",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.println(21 - 5)",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.println(3 * 21)",
+        "meaning": {
+          "ja": "数値 63 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.println((5 + 21) * 3)",
+        "meaning": {
+          "ja": "数値 78 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.println(21 * 5 - 3)",
+        "meaning": {
+          "ja": "数値 102 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.println(21 + 3 * 5)",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "package main;\n\nimport \"core:fmt\";\n\nmain :: proc() {\n  fmt.println(\"Hello, World!\");\n}",
+        "meaning": {
+          "ja": "「Hello, World!」の挨拶を出力する"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/hello-world.odin"
+      },
+      {
+        "text": "is_prime :: proc(n: i64) -> bool {\n\tif n <= 1 {\n\t\treturn false\n\t}\n\tif n == 2 {\n\t\treturn true\n\t}\n\tfor i in 2..=i64(math.sqrt(f32(n)) + 1) {",
+        "meaning": {
+          "ja": "素数かどうかを判定する"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/prime-number.odin"
+      },
+      {
+        "text": "main :: proc() {\n    if len(os.args) != 2 {\n        usage()\n        return\n    }\n    n, ok := strconv.parse_int(os.args[1])\n    if !ok {\n        usage()",
+        "meaning": {
+          "ja": "整数が偶数か奇数かを判定する"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/even-odd.odin"
+      },
+      {
+        "text": "main :: proc() {\n    if len(os.args) != 2 {\n        usage()\n        return\n    }\n    input, check := strconv.parse_int(os.args[1], 10)\n    if !check {\n        usage()",
+        "meaning": {
+          "ja": "フィボナッチ数列を求める"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/fibonacci.odin"
+      },
+      {
+        "text": "main :: proc() {\n\tfor i in 1..=100 {\n\t\tif i % 15 == 0 {\n\t\t\tfmt.println(\"FizzBuzz\")\n\t\t} else if i % 5 == 0 {\n\t\t\tfmt.println(\"Buzz\")\n\t\t} else if i % 3 == 0 {\n\t\t\tfmt.println(\"Fizz\")",
+        "meaning": {
+          "ja": "3 と 5 の倍数を区別して FizzBuzz を行う"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/fizz-buzz.odin"
+      },
+      {
+        "text": "reverse_string :: proc(str : string) {\n    sb := strings.builder_make(0, len(str))\n    #reverse for ch in str {\n        strings.write_rune(&sb, ch)\n    }\n    fmt.println(strings.to_string(sb))\n}",
+        "meaning": {
+          "ja": "文字列の並びを逆にする"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/reverse-string.odin"
+      },
+      {
+        "text": "main :: proc() {\n    for i := -10; i <= 10; i += 1 {\n        num_spaces := abs(i)\n        num_stars := 21 - 2 * num_spaces\n        spaces, _ := strings.repeat(\" \", num_spaces)\n        stars, _ := strings.repeat(\"*\", num_stars)",
+        "meaning": {
+          "ja": "星印でひし形を描く"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/baklava.odin"
+      },
+      {
+        "text": "get_longest_word :: proc (words: string) -> int {\n    if len(words) == 0 {\n        usage()\n        return 0\n    }\n\n    cleaned, _ := strings.replace_all(words, \"\\t\", \" \")\n    cleaned, _ = strings.replace_all(cleaned, \"\\r\", \" \")",
+        "meaning": {
+          "ja": "一番長い単語の長さを求める"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/o/odin/longest-word.odin"
+      },
+      {
+        "text": "fmt.println((21 - 3) * (5 + 1))",
+        "meaning": {
+          "ja": "数値 108 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "vlang",
+    "name": {
+      "ja": "V"
+    },
+    "rank": 92,
+    "tags": ["code", "systems", "typed", "modern", "focus"],
+    "samples": [
+      {
+        "text": "println((9 + 4).str())",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((9 - 5).str())",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((4 * 9).str())",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println(((5 + 9) * 4).str())",
+        "meaning": {
+          "ja": "数値 56 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((9 * 5 - 4).str())",
+        "meaning": {
+          "ja": "数値 41 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((9 + 4 * 5).str())",
+        "meaning": {
+          "ja": "数値 29 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "module main\n\nfn main(){\n    println('Hello, World!')\n}",
+        "meaning": {
+          "ja": "「Hello, World!」の挨拶を出力する"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/hello-world.v"
+      },
+      {
+        "text": "fn main() {\n\tif os.args.len == 2 {\n\t\tprintln(os.args[1].reverse())\n\t}\n}",
+        "meaning": {
+          "ja": "文字列の並びを逆にする"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/reverse-string.v"
+      },
+      {
+        "text": "\tn := strconv.atoi(os.args[1]) or {\n\t\tusage()\n\t\texit(1)\n\t}\n\tif n < 0 {\n\t\tusage()\n\t}\n\tprintln(factorial(u64(n)))",
+        "meaning": {
+          "ja": "階乗を求める"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/factorial.v"
+      },
+      {
+        "text": "module main\n\nfn main() {\n\tfor i in 1..101 {\n\t\tprintln(match true {\n\t\t\ti % 15 == 0 { \"FizzBuzz\" }\n\t\t\ti % 5 == 0 { \"Buzz\" }\n\t\t\ti % 3 == 0 { \"Fizz\" }",
+        "meaning": {
+          "ja": "3 と 5 の倍数を区別して FizzBuzz を行う"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/fizz-buzz.v"
+      },
+      {
+        "text": "\t}\n\n\tmut found := false\n\tfor c in input_str.runes() {\n\t\tif counts[c] > 1 {\n\t\t\tprintln('${c.str()}: ${counts[c]}')\n\t\t\tcounts[c] = 0 // prevent duplicate printing\n\t\t\tfound = true",
+        "meaning": {
+          "ja": "重複する文字の出現回数を数える"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/duplicate-character-counter.v"
+      },
+      {
+        "text": "}\n\nfn main() {\n    for i in -10 .. 11 {\n        num_spaces := if i >= 0 { i } else { -i }\n        println(str_repeat(num_spaces, \" \") + str_repeat(21 - 2 *num_spaces, \"*\"))\n    }\n}",
+        "meaning": {
+          "ja": "星印でひし形を描く"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/v/baklava.v"
+      },
+      {
+        "text": "println(((9 - 4) * (5 + 1)).str())",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((4 * 4 + 5 * 5).str())",
+        "meaning": {
+          "ja": "数値 41 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println((9 - (4 + 5)).str())",
+        "meaning": {
+          "ja": "数値 0 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "freebasic",
+    "name": {
+      "ja": "FreeBASIC"
+    },
+    "rank": 93,
+    "tags": ["code", "typed", "retro", "modern", "focus"],
+    "samples": [
+      {
+        "text": "PRINT CInt(19 + 4)",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 - 4)",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(4 * 19)",
+        "meaning": {
+          "ja": "数値 76 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt((4 + 19) * 4)",
+        "meaning": {
+          "ja": "数値 92 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 * 4 - 4)",
+        "meaning": {
+          "ja": "数値 72 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 + 4 * 4)",
+        "meaning": {
+          "ja": "数値 35 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt((19 - 4) * (4 + 1))",
+        "meaning": {
+          "ja": "数値 75 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(4 * 4 + 4 * 4)",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 - (4 + 4))",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt((19 + 4) * (4 + 2))",
+        "meaning": {
+          "ja": "数値 138 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 * 2 + 4 - 4)",
+        "meaning": {
+          "ja": "数値 38 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(4 * 4 * 3)",
+        "meaning": {
+          "ja": "数値 48 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(0 - (4 + 19))",
+        "meaning": {
+          "ja": "数値 -23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 * 19 - 4 * 4)",
+        "meaning": {
+          "ja": "数値 345 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "PRINT CInt(19 + 19 + 19)",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "vbscript",
+    "name": {
+      "ja": "VBScript"
+    },
+    "rank": 94,
+    "tags": ["code", "script", "classic", "focus"],
+    "samples": [
+      {
+        "text": "WScript.Echo 7 + 2",
+        "meaning": {
+          "ja": "数値 9 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 - 5",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 2 * 7",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo (5 + 7) * 2",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 * 5 - 2",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 + 2 * 5",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo (7 - 2) * (5 + 1)",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 2 * 2 + 5 * 5",
+        "meaning": {
+          "ja": "数値 29 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 - (2 + 5)",
+        "meaning": {
+          "ja": "数値 0 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo (7 + 5) * (2 + 2)",
+        "meaning": {
+          "ja": "数値 48 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 * 2 + 5 - 2",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 5 * 2 * 3",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 0 - (5 + 7)",
+        "meaning": {
+          "ja": "数値 -12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 * 7 - 2 * 2",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "WScript.Echo 7 + 7 + 7",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "delphi",
+    "name": {
+      "ja": "Delphi"
+    },
+    "rank": 95,
+    "tags": ["code", "oop", "typed", "classic", "focus"],
+    "samples": [
+      {
+        "text": "System.Writeln(14 + 3);",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 - 5);",
+        "meaning": {
+          "ja": "数値 9 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(3 * 14);",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln((5 + 14) * 3);",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 * 5 - 3);",
+        "meaning": {
+          "ja": "数値 67 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 + 3 * 5);",
+        "meaning": {
+          "ja": "数値 29 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln((14 - 3) * (5 + 1));",
+        "meaning": {
+          "ja": "数値 66 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(3 * 3 + 5 * 5);",
+        "meaning": {
+          "ja": "数値 34 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 - (3 + 5));",
+        "meaning": {
+          "ja": "数値 6 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln((14 + 5) * (3 + 2));",
+        "meaning": {
+          "ja": "数値 95 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 * 2 + 5 - 3);",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(5 * 3 * 3);",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(0 - (5 + 14));",
+        "meaning": {
+          "ja": "数値 -19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 * 14 - 3 * 3);",
+        "meaning": {
+          "ja": "数値 187 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.Writeln(14 + 14 + 14);",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "ksh",
+    "name": {
+      "ja": "KornShell"
+    },
+    "rank": 96,
+    "tags": ["code", "script", "shell", "classic", "focus"],
+    "samples": [
+      {
+        "text": "print $((9 + 3))",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 - 4))",
+        "meaning": {
+          "ja": "数値 5 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((3 * 9))",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $(((4 + 9) * 3))",
+        "meaning": {
+          "ja": "数値 39 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 * 4 - 3))",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 + 3 * 4))",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $(((9 - 3) * (4 + 1)))",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((3 * 3 + 4 * 4))",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 - (3 + 4)))",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $(((9 + 4) * (3 + 2)))",
+        "meaning": {
+          "ja": "数値 65 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 * 2 + 4 - 3))",
+        "meaning": {
+          "ja": "数値 19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((4 * 3 * 3))",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((0 - (4 + 9)))",
+        "meaning": {
+          "ja": "数値 -13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 * 9 - 3 * 3))",
+        "meaning": {
+          "ja": "数値 72 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print $((9 + 9 + 9))",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "zsh",
+    "name": {
+      "ja": "Z shell"
+    },
+    "rank": 97,
+    "tags": ["code", "script", "shell", "classic", "focus"],
+    "samples": [
+      {
+        "text": "typeset -i val='13 + 4'\nprint $val",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 - 2'\nprint $val",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='4 * 13'\nprint $val",
+        "meaning": {
+          "ja": "数値 52 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='(2 + 13) * 4'\nprint $val",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 * 2 - 4'\nprint $val",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 + 4 * 2'\nprint $val",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='(13 - 4) * (2 + 1)'\nprint $val",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='4 * 4 + 2 * 2'\nprint $val",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 - (4 + 2)'\nprint $val",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='(13 + 2) * (4 + 2)'\nprint $val",
+        "meaning": {
+          "ja": "数値 90 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 * 2 + 2 - 4'\nprint $val",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='2 * 4 * 3'\nprint $val",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='0 - (2 + 13)'\nprint $val",
+        "meaning": {
+          "ja": "数値 -15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 * 13 - 4 * 4'\nprint $val",
+        "meaning": {
+          "ja": "数値 153 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "typeset -i val='13 + 13 + 13'\nprint $val",
+        "meaning": {
+          "ja": "数値 39 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "fish",
+    "name": {
+      "ja": "fish"
+    },
+    "rank": 98,
+    "tags": ["code", "script", "shell", "modern", "focus"],
+    "samples": [
+      {
+        "text": "math '9 + 2'",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 - 3'",
+        "meaning": {
+          "ja": "数値 6 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '2 * 9'",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '(3 + 9) * 2'",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 * 3 - 2'",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 + 2 * 3'",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '(9 - 2) * (3 + 1)'",
+        "meaning": {
+          "ja": "数値 28 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '2 * 2 + 3 * 3'",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 - (2 + 3)'",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '(9 + 3) * (2 + 2)'",
+        "meaning": {
+          "ja": "数値 48 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 * 2 + 3 - 2'",
+        "meaning": {
+          "ja": "数値 19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '3 * 2 * 3'",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '0 - (3 + 9)'",
+        "meaning": {
+          "ja": "数値 -12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 * 9 - 2 * 2'",
+        "meaning": {
+          "ja": "数値 77 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "math '9 + 9 + 9'",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "nu",
+    "name": {
+      "ja": "Nushell"
+    },
+    "rank": 99,
+    "tags": ["code", "script", "shell", "modern", "focus"],
+    "samples": [
+      {
+        "text": "let ans = (21 + 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 - 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (5 * 21)\nprint $ans",
+        "meaning": {
+          "ja": "数値 105 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = ((5 + 21) * 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 130 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 * 5 - 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 100 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 + 5 * 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 46 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = ((21 - 5) * (5 + 1))\nprint $ans",
+        "meaning": {
+          "ja": "数値 96 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (5 * 5 + 5 * 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 50 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 - (5 + 5))\nprint $ans",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = ((21 + 5) * (5 + 2))\nprint $ans",
+        "meaning": {
+          "ja": "数値 182 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 * 2 + 5 - 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (5 * 5 * 3)\nprint $ans",
+        "meaning": {
+          "ja": "数値 75 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (0 - (5 + 21))\nprint $ans",
+        "meaning": {
+          "ja": "数値 -26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 * 21 - 5 * 5)\nprint $ans",
+        "meaning": {
+          "ja": "数値 416 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let ans = (21 + 21 + 21)\nprint $ans",
+        "meaning": {
+          "ja": "数値 63 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": {
+      "ja": "CoffeeScript"
+    },
+    "rank": 100,
+    "tags": ["code", "script", "functional", "web", "modern", "focus"],
+    "samples": [
+      {
+        "text": "console.log (18 + 5)",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 - 1)",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (5 * 18)",
+        "meaning": {
+          "ja": "数値 90 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log ((1 + 18) * 5)",
+        "meaning": {
+          "ja": "数値 95 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 * 1 - 5)",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 + 5 * 1)",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log ((18 - 5) * (1 + 1))",
+        "meaning": {
+          "ja": "数値 26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (5 * 5 + 1 * 1)",
+        "meaning": {
+          "ja": "数値 26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 - (5 + 1))",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log ((18 + 1) * (5 + 2))",
+        "meaning": {
+          "ja": "数値 133 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 * 2 + 1 - 5)",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (1 * 5 * 3)",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (0 - (1 + 18))",
+        "meaning": {
+          "ja": "数値 -19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 * 18 - 5 * 5)",
+        "meaning": {
+          "ja": "数値 299 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "console.log (18 + 18 + 18)",
+        "meaning": {
+          "ja": "数値 54 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "apex",
+    "name": {
+      "ja": "Apex"
+    },
+    "rank": 101,
+    "tags": ["code", "typed", "oop", "modern", "focus"],
+    "samples": [
+      {
+        "text": "System.debug(18 + 4);",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 - 2);",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(4 * 18);",
+        "meaning": {
+          "ja": "数値 72 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug((2 + 18) * 4);",
+        "meaning": {
+          "ja": "数値 80 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 * 2 - 4);",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 + 4 * 2);",
+        "meaning": {
+          "ja": "数値 26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug((18 - 4) * (2 + 1));",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(4 * 4 + 2 * 2);",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 - (4 + 2));",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug((18 + 2) * (4 + 2));",
+        "meaning": {
+          "ja": "数値 120 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 * 2 + 2 - 4);",
+        "meaning": {
+          "ja": "数値 34 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(2 * 4 * 3);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(0 - (2 + 18));",
+        "meaning": {
+          "ja": "数値 -20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 * 18 - 4 * 4);",
+        "meaning": {
+          "ja": "数値 308 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.debug(18 + 18 + 18);",
+        "meaning": {
+          "ja": "数値 54 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "squirrel",
+    "name": {
+      "ja": "Squirrel"
+    },
+    "rank": 102,
+    "tags": ["code", "oop", "script", "modern", "focus"],
+    "samples": [
+      {
+        "text": "::print((6 + 2).tostring());",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 - 2).tostring());",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((2 * 6).tostring());",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print(((2 + 6) * 2).tostring());",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 * 2 - 2).tostring());",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 + 2 * 2).tostring());",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print(((6 - 2) * (2 + 1)).tostring());",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((2 * 2 + 2 * 2).tostring());",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 - (2 + 2)).tostring());",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print(((6 + 2) * (2 + 2)).tostring());",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 * 2 + 2 - 2).tostring());",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((2 * 2 * 3).tostring());",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((0 - (2 + 6)).tostring());",
+        "meaning": {
+          "ja": "数値 -8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 * 6 - 2 * 2).tostring());",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "::print((6 + 6 + 6).tostring());",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "wren",
+    "name": {
+      "ja": "Wren"
+    },
+    "rank": 103,
+    "tags": ["code", "oop", "script", "modern", "focus"],
+    "samples": [
+      {
+        "text": "System.print(18 + 5)",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print(18 - 3)",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print(5 * 18)",
+        "meaning": {
+          "ja": "数値 90 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print((3 + 18) * 5)",
+        "meaning": {
+          "ja": "数値 105 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print(18 * 3 - 5)",
+        "meaning": {
+          "ja": "数値 49 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print(18 + 5 * 3)",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "System.print(\"Hello, World!\")",
+        "meaning": {
+          "ja": "「Hello, World!」の挨拶を出力する"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/hello-world.wren"
+      },
+      {
+        "text": "for (i in (-10..10)) {\n  var numSpaces = (i >= 0) ? i : -i\n  System.print(\" \" * numSpaces + \"*\" * (21 - 2 *numSpaces))\n}",
+        "meaning": {
+          "ja": "星印でひし形を描く"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/baklava.wren"
+      },
+      {
+        "text": "  Fiber.suspend()\n}\n\nvar a = \"\"\n\nfor (c in s) {\n  a = c + a\n  if (c == \".\") {",
+        "meaning": {
+          "ja": "数字を逆順にしても同じか調べる"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/palindromic-number.wren"
+      },
+      {
+        "text": "if (args.count < 1) {\n  args.add(\"\")\n}\n\nvar rev = \"\"\n\nfor (c in args[0]) {\n  rev = c + rev",
+        "meaning": {
+          "ja": "文字列の並びを逆にする"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/reverse-string.wren"
+      },
+      {
+        "text": "  Fiber.suspend()\n}\n\nif (n % 2 == 0) {\n  System.print(\"Even\")\n} else {\n  System.print(\"Odd\")\n}",
+        "meaning": {
+          "ja": "整数が偶数か奇数かを判定する"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/even-odd.wren"
+      },
+      {
+        "text": "if (n <= 1) {\n  System.print(1)\n  Fiber.suspend()\n}\n\nvar res = 1\nfor (i in 1..n) {\n  res = res * i",
+        "meaning": {
+          "ja": "階乗を求める"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/factorial.wren"
+      },
+      {
+        "text": "}\n\nvar s = \"\"\n\nfor (c in args[0]) {\n  if (c != \" \" && c != \"\\n\" && c != \"\\t\" && c != \"\\r\" && c != \"\\f\") {\n    s = s + c\n  }",
+        "meaning": {
+          "ja": "空白文字を取り除く"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/remove-all-whitespace.wren"
+      },
+      {
+        "text": "var order = []\nvar dupes = false\n\nfor (c in args[0]) {\n  if (chars[c] == null) {\n    chars[c] = 0\n  } else {\n    dupes = true",
+        "meaning": {
+          "ja": "重複する文字の出現回数を数える"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/duplicate-character-counter.wren"
+      },
+      {
+        "text": "if (n == 2) {\n  System.print(\"prime\")\n  Fiber.suspend()\n}\n\nfor (i in 2..(n.sqrt.floor)) {\n  if (n % i == 0) {\n    System.print(\"composite\")",
+        "meaning": {
+          "ja": "素数かどうかを判定する"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/w/wren/prime-number.wren"
+      }
+    ]
+  },
+  {
+    "id": "rescript",
+    "name": {
+      "ja": "ReScript"
+    },
+    "rank": 104,
+    "tags": ["code", "functional", "typed", "new", "focus"],
+    "samples": [
+      {
+        "text": "Js.log(9 + 3)",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 - 5)",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(3 * 9)",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log((5 + 9) * 3)",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 * 5 - 3)",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 + 3 * 5)",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log((9 - 3) * (5 + 1))",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(3 * 3 + 5 * 5)",
+        "meaning": {
+          "ja": "数値 34 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 - (3 + 5))",
+        "meaning": {
+          "ja": "数値 1 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log((9 + 5) * (3 + 2))",
+        "meaning": {
+          "ja": "数値 70 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 * 2 + 5 - 3)",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(5 * 3 * 3)",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(0 - (5 + 9))",
+        "meaning": {
+          "ja": "数値 -14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 * 9 - 3 * 3)",
+        "meaning": {
+          "ja": "数値 72 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Js.log(9 + 9 + 9)",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "matlab",
+    "name": {
+      "ja": "MATLAB"
+    },
+    "rank": 105,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "fprintf('%d', 11 + 2);",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 - 5);",
+        "meaning": {
+          "ja": "数値 6 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 2 * 11);",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', (5 + 11) * 2);",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 * 5 - 2);",
+        "meaning": {
+          "ja": "数値 53 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 + 2 * 5);",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', (11 - 2) * (5 + 1));",
+        "meaning": {
+          "ja": "数値 54 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 2 * 2 + 5 * 5);",
+        "meaning": {
+          "ja": "数値 29 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 - (2 + 5));",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', (11 + 5) * (2 + 2));",
+        "meaning": {
+          "ja": "数値 64 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 * 2 + 5 - 2);",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 5 * 2 * 3);",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 0 - (5 + 11));",
+        "meaning": {
+          "ja": "数値 -16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 * 11 - 2 * 2);",
+        "meaning": {
+          "ja": "数値 117 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fprintf('%d', 11 + 11 + 11);",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "wxmaxima",
+    "name": {
+      "ja": "Maxima"
+    },
+    "rank": 106,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "disp(19 + 4)$",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 - 5)$",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(4 * 19)$",
+        "meaning": {
+          "ja": "数値 76 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp((5 + 19) * 4)$",
+        "meaning": {
+          "ja": "数値 96 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 * 5 - 4)$",
+        "meaning": {
+          "ja": "数値 91 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 + 4 * 5)$",
+        "meaning": {
+          "ja": "数値 39 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp((19 - 4) * (5 + 1))$",
+        "meaning": {
+          "ja": "数値 90 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(4 * 4 + 5 * 5)$",
+        "meaning": {
+          "ja": "数値 41 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 - (4 + 5))$",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp((19 + 5) * (4 + 2))$",
+        "meaning": {
+          "ja": "数値 144 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 * 2 + 5 - 4)$",
+        "meaning": {
+          "ja": "数値 39 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(5 * 4 * 3)$",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(0 - (5 + 19))$",
+        "meaning": {
+          "ja": "数値 -24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 * 19 - 4 * 4)$",
+        "meaning": {
+          "ja": "数値 345 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "disp(19 + 19 + 19)$",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "pari",
+    "name": {
+      "ja": "PARI/GP"
+    },
+    "rank": 107,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "print(9 + 2);",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 - 2);",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(2 * 9);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print((2 + 9) * 2);",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 * 2 - 2);",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 + 2 * 2);",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print((9 - 2) * (2 + 1));",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(2 * 2 + 2 * 2);",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 - (2 + 2));",
+        "meaning": {
+          "ja": "数値 5 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print((9 + 2) * (2 + 2));",
+        "meaning": {
+          "ja": "数値 44 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 * 2 + 2 - 2);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(2 * 2 * 3);",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(0 - (2 + 9));",
+        "meaning": {
+          "ja": "数値 -11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 * 9 - 2 * 2);",
+        "meaning": {
+          "ja": "数値 77 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print(9 + 9 + 9);",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "gnuplot",
+    "name": {
+      "ja": "Gnuplot"
+    },
+    "rank": 108,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "print (6 + 2)",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 - 4)",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (2 * 6)",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print ((4 + 6) * 2)",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 * 4 - 2)",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 + 2 * 4)",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print ((6 - 2) * (4 + 1))",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (2 * 2 + 4 * 4)",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 - (2 + 4))",
+        "meaning": {
+          "ja": "数値 0 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print ((6 + 4) * (2 + 2))",
+        "meaning": {
+          "ja": "数値 40 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 * 2 + 4 - 2)",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (4 * 2 * 3)",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (0 - (4 + 6))",
+        "meaning": {
+          "ja": "数値 -10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 * 6 - 2 * 2)",
+        "meaning": {
+          "ja": "数値 32 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "print (6 + 6 + 6)",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "pike",
+    "name": {
+      "ja": "Pike"
+    },
+    "rank": 109,
+    "tags": ["code", "oop", "classic", "focus"],
+    "samples": [
+      {
+        "text": "write(\"%d\", 8 + 2);",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 - 4);",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 2 * 8);",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", (4 + 8) * 2);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 * 4 - 2);",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 + 2 * 4);",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", (8 - 2) * (4 + 1));",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 2 * 2 + 4 * 4);",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 - (2 + 4));",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", (8 + 4) * (2 + 2));",
+        "meaning": {
+          "ja": "数値 48 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 * 2 + 4 - 2);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 4 * 2 * 3);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 0 - (4 + 8));",
+        "meaning": {
+          "ja": "数値 -12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 * 8 - 2 * 2);",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "write(\"%d\", 8 + 8 + 8);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "oc",
+    "name": {
+      "ja": "Objective-C"
+    },
+    "rank": 110,
+    "tags": ["code", "oop", "systems", "classic", "focus"],
+    "samples": [
+      {
+        "text": "NSLog(@\"%d\", 11 + 3);",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 - 1);",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 3 * 11);",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", (1 + 11) * 3);",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 * 1 - 3);",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 + 3 * 1);",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", (11 - 3) * (1 + 1));",
+        "meaning": {
+          "ja": "数値 16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 3 * 3 + 1 * 1);",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 - (3 + 1));",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", (11 + 1) * (3 + 2));",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 * 2 + 1 - 3);",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 1 * 3 * 3);",
+        "meaning": {
+          "ja": "数値 9 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 0 - (1 + 11));",
+        "meaning": {
+          "ja": "数値 -12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 * 11 - 3 * 3);",
+        "meaning": {
+          "ja": "数値 112 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "NSLog(@\"%d\", 11 + 11 + 11);",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "vhdl",
+    "name": {
+      "ja": "VHDL"
+    },
+    "rank": 111,
+    "tags": ["code", "hardware", "typed", "classic", "focus"],
+    "samples": [
+      {
+        "text": "report integer'image(15 + 3);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 - 4);",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(3 * 15);",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image((4 + 15) * 3);",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 * 4 - 3);",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 + 3 * 4);",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image((15 - 3) * (4 + 1));",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(3 * 3 + 4 * 4);",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 - (3 + 4));",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image((15 + 4) * (3 + 2));",
+        "meaning": {
+          "ja": "数値 95 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 * 2 + 4 - 3);",
+        "meaning": {
+          "ja": "数値 31 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(4 * 3 * 3);",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(0 - (4 + 15));",
+        "meaning": {
+          "ja": "数値 -19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 * 15 - 3 * 3);",
+        "meaning": {
+          "ja": "数値 216 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "report integer'image(15 + 15 + 15);",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "verilog",
+    "name": {
+      "ja": "Verilog"
+    },
+    "rank": 112,
+    "tags": ["code", "hardware", "classic", "focus"],
+    "samples": [
+      {
+        "text": "initial $display(\"%0d\", 11 + 4);",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 11 - 1);",
+        "meaning": {
+          "ja": "数値 10 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 4 * 11);",
+        "meaning": {
+          "ja": "数値 44 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", (1 + 11) * 4);",
+        "meaning": {
+          "ja": "数値 48 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 11 * 1 - 4);",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 11 + 4 * 1);",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "module main;\n  initial\n    begin\n      $display(\"Hello, World!\");\n      $finish(0);\n    end\nendmodule",
+        "meaning": {
+          "ja": "「Hello, World!」の挨拶を出力する"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/verilog/hello-world.v"
+      },
+      {
+        "text": "      numStars = 21 - 2 * numSpaces;\n      for (j = 0; j < numStars; j += 1) begin\n        $write(\"*\");\n      end\n\n      $write(\"\\n\");\n    end\n    $finish(0);",
+        "meaning": {
+          "ja": "星印でひし形を描く"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/v/verilog/baklava.v"
+      },
+      {
+        "text": "initial $display(\"%0d\", (11 - 4) * (1 + 1));",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 4 * 4 + 1 * 1);",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 11 - (4 + 1));",
+        "meaning": {
+          "ja": "数値 6 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", (11 + 1) * (4 + 2));",
+        "meaning": {
+          "ja": "数値 72 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 11 * 2 + 1 - 4);",
+        "meaning": {
+          "ja": "数値 19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 1 * 4 * 3);",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "initial $display(\"%0d\", 0 - (1 + 11));",
+        "meaning": {
+          "ja": "数値 -12 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "sas",
+    "name": {
+      "ja": "SAS"
+    },
+    "rank": 113,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "data _null_; x = 6 + 5; put x; run;",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 - 1; put x; run;",
+        "meaning": {
+          "ja": "数値 5 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 5 * 6; put x; run;",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = (1 + 6) * 5; put x; run;",
+        "meaning": {
+          "ja": "数値 35 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 * 1 - 5; put x; run;",
+        "meaning": {
+          "ja": "数値 1 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 + 5 * 1; put x; run;",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = (6 - 5) * (1 + 1); put x; run;",
+        "meaning": {
+          "ja": "数値 2 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 5 * 5 + 1 * 1; put x; run;",
+        "meaning": {
+          "ja": "数値 26 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 - (5 + 1); put x; run;",
+        "meaning": {
+          "ja": "数値 0 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = (6 + 1) * (5 + 2); put x; run;",
+        "meaning": {
+          "ja": "数値 49 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 * 2 + 1 - 5; put x; run;",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 1 * 5 * 3; put x; run;",
+        "meaning": {
+          "ja": "数値 15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 0 - (1 + 6); put x; run;",
+        "meaning": {
+          "ja": "数値 -7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 * 6 - 5 * 5; put x; run;",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "data _null_; x = 6 + 6 + 6; put x; run;",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "stata",
+    "name": {
+      "ja": "Stata"
+    },
+    "rank": 114,
+    "tags": ["code", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "display 11 + 3",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 - 4",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 3 * 11",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display (4 + 11) * 3",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 * 4 - 3",
+        "meaning": {
+          "ja": "数値 41 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 + 3 * 4",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display (11 - 3) * (4 + 1)",
+        "meaning": {
+          "ja": "数値 40 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 3 * 3 + 4 * 4",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 - (3 + 4)",
+        "meaning": {
+          "ja": "数値 4 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display (11 + 4) * (3 + 2)",
+        "meaning": {
+          "ja": "数値 75 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 * 2 + 4 - 3",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 4 * 3 * 3",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 0 - (4 + 11)",
+        "meaning": {
+          "ja": "数値 -15 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 * 11 - 3 * 3",
+        "meaning": {
+          "ja": "数値 112 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "display 11 + 11 + 11",
+        "meaning": {
+          "ja": "数値 33 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "sml",
+    "name": {
+      "ja": "Standard ML"
+    },
+    "rank": 115,
+    "tags": ["code", "functional", "typed", "classic", "focus"],
+    "samples": [
+      {
+        "text": "val _ = print (Int.toString (14 + 5));",
+        "meaning": {
+          "ja": "数値 19 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 - 2));",
+        "meaning": {
+          "ja": "数値 12 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (5 * 14));",
+        "meaning": {
+          "ja": "数値 70 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString ((2 + 14) * 5));",
+        "meaning": {
+          "ja": "数値 80 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 * 2 - 5));",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 + 5 * 2));",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString ((14 - 5) * (2 + 1)));",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (5 * 5 + 2 * 2));",
+        "meaning": {
+          "ja": "数値 29 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 - (5 + 2)));",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString ((14 + 2) * (5 + 2)));",
+        "meaning": {
+          "ja": "数値 112 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 * 2 + 2 - 5));",
+        "meaning": {
+          "ja": "数値 25 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (2 * 5 * 3));",
+        "meaning": {
+          "ja": "数値 30 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (0 - (2 + 14)));",
+        "meaning": {
+          "ja": "数値 -16 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 * 14 - 5 * 5));",
+        "meaning": {
+          "ja": "数値 171 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "val _ = print (Int.toString (14 + 14 + 14));",
+        "meaning": {
+          "ja": "数値 42 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "ml",
+    "name": {
+      "ja": "Fantom"
+    },
+    "rank": 116,
+    "tags": ["code", "oop", "typed", "modern", "focus"],
+    "samples": [
+      {
+        "text": "echo((19 + 4).toStr)",
+        "meaning": {
+          "ja": "数値 23 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 - 2).toStr)",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((4 * 19).toStr)",
+        "meaning": {
+          "ja": "数値 76 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo(((2 + 19) * 4).toStr)",
+        "meaning": {
+          "ja": "数値 84 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 * 2 - 4).toStr)",
+        "meaning": {
+          "ja": "数値 34 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 + 4 * 2).toStr)",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo(((19 - 4) * (2 + 1)).toStr)",
+        "meaning": {
+          "ja": "数値 45 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((4 * 4 + 2 * 2).toStr)",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 - (4 + 2)).toStr)",
+        "meaning": {
+          "ja": "数値 13 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo(((19 + 2) * (4 + 2)).toStr)",
+        "meaning": {
+          "ja": "数値 126 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 * 2 + 2 - 4).toStr)",
+        "meaning": {
+          "ja": "数値 36 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((2 * 4 * 3).toStr)",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((0 - (2 + 19)).toStr)",
+        "meaning": {
+          "ja": "数値 -21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 * 19 - 4 * 4).toStr)",
+        "meaning": {
+          "ja": "数値 345 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo((19 + 19 + 19).toStr)",
+        "meaning": {
+          "ja": "数値 57 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "chapel",
+    "name": {
+      "ja": "Chapel"
+    },
+    "rank": 117,
+    "tags": ["code", "concurrent", "typed", "modern", "focus"],
+    "samples": [
+      {
+        "text": "writeln((13 + 4):int);",
+        "meaning": {
+          "ja": "数値 17 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((13 - 2):int);",
+        "meaning": {
+          "ja": "数値 11 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((4 * 13):int);",
+        "meaning": {
+          "ja": "数値 52 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln(((2 + 13) * 4):int);",
+        "meaning": {
+          "ja": "数値 60 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((13 * 2 - 4):int);",
+        "meaning": {
+          "ja": "数値 22 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((13 + 4 * 2):int);",
+        "meaning": {
+          "ja": "数値 21 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln(\"Hello, World!\");",
+        "meaning": {
+          "ja": "「Hello, World!」の挨拶を出力する"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/c/chapel/HelloWorld.chpl"
+      },
+      {
+        "text": "for n in -10..10 {\n    var num_spaces = abs(n);\n    var num_stars = 21 - 2 * num_spaces;\n    writeln(\" \" * num_spaces + \"*\" * num_stars);\n}",
+        "meaning": {
+          "ja": "星印でひし形を描く"
+        },
+        "kind": "program",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/c/chapel/Baklava.chpl"
+      },
+      {
+        "text": "for i in 1..100 do\n  if (i % 15 == 0) {\n    writeln(\"FizzBuzz\");\n  } else if (i % 5 == 0) {\n    writeln(\"Buzz\");\n  } else if (i % 3 == 0) {\n    writeln(\"Fizz\");\n  } else {",
+        "meaning": {
+          "ja": "3 と 5 の倍数を区別して FizzBuzz を行う"
+        },
+        "kind": "excerpt",
+        "source": "https://github.com/TheRenegadeCoder/sample-programs/blob/47b8a19d614f74f1cd6c0027eac34eaddd81ca08/archive/c/chapel/FizzBuzz.chpl"
+      },
+      {
+        "text": "writeln(((13 - 4) * (2 + 1)):int);",
+        "meaning": {
+          "ja": "数値 27 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((4 * 4 + 2 * 2):int);",
+        "meaning": {
+          "ja": "数値 20 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((13 - (4 + 2)):int);",
+        "meaning": {
+          "ja": "数値 7 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln(((13 + 2) * (4 + 2)):int);",
+        "meaning": {
+          "ja": "数値 90 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((13 * 2 + 2 - 4):int);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "writeln((2 * 4 * 3):int);",
+        "meaning": {
+          "ja": "数値 24 を表示する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "commonlisp",
+    "name": {
+      "ja": "Common Lisp"
+    },
+    "rank": 25,
+    "tags": ["code", "functional", "oop", "macro", "classic", "focus"],
+    "samples": [
+      {
+        "text": "(format t \"~A\" (+ 24 8))",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (- 18 3))",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (* 16 5))",
+        "meaning": {
+          "ja": "計算結果は 80"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (* (+ 13 6) 3))",
+        "meaning": {
+          "ja": "計算結果は 57"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (+ 14 (* 8 1)))",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (- (* 15 3) 6))",
+        "meaning": {
+          "ja": "計算結果は 39"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (* (- 15 8) (+ 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (+ (* 14 14) (* 3 3)))",
+        "meaning": {
+          "ja": "計算結果は 205"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (- 22 (+ 3 2)))",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (* (+ 19 1) (+ 4 2)))",
+        "meaning": {
+          "ja": "計算結果は 120"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (+ (- 20 6) 3))",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (* 14 (* 5 1)))",
+        "meaning": {
+          "ja": "計算結果は 70"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (- 4 1))",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (- (* 15 15) (* 8 8)))",
+        "meaning": {
+          "ja": "計算結果は 161"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(format t \"~A\" (+ 15 (+ 8 1)))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "scheme",
+    "name": {
+      "ja": "Scheme"
+    },
+    "rank": 119,
+    "tags": ["code", "functional", "macro", "classic", "focus"],
+    "samples": [
+      {
+        "text": "(display (+ 22 8))",
+        "meaning": {
+          "ja": "計算結果は 30"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (- 20 3))",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (* 17 8))",
+        "meaning": {
+          "ja": "計算結果は 136"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (* (+ 24 7) 1))",
+        "meaning": {
+          "ja": "計算結果は 31"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (+ 26 (* 4 2)))",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (- (* 14 2) 8))",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (* (- 25 6) (+ 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 76"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (+ (* 24 24) (* 4 4)))",
+        "meaning": {
+          "ja": "計算結果は 592"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (- 27 (+ 5 3)))",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (* (+ 23 3) (+ 6 2)))",
+        "meaning": {
+          "ja": "計算結果は 208"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (+ (- 12 4) 1))",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (* 17 (* 8 1)))",
+        "meaning": {
+          "ja": "計算結果は 136"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (- 8 2))",
+        "meaning": {
+          "ja": "計算結果は 6"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (- (* 17 17) (* 4 4)))",
+        "meaning": {
+          "ja": "計算結果は 273"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(display (+ 26 (+ 3 2)))",
+        "meaning": {
+          "ja": "計算結果は 31"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "racket",
+    "name": {
+      "ja": "Racket"
+    },
+    "rank": 120,
+    "tags": ["code", "functional", "macro", "classic", "focus"],
+    "samples": [
+      {
+        "text": "#lang racket\n(displayln (+ 12 6))",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (- 27 3))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (* 21 5))",
+        "meaning": {
+          "ja": "計算結果は 105"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (* (+ 25 3) 1))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (+ 21 (* 8 1)))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (- (* 13 1) 8))",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (* (- 17 4) (+ 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 52"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (+ (* 17 17) (* 6 6)))",
+        "meaning": {
+          "ja": "計算結果は 325"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (- 17 (+ 6 2)))",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (* (+ 27 1) (+ 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 252"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (+ (- 23 4) 2))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (* 22 (* 8 3)))",
+        "meaning": {
+          "ja": "計算結果は 528"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (- 3 1))",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (- (* 21 21) (* 5 5)))",
+        "meaning": {
+          "ja": "計算結果は 416"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#lang racket\n(displayln (+ 13 (+ 3 2)))",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "clojure",
+    "name": {
+      "ja": "Clojure"
+    },
+    "rank": 121,
+    "tags": ["code", "functional", "concurrent", "macro", "modern", "focus"],
+    "samples": [
+      {
+        "text": "(println (+ 21 3))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (- 25 2))",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (* 13 8))",
+        "meaning": {
+          "ja": "計算結果は 104"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (* (+ 24 4) 1))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (+ 21 (* 4 2)))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (- (* 21 2) 8))",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (* (- 19 6) (+ 1 1)))",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (+ (* 16 16) (* 7 7)))",
+        "meaning": {
+          "ja": "計算結果は 305"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (- 13 (+ 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 4"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (* (+ 19 1) (+ 6 2)))",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (+ (- 20 6) 2))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (* 27 (* 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 378"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (- 7 3))",
+        "meaning": {
+          "ja": "計算結果は 4"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (- (* 14 14) (* 5 5)))",
+        "meaning": {
+          "ja": "計算結果は 171"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (+ 18 (+ 4 3)))",
+        "meaning": {
+          "ja": "計算結果は 25"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "janet",
+    "name": {
+      "ja": "Janet"
+    },
+    "rank": 122,
+    "tags": ["code", "functional", "macro", "modern", "focus"],
+    "samples": [
+      {
+        "text": "(print (+ 21 5))",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (- 13 3))",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (* 26 3))",
+        "meaning": {
+          "ja": "計算結果は 78"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (* (+ 27 6) 2))",
+        "meaning": {
+          "ja": "計算結果は 66"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (+ 26 (* 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 40"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (- (* 26 2) 6))",
+        "meaning": {
+          "ja": "計算結果は 46"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (* (- 24 6) (+ 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 72"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (+ (* 17 17) (* 6 6)))",
+        "meaning": {
+          "ja": "計算結果は 325"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (- 19 (+ 3 3)))",
+        "meaning": {
+          "ja": "計算結果は 13"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (* (+ 20 2) (+ 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 198"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (+ (- 15 6) 2))",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (* 14 (* 4 2)))",
+        "meaning": {
+          "ja": "計算結果は 112"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (- 7 2))",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (- (* 14 14) (* 5 5)))",
+        "meaning": {
+          "ja": "計算結果は 171"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (+ 26 (+ 4 2)))",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "elisp",
+    "name": {
+      "ja": "Emacs Lisp"
+    },
+    "rank": 123,
+    "tags": ["code", "functional", "macro", "classic", "focus"],
+    "samples": [
+      {
+        "text": "(message \"%s\" (+ 20 8))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (- 23 2))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (* 20 8))",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (* (+ 18 3) 1))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (+ 15 (* 6 1)))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (- (* 20 1) 7))",
+        "meaning": {
+          "ja": "計算結果は 13"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (* (- 12 8) (+ 1 1)))",
+        "meaning": {
+          "ja": "計算結果は 8"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (+ (* 14 14) (* 7 7)))",
+        "meaning": {
+          "ja": "計算結果は 245"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (- 17 (+ 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 8"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (* (+ 13 3) (+ 8 2)))",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (+ (- 21 7) 1))",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (* 21 (* 8 3)))",
+        "meaning": {
+          "ja": "計算結果は 504"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (- 3 3))",
+        "meaning": {
+          "ja": "計算結果は 0"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (- (* 26 26) (* 3 3)))",
+        "meaning": {
+          "ja": "計算結果は 667"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(message \"%s\" (+ 21 (+ 7 1)))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "hy",
+    "name": {
+      "ja": "Hy"
+    },
+    "rank": 124,
+    "tags": ["code", "functional", "macro", "modern", "focus"],
+    "samples": [
+      {
+        "text": "(print (str (+ 13 4)))",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (- 12 3)))",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (* 19 7)))",
+        "meaning": {
+          "ja": "計算結果は 133"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (* (+ 17 4) 1)))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (+ 23 (* 6 1))))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (- (* 20 3) 5)))",
+        "meaning": {
+          "ja": "計算結果は 55"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (* (- 19 7) (+ 1 1))))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (+ (* 22 22) (* 7 7))))",
+        "meaning": {
+          "ja": "計算結果は 533"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (- 24 (+ 5 3))))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (* (+ 14 1) (+ 3 2))))",
+        "meaning": {
+          "ja": "計算結果は 75"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (+ (- 19 5) 2)))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (* 18 (* 7 2))))",
+        "meaning": {
+          "ja": "計算結果は 252"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (- 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (- (* 18 18) (* 8 8))))",
+        "meaning": {
+          "ja": "計算結果は 260"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(print (str (+ 25 (+ 4 1))))",
+        "meaning": {
+          "ja": "計算結果は 30"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "newlisp",
+    "name": {
+      "ja": "newLISP"
+    },
+    "rank": 125,
+    "tags": ["code", "functional", "script", "classic", "focus"],
+    "samples": [
+      {
+        "text": "(println (string (+ 27 5)))",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (- 23 3)))",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (* 16 7)))",
+        "meaning": {
+          "ja": "計算結果は 112"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (* (+ 13 6) 1)))",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (+ 18 (* 3 3))))",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (- (* 17 2) 7)))",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (* (- 19 3) (+ 2 1))))",
+        "meaning": {
+          "ja": "計算結果は 48"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (+ (* 18 18) (* 7 7))))",
+        "meaning": {
+          "ja": "計算結果は 373"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (- 14 (+ 5 3))))",
+        "meaning": {
+          "ja": "計算結果は 6"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (* (+ 18 2) (+ 3 2))))",
+        "meaning": {
+          "ja": "計算結果は 100"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (+ (- 27 8) 1)))",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (* 25 (* 5 3))))",
+        "meaning": {
+          "ja": "計算結果は 375"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (- 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (- (* 20 20) (* 8 8))))",
+        "meaning": {
+          "ja": "計算結果は 336"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(println (string (+ 19 (+ 7 1))))",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "lean",
+    "name": {
+      "ja": "Lean"
+    },
+    "rank": 31,
+    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus"],
+    "samples": [
+      {
+        "text": "#check Nat.succ",
+        "meaning": {
+          "ja": "自然数の後者関数の型を確認する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "example (n : Nat) : n + 0 = n := by rfl",
+        "meaning": {
+          "ja": "右から 0 を加えても等しいと証明する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "def twice (n : Nat) : Nat := n + n",
+        "meaning": {
+          "ja": "自然数を 2 倍する関数を定義する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "example (P Q : Prop) (h : P ∧ Q) : P := h.1",
+        "meaning": {
+          "ja": "連言から左側の命題を取り出す"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval [1, 2, 3].reverse",
+        "meaning": {
+          "ja": "リストを [3, 2, 1] に反転する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((21 * 1) - 4)",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((23 - 6) * (1 + 1))",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((12 * 12) + (4 * 4))",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval (20 - (8 + 1))",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((26 + 2) * (5 + 2))",
+        "meaning": {
+          "ja": "計算結果は 196"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((23 - 8) + 3)",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval (16 * (5 * 1))",
+        "meaning": {
+          "ja": "計算結果は 80"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval (8 - 2)",
+        "meaning": {
+          "ja": "計算結果は 6"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval ((14 * 14) - (8 * 8))",
+        "meaning": {
+          "ja": "計算結果は 132"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#eval (18 + (5 + 2))",
+        "meaning": {
+          "ja": "計算結果は 25"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "coq",
+    "name": {
+      "ja": "Rocq / Coq"
+    },
+    "rank": 127,
+    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Eval compute in ((16 + 6))%nat.",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((16 - 1))%nat.",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((27 * 6))%nat.",
+        "meaning": {
+          "ja": "計算結果は 162"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((13 + 6) * 3))%nat.",
+        "meaning": {
+          "ja": "計算結果は 57"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((12 + (7 * 2)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((16 * 1) - 5))%nat.",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((15 - 7) * (2 + 1)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((14 * 14) + (6 * 6)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 232"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((26 - (7 + 1)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((17 + 1) * (7 + 2)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 162"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((24 - 5) + 1))%nat.",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((13 * (6 * 1)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 78"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((7 - 2))%nat.",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in (((20 * 20) - (8 * 8)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 336"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Eval compute in ((18 + (6 + 3)))%nat.",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "agda",
+    "name": {
+      "ja": "Agda"
+    },
+    "rank": 128,
+    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "x : ℕ\nx = (12 + 4)",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (12 ∸ 1)",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (20 × 8)",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((20 + 4) × 3)",
+        "meaning": {
+          "ja": "計算結果は 72"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (27 + (3 × 3))",
+        "meaning": {
+          "ja": "計算結果は 36"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((15 × 3) ∸ 4)",
+        "meaning": {
+          "ja": "計算結果は 41"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((24 ∸ 4) × (2 + 1))",
+        "meaning": {
+          "ja": "計算結果は 60"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((18 × 18) + (7 × 7))",
+        "meaning": {
+          "ja": "計算結果は 373"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (24 ∸ (4 + 1))",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((26 + 1) × (5 + 2))",
+        "meaning": {
+          "ja": "計算結果は 189"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((13 ∸ 6) + 1)",
+        "meaning": {
+          "ja": "計算結果は 8"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (12 × (4 × 2))",
+        "meaning": {
+          "ja": "計算結果は 96"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (4 ∸ 1)",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = ((18 × 18) ∸ (4 × 4))",
+        "meaning": {
+          "ja": "計算結果は 308"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "x : ℕ\nx = (22 + (3 + 3))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "idris",
+    "name": {
+      "ja": "Idris"
+    },
+    "rank": 129,
+    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus"],
+    "samples": [
+      {
+        "text": "main : IO ()\nmain = printLn ((18 + 3))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((15 - 3))",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((19 * 6))",
+        "meaning": {
+          "ja": "計算結果は 114"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((17 + 8) * 1))",
+        "meaning": {
+          "ja": "計算結果は 25"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((22 + (5 * 1)))",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((24 * 1) - 6))",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((23 - 6) * (1 + 1)))",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((12 * 12) + (8 * 8)))",
+        "meaning": {
+          "ja": "計算結果は 208"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((22 - (8 + 2)))",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((14 + 1) * (6 + 2)))",
+        "meaning": {
+          "ja": "計算結果は 120"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((15 - 5) + 2))",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((21 * (7 * 2)))",
+        "meaning": {
+          "ja": "計算結果は 294"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((3 - 1))",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn (((23 * 23) - (7 * 7)))",
+        "meaning": {
+          "ja": "計算結果は 480"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "main : IO ()\nmain = printLn ((21 + (3 + 1)))",
+        "meaning": {
+          "ja": "計算結果は 25"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "prolog",
+    "name": {
+      "ja": "Prolog"
+    },
+    "rank": 21,
+    "tags": ["code", "logic", "declarative", "classic", "focus"],
+    "samples": [
+      {
+        "text": "?- member(X, [a,b,c]).",
+        "meaning": {
+          "ja": "リストに属する要素を列挙する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- append([a], [b,c], X).",
+        "meaning": {
+          "ja": "X を [a,b,c] に具体化する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "parent(mio, sora).",
+        "meaning": {
+          "ja": "mio が sora の親だという事実を置く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- length([a,b,c,d], N).",
+        "meaning": {
+          "ja": "N に長さ 4 が入る"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- reverse([1,2], X).",
+        "meaning": {
+          "ja": "X に [2,1] が入る"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((14 * 1) - 5).",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((26 - 3) * (3 + 1)).",
+        "meaning": {
+          "ja": "計算結果は 92"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((26 * 26) + (8 * 8)).",
+        "meaning": {
+          "ja": "計算結果は 740"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is (14 - (6 + 2)).",
+        "meaning": {
+          "ja": "計算結果は 6"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((25 + 3) * (3 + 2)).",
+        "meaning": {
+          "ja": "計算結果は 140"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((26 - 8) + 1).",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is (14 * (8 * 1)).",
+        "meaning": {
+          "ja": "計算結果は 112"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is (6 - 1).",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is ((18 * 18) - (3 * 3)).",
+        "meaning": {
+          "ja": "計算結果は 315"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "?- X is (13 + (4 + 2)).",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "forth",
+    "name": {
+      "ja": "Forth"
+    },
+    "rank": 131,
+    "tags": ["code", "stack", "low", "classic", "focus"],
+    "samples": [
+      {
+        "text": "13 3 + .",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "20 3 - .",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "14 6 * .",
+        "meaning": {
+          "ja": "計算結果は 84"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "12 6 + 3 * .",
+        "meaning": {
+          "ja": "計算結果は 54"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "25 4 2 * + .",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "15 1 * 8 - .",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "25 3 - 2 1 + * .",
+        "meaning": {
+          "ja": "計算結果は 66"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "12 12 * 8 8 * + .",
+        "meaning": {
+          "ja": "計算結果は 208"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "24 6 1 + - .",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "15 2 + 5 2 + * .",
+        "meaning": {
+          "ja": "計算結果は 119"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "14 3 - 1 + .",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 3 1 * * .",
+        "meaning": {
+          "ja": "計算結果は 54"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "5 3 - .",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "19 19 * 8 8 * - .",
+        "meaning": {
+          "ja": "計算結果は 297"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "17 5 2 + + .",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "factor",
+    "name": {
+      "ja": "Factor"
+    },
+    "rank": 132,
+    "tags": ["code", "stack", "functional", "modern", "focus"],
+    "samples": [
+      {
+        "text": "26 7 + .s",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "13 3 - .s",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 4 * .s",
+        "meaning": {
+          "ja": "計算結果は 72"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "23 4 + 3 * .s",
+        "meaning": {
+          "ja": "計算結果は 81"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "13 5 1 * + .s",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "17 2 * 4 - .s",
+        "meaning": {
+          "ja": "計算結果は 30"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 7 - 3 1 + * .s",
+        "meaning": {
+          "ja": "計算結果は 44"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "25 25 * 6 6 * + .s",
+        "meaning": {
+          "ja": "計算結果は 661"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "21 8 2 + - .s",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "22 1 + 5 2 + * .s",
+        "meaning": {
+          "ja": "計算結果は 161"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "20 5 - 1 + .s",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "27 6 2 * * .s",
+        "meaning": {
+          "ja": "計算結果は 324"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "7 3 - .s",
+        "meaning": {
+          "ja": "計算結果は 4"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "22 22 * 3 3 * - .s",
+        "meaning": {
+          "ja": "計算結果は 475"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "14 5 2 + + .s",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "postscript",
+    "name": {
+      "ja": "PostScript"
+    },
+    "rank": 133,
+    "tags": ["code", "stack", "classic", "focus"],
+    "samples": [
+      {
+        "text": "13 5 add =",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "17 1 sub =",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "22 5 mul =",
+        "meaning": {
+          "ja": "計算結果は 110"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "22 7 add 2 mul =",
+        "meaning": {
+          "ja": "計算結果は 58"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "13 4 1 mul add =",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "23 3 mul 8 sub =",
+        "meaning": {
+          "ja": "計算結果は 61"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 5 sub 1 1 add mul =",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "12 12 mul 6 6 mul add =",
+        "meaning": {
+          "ja": "計算結果は 180"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "19 7 1 add sub =",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "13 3 add 6 2 add mul =",
+        "meaning": {
+          "ja": "計算結果は 128"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "16 8 sub 2 add =",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 8 2 mul mul =",
+        "meaning": {
+          "ja": "計算結果は 288"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "4 1 sub =",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "24 24 mul 8 8 mul sub =",
+        "meaning": {
+          "ja": "計算結果は 512"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "27 5 2 add add =",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "wasm",
+    "name": {
+      "ja": "WebAssembly テキスト形式"
+    },
+    "rank": 134,
+    "tags": ["code", "stack", "systems", "web", "typed", "modern", "focus"],
+    "samples": [
+      {
+        "text": "(func (result i32) (i32.add (i32.const 27) (i32.const 6)))",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.sub (i32.const 15) (i32.const 1)))",
+        "meaning": {
+          "ja": "計算結果は 14"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.mul (i32.const 27) (i32.const 7)))",
+        "meaning": {
+          "ja": "計算結果は 189"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.mul (i32.add (i32.const 20) (i32.const 5)) (i32.const 2)))",
+        "meaning": {
+          "ja": "計算結果は 50"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.add (i32.const 13) (i32.mul (i32.const 5) (i32.const 3))))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.sub (i32.mul (i32.const 13) (i32.const 3)) (i32.const 3)))",
+        "meaning": {
+          "ja": "計算結果は 36"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.mul (i32.sub (i32.const 22) (i32.const 4)) (i32.add (i32.const 2) (i32.const 1))))",
+        "meaning": {
+          "ja": "計算結果は 54"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.add (i32.mul (i32.const 19) (i32.const 19)) (i32.mul (i32.const 3) (i32.const 3))))",
+        "meaning": {
+          "ja": "計算結果は 370"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.sub (i32.const 22) (i32.add (i32.const 5) (i32.const 1))))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.mul (i32.add (i32.const 19) (i32.const 1)) (i32.add (i32.const 6) (i32.const 2))))",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.add (i32.sub (i32.const 19) (i32.const 5)) (i32.const 1)))",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.mul (i32.const 15) (i32.mul (i32.const 6) (i32.const 1))))",
+        "meaning": {
+          "ja": "計算結果は 90"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.sub (i32.const 6) (i32.const 3)))",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.sub (i32.mul (i32.const 22) (i32.const 22)) (i32.mul (i32.const 3) (i32.const 3))))",
+        "meaning": {
+          "ja": "計算結果は 475"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(func (result i32) (i32.add (i32.const 21) (i32.add (i32.const 6) (i32.const 2))))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "apl",
+    "name": {
+      "ja": "APL"
+    },
+    "rank": 135,
+    "tags": ["code", "array", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "⎕ ← (24 + 6)",
+        "meaning": {
+          "ja": "計算結果は 30"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (25 - 1)",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (25 × 3)",
+        "meaning": {
+          "ja": "計算結果は 75"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((23 + 7) × 2)",
+        "meaning": {
+          "ja": "計算結果は 60"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (26 + (7 × 2))",
+        "meaning": {
+          "ja": "計算結果は 40"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((21 × 2) - 4)",
+        "meaning": {
+          "ja": "計算結果は 38"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((16 - 5) × (2 + 1))",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((16 × 16) + (5 × 5))",
+        "meaning": {
+          "ja": "計算結果は 281"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (20 - (8 + 1))",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((27 + 2) × (6 + 2))",
+        "meaning": {
+          "ja": "計算結果は 232"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((20 - 8) + 3)",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (26 × (4 × 1))",
+        "meaning": {
+          "ja": "計算結果は 104"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (6 - 3)",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← ((26 × 26) - (6 × 6))",
+        "meaning": {
+          "ja": "計算結果は 640"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "⎕ ← (25 + (5 + 1))",
+        "meaning": {
+          "ja": "計算結果は 31"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "j",
+    "name": {
+      "ja": "J"
+    },
+    "rank": 136,
+    "tags": ["code", "array", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "echo (27 + 6)",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (20 - 1)",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (27 * 6)",
+        "meaning": {
+          "ja": "計算結果は 162"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((23 + 7) * 2)",
+        "meaning": {
+          "ja": "計算結果は 60"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (22 + (6 * 1))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((15 * 1) - 4)",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((12 - 8) * (1 + 1))",
+        "meaning": {
+          "ja": "計算結果は 8"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((15 * 15) + (7 * 7))",
+        "meaning": {
+          "ja": "計算結果は 274"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (19 - (4 + 2))",
+        "meaning": {
+          "ja": "計算結果は 13"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((22 + 2) * (4 + 2))",
+        "meaning": {
+          "ja": "計算結果は 144"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((20 - 7) + 1)",
+        "meaning": {
+          "ja": "計算結果は 14"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (21 * (3 * 3))",
+        "meaning": {
+          "ja": "計算結果は 189"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (6 - 2)",
+        "meaning": {
+          "ja": "計算結果は 4"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo ((15 * 15) - (7 * 7))",
+        "meaning": {
+          "ja": "計算結果は 176"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "echo (23 + (3 + 3))",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "bqn",
+    "name": {
+      "ja": "BQN"
+    },
+    "rank": 137,
+    "tags": ["code", "array", "functional", "new", "focus"],
+    "samples": [
+      {
+        "text": "•Show (26 + 8)",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (24 - 1)",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (15 × 6)",
+        "meaning": {
+          "ja": "計算結果は 90"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((22 + 3) × 1)",
+        "meaning": {
+          "ja": "計算結果は 25"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (16 + (4 × 3))",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((16 × 3) - 5)",
+        "meaning": {
+          "ja": "計算結果は 43"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((15 - 7) × (2 + 1))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((22 × 22) + (3 × 3))",
+        "meaning": {
+          "ja": "計算結果は 493"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (16 - (5 + 1))",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((18 + 1) × (7 + 2))",
+        "meaning": {
+          "ja": "計算結果は 171"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((19 - 5) + 2)",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (26 × (8 × 2))",
+        "meaning": {
+          "ja": "計算結果は 416"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (4 - 2)",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show ((22 × 22) - (5 × 5))",
+        "meaning": {
+          "ja": "計算結果は 459"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "•Show (17 + (5 + 2))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "sql",
+    "name": {
+      "ja": "SQL"
+    },
+    "rank": 8,
+    "tags": ["code", "query", "declarative", "classic", "focus"],
+    "samples": [
+      {
+        "text": "SELECT COUNT(*) FROM stars;",
+        "meaning": {
+          "ja": "stars の行数を数える"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT DISTINCT color FROM cards;",
+        "meaning": {
+          "ja": "重複を除いた色の一覧を求める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT MAX(score) FROM teams;",
+        "meaning": {
+          "ja": "得点の最大値を求める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT name FROM city WHERE pop > 100;",
+        "meaning": {
+          "ja": "人口が 100 を超える都市の名前を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT id FROM users ORDER BY id DESC;",
+        "meaning": {
+          "ja": "ID を降順に並べる"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT SUM(n) FROM t WHERE n > 0;",
+        "meaning": {
+          "ja": "正の値だけを合計する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT AVG(price) FROM books;",
+        "meaning": {
+          "ja": "本の平均価格を求める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT a, COUNT(*) FROM t GROUP BY a;",
+        "meaning": {
+          "ja": "a ごとに行数を集計する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (19 - (7 + 1)) AS result;",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((21 + 2) * (8 + 2)) AS result;",
+        "meaning": {
+          "ja": "計算結果は 230"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((20 - 5) + 2) AS result;",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (26 * (6 * 3)) AS result;",
+        "meaning": {
+          "ja": "計算結果は 468"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (3 - 3) AS result;",
+        "meaning": {
+          "ja": "計算結果は 0"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((14 * 14) - (6 * 6)) AS result;",
+        "meaning": {
+          "ja": "計算結果は 160"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (23 + (4 + 2)) AS result;",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "sparql",
+    "name": {
+      "ja": "SPARQL"
+    },
+    "rank": 139,
+    "tags": ["code", "query", "declarative", "modern", "focus"],
+    "samples": [
+      {
+        "text": "SELECT ((13 + 4) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((13 - 3) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((25 * 7) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 175"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((26 + 4) * 2) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 60"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((16 + (3 * 2)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((16 * 3) - 5) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 43"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((16 - 3) * (2 + 1)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 39"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((16 * 16) + (3 * 3)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 265"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((24 - (8 + 1)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((12 + 3) * (5 + 2)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 105"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((17 - 5) + 2) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 14"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((26 * (8 * 2)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 416"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((5 - 3) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT (((27 * 27) - (5 * 5)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 704"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "SELECT ((14 + (3 + 3)) AS ?score) WHERE {}",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      }
+    ]
+  }
+]

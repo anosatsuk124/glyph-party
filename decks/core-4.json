@@ -1,0 +1,322 @@
+[
+  {
+    "id": "navi",
+    "name": {
+      "ja": "ナヴィ語"
+    },
+    "rank": 190,
+    "tags": ["conlang", "art", "fiction", "world", "modern", "focus"],
+    "samples": [
+      {
+        "text": "kaltxì",
+        "meaning": {
+          "ja": "こんにちは。"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "irayo",
+        "meaning": {
+          "ja": "ありがとう。"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oel ngati kameie",
+        "meaning": {
+          "ja": "私はあなたを見ている。"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oe",
+        "meaning": {
+          "ja": "私"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nga",
+        "meaning": {
+          "ja": "あなた"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taw",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "txampay",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tanhì",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "utral",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tokx",
+        "meaning": {
+          "ja": "身体"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tìrol",
+        "meaning": {
+          "ja": "歌うこと"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ikran",
+        "meaning": {
+          "ja": "空を飛ぶ生き物の一種"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kaltxì ma frapo",
+        "meaning": {
+          "ja": "みなさん、こんにちは。"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tìyawn",
+        "meaning": {
+          "ja": "愛"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "txon",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://reykunyu.lu/"
+  },
+  {
+    "id": "loglan",
+    "name": {
+      "ja": "ログラン（Loglan）"
+    },
+    "rank": 191,
+    "tags": ["conlang", "loglang", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Mi cluva tu.",
+        "meaning": {
+          "ja": "私はあなたを愛する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu cluva mi.",
+        "meaning": {
+          "ja": "あなたは私を愛する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi vizka tu.",
+        "meaning": {
+          "ja": "私はあなたを見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu vizka mi.",
+        "meaning": {
+          "ja": "あなたは私を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi pa vizka tu.",
+        "meaning": {
+          "ja": "私はあなたを見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu fa vizka mi.",
+        "meaning": {
+          "ja": "あなたは私を見るだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi no cluva tu.",
+        "meaning": {
+          "ja": "私はあなたを愛していない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi vizka le mrenu.",
+        "meaning": {
+          "ja": "私はその男性を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le mrenu cluva mi.",
+        "meaning": {
+          "ja": "その男性は私を愛する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu pa cluva mi.",
+        "meaning": {
+          "ja": "あなたは私を愛していた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le mrenu vizka tu.",
+        "meaning": {
+          "ja": "その男性はあなたを見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi fa cluva tu.",
+        "meaning": {
+          "ja": "私はあなたを愛するだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu no vizka mi.",
+        "meaning": {
+          "ja": "あなたは私を見ていない。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://loglan.org/Loglan1/chap3.html"
+  },
+  {
+    "id": "toaq",
+    "name": {
+      "ja": "Toaq"
+    },
+    "rank": 192,
+    "tags": ["conlang", "loglang", "logic", "modern", "focus"],
+    "samples": [
+      {
+        "text": "De ní da.",
+        "meaning": {
+          "ja": "これは美しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chuq súq da.",
+        "meaning": {
+          "ja": "あなたは食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cho jí súq da.",
+        "meaning": {
+          "ja": "私はあなたが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cho súq jí da.",
+        "meaning": {
+          "ja": "あなたは私が好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bua jí jío da.",
+        "meaning": {
+          "ja": "私はその家に住んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hıaı súq da.",
+        "meaning": {
+          "ja": "あなたは笑っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nıe súq jío da.",
+        "meaning": {
+          "ja": "あなたは家の中にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cho súq háq da.",
+        "meaning": {
+          "ja": "あなたはその食べ物が好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Choa jí da.",
+        "meaning": {
+          "ja": "私は声を出す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chuq súq háq da.",
+        "meaning": {
+          "ja": "あなたはその食べ物を食べている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bua súq máq da.",
+        "meaning": {
+          "ja": "あなたはそこに住んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nıe jí máq da.",
+        "meaning": {
+          "ja": "私はその中にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De súq da.",
+        "meaning": {
+          "ja": "あなたは美しい。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://toaq.net/TwE/02/"
+  }
+]

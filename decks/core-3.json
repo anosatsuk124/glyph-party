@@ -1,0 +1,5423 @@
+[
+  {
+    "id": "cypher",
+    "name": {
+      "ja": "Cypher"
+    },
+    "rank": 140,
+    "tags": ["code", "query", "declarative", "modern", "focus"],
+    "samples": [
+      {
+        "text": "RETURN (17 + 3) AS score",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (24 - 1) AS score",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (20 * 3) AS score",
+        "meaning": {
+          "ja": "計算結果は 60"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((24 + 8) * 3) AS score",
+        "meaning": {
+          "ja": "計算結果は 96"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (23 + (3 * 1)) AS score",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((12 * 1) - 8) AS score",
+        "meaning": {
+          "ja": "計算結果は 4"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((17 - 6) * (2 + 1)) AS score",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((20 * 20) + (4 * 4)) AS score",
+        "meaning": {
+          "ja": "計算結果は 416"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (16 - (7 + 2)) AS score",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((13 + 2) * (8 + 2)) AS score",
+        "meaning": {
+          "ja": "計算結果は 150"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((12 - 6) + 3) AS score",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (21 * (7 * 1)) AS score",
+        "meaning": {
+          "ja": "計算結果は 147"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (5 - 2) AS score",
+        "meaning": {
+          "ja": "計算結果は 3"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN ((17 * 17) - (3 * 3)) AS score",
+        "meaning": {
+          "ja": "計算結果は 280"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "RETURN (24 + (4 + 1)) AS score",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "xquery",
+    "name": {
+      "ja": "XQuery"
+    },
+    "rank": 141,
+    "tags": ["code", "query", "functional", "markup", "modern", "focus"],
+    "samples": [
+      {
+        "text": "let $v := (20 + 3) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (21 - 1) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (27 * 4) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 108"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((19 + 4) * 3) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 69"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (26 + (7 * 1)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((15 * 3) - 3) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 42"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((13 - 8) * (2 + 1)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((16 * 16) + (7 * 7)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 305"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (22 - (6 + 2)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 14"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((24 + 2) * (7 + 2)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 234"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((22 - 6) + 3) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (18 * (8 * 1)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 144"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (8 - 1) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := ((18 * 18) - (7 * 7)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 275"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "let $v := (23 + (6 + 2)) return <v>{$v}</v>",
+        "meaning": {
+          "ja": "計算結果は 31"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "xpath",
+    "name": {
+      "ja": "XPath"
+    },
+    "rank": 142,
+    "tags": ["code", "query", "markup", "classic", "focus"],
+    "samples": [
+      {
+        "text": "string((19 + 3))",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((15 - 2))",
+        "meaning": {
+          "ja": "計算結果は 13"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((14 * 6))",
+        "meaning": {
+          "ja": "計算結果は 84"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((15 + 7) * 1))",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((22 + (5 * 3)))",
+        "meaning": {
+          "ja": "計算結果は 37"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((13 * 3) - 5))",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((13 - 8) * (2 + 1)))",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((18 * 18) + (3 * 3)))",
+        "meaning": {
+          "ja": "計算結果は 333"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((18 - (8 + 1)))",
+        "meaning": {
+          "ja": "計算結果は 9"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((19 + 1) * (7 + 2)))",
+        "meaning": {
+          "ja": "計算結果は 180"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((17 - 6) + 1))",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((12 * (4 * 3)))",
+        "meaning": {
+          "ja": "計算結果は 144"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((6 - 1))",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string(((13 * 13) - (6 * 6)))",
+        "meaning": {
+          "ja": "計算結果は 133"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "string((27 + (3 + 3)))",
+        "meaning": {
+          "ja": "計算結果は 33"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "jq",
+    "name": {
+      "ja": "jq"
+    },
+    "rank": 143,
+    "tags": ["code", "query", "functional", "modern", "focus"],
+    "samples": [
+      {
+        "text": "{value: ((21 + 6))}",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((25 - 2))}",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((18 * 3))}",
+        "meaning": {
+          "ja": "計算結果は 54"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((12 + 7) * 3))}",
+        "meaning": {
+          "ja": "計算結果は 57"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((21 + (8 * 1)))}",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((27 * 1) - 3))}",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((20 - 6) * (1 + 1)))}",
+        "meaning": {
+          "ja": "計算結果は 28"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((18 * 18) + (3 * 3)))}",
+        "meaning": {
+          "ja": "計算結果は 333"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((18 - (8 + 3)))}",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((17 + 1) * (7 + 2)))}",
+        "meaning": {
+          "ja": "計算結果は 162"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((12 - 8) + 3))}",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((12 * (5 * 2)))}",
+        "meaning": {
+          "ja": "計算結果は 120"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((4 - 2))}",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: (((12 * 12) - (5 * 5)))}",
+        "meaning": {
+          "ja": "計算結果は 119"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{value: ((16 + (5 + 3)))}",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "jsonata",
+    "name": {
+      "ja": "JSONata"
+    },
+    "rank": 144,
+    "tags": ["code", "query", "functional", "modern", "focus"],
+    "samples": [
+      {
+        "text": "($n := (14 + 6); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (24 - 3); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (21 * 6); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 126"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((13 + 3) * 2); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (24 + (7 * 1)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 31"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((20 * 1) - 6); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 14"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((26 - 6) * (1 + 1)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 40"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((15 * 15) + (6 * 6)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 261"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (26 - (7 + 3)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((27 + 1) * (7 + 2)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 252"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((24 - 5) + 3); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 22"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (18 * (8 * 3)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 432"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (4 - 3); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 1"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := ((23 * 23) - (6 * 6)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 493"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "($n := (13 + (3 + 2)); $string($n))",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk",
+    "name": {
+      "ja": "Smalltalk"
+    },
+    "rank": 145,
+    "tags": ["code", "oop", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Transcript show: ((22 + 7)) printString.",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((27 - 3)) printString.",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((15 * 6)) printString.",
+        "meaning": {
+          "ja": "計算結果は 90"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((12 + 5) * 2)) printString.",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((24 + (4 * 2))) printString.",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((13 * 3) - 5)) printString.",
+        "meaning": {
+          "ja": "計算結果は 34"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((13 - 8) * (2 + 1))) printString.",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((15 * 15) + (7 * 7))) printString.",
+        "meaning": {
+          "ja": "計算結果は 274"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((20 - (4 + 1))) printString.",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((13 + 2) * (8 + 2))) printString.",
+        "meaning": {
+          "ja": "計算結果は 150"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((14 - 5) + 1)) printString.",
+        "meaning": {
+          "ja": "計算結果は 10"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((19 * (5 * 3))) printString.",
+        "meaning": {
+          "ja": "計算結果は 285"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((5 - 3)) printString.",
+        "meaning": {
+          "ja": "計算結果は 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: (((22 * 22) - (8 * 8))) printString.",
+        "meaning": {
+          "ja": "計算結果は 420"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "Transcript show: ((13 + (8 + 2))) printString.",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "io",
+    "name": {
+      "ja": "Io"
+    },
+    "rank": 146,
+    "tags": ["code", "oop", "modern", "focus"],
+    "samples": [
+      {
+        "text": "((14 + 6)) println",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((23 - 3)) println",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((24 * 6)) println",
+        "meaning": {
+          "ja": "計算結果は 144"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((16 + 3) * 1)) println",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((15 + (6 * 2))) println",
+        "meaning": {
+          "ja": "計算結果は 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((18 * 3) - 7)) println",
+        "meaning": {
+          "ja": "計算結果は 47"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((27 - 7) * (1 + 1))) println",
+        "meaning": {
+          "ja": "計算結果は 40"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((20 * 20) + (3 * 3))) println",
+        "meaning": {
+          "ja": "計算結果は 409"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((24 - (5 + 3))) println",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((12 + 1) * (5 + 2))) println",
+        "meaning": {
+          "ja": "計算結果は 91"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((19 - 4) + 3)) println",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((12 * (8 * 2))) println",
+        "meaning": {
+          "ja": "計算結果は 192"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((7 - 2)) println",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(((14 * 14) - (5 * 5))) println",
+        "meaning": {
+          "ja": "計算結果は 171"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "((20 + (5 + 1))) println",
+        "meaning": {
+          "ja": "計算結果は 26"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "dc",
+    "name": {
+      "ja": "dc"
+    },
+    "rank": 147,
+    "tags": ["code", "stack", "shell", "classic", "focus"],
+    "samples": [
+      {
+        "text": "12 7 + p",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "13 1 - p",
+        "meaning": {
+          "ja": "計算結果は 12"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 8 * p",
+        "meaning": {
+          "ja": "計算結果は 144"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "26 6 + 1 * p",
+        "meaning": {
+          "ja": "計算結果は 32"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "21 8 1 * + p",
+        "meaning": {
+          "ja": "計算結果は 29"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "22 3 * 3 - p",
+        "meaning": {
+          "ja": "計算結果は 63"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "16 3 - 3 1 + * p",
+        "meaning": {
+          "ja": "計算結果は 52"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "20 20 * 6 6 * + p",
+        "meaning": {
+          "ja": "計算結果は 436"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "12 4 1 + - p",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "21 3 + 8 2 + * p",
+        "meaning": {
+          "ja": "計算結果は 240"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "18 7 - 2 + p",
+        "meaning": {
+          "ja": "計算結果は 13"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "19 4 2 * * p",
+        "meaning": {
+          "ja": "計算結果は 152"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "8 1 - p",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "21 21 * 5 5 * - p",
+        "meaning": {
+          "ja": "計算結果は 416"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "15 6 3 + + p",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "bc",
+    "name": {
+      "ja": "bc"
+    },
+    "rank": 148,
+    "tags": ["code", "shell", "classic", "focus"],
+    "samples": [
+      {
+        "text": "scale=0; (17 + 6)",
+        "meaning": {
+          "ja": "計算結果は 23"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (21 - 3)",
+        "meaning": {
+          "ja": "計算結果は 18"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (19 * 7)",
+        "meaning": {
+          "ja": "計算結果は 133"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((15 + 6) * 3)",
+        "meaning": {
+          "ja": "計算結果は 63"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (18 + (3 * 2))",
+        "meaning": {
+          "ja": "計算結果は 24"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((24 * 1) - 4)",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((14 - 3) * (3 + 1))",
+        "meaning": {
+          "ja": "計算結果は 44"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((12 * 12) + (5 * 5))",
+        "meaning": {
+          "ja": "計算結果は 169"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (25 - (5 + 1))",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((24 + 2) * (8 + 2))",
+        "meaning": {
+          "ja": "計算結果は 260"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((24 - 8) + 3)",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (22 * (7 * 1))",
+        "meaning": {
+          "ja": "計算結果は 154"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (6 - 1)",
+        "meaning": {
+          "ja": "計算結果は 5"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; ((13 * 13) - (4 * 4))",
+        "meaning": {
+          "ja": "計算結果は 153"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "scale=0; (16 + (4 + 1))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "smtlib",
+    "name": {
+      "ja": "SMT-LIB"
+    },
+    "rank": 149,
+    "tags": ["code", "logic", "declarative", "modern", "focus"],
+    "samples": [
+      {
+        "text": "(simplify (+ 13 6))",
+        "meaning": {
+          "ja": "計算結果は 19"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (- 18 2))",
+        "meaning": {
+          "ja": "計算結果は 16"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (* 18 5))",
+        "meaning": {
+          "ja": "計算結果は 90"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (* (+ 16 4) 1))",
+        "meaning": {
+          "ja": "計算結果は 20"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (+ 12 (* 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 15"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (- (* 12 2) 3))",
+        "meaning": {
+          "ja": "計算結果は 21"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (* (- 23 3) (+ 3 1)))",
+        "meaning": {
+          "ja": "計算結果は 80"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (+ (* 22 22) (* 3 3)))",
+        "meaning": {
+          "ja": "計算結果は 493"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (- 24 (+ 6 1)))",
+        "meaning": {
+          "ja": "計算結果は 17"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (* (+ 24 2) (+ 5 2)))",
+        "meaning": {
+          "ja": "計算結果は 182"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (+ (- 15 6) 2))",
+        "meaning": {
+          "ja": "計算結果は 11"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (* 25 (* 8 2)))",
+        "meaning": {
+          "ja": "計算結果は 400"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (- 8 1))",
+        "meaning": {
+          "ja": "計算結果は 7"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (- (* 18 18) (* 5 5)))",
+        "meaning": {
+          "ja": "計算結果は 299"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "(simplify (+ 21 (+ 7 2)))",
+        "meaning": {
+          "ja": "計算結果は 30"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "brainfuck",
+    "name": {
+      "ja": "Brainfuck"
+    },
+    "rank": 20,
+    "tags": ["code", "eso", "cell", "low", "classic", "bf"],
+    "samples": [
+      {
+        "text": "+++++.",
+        "meaning": {
+          "ja": "値 5 のバイトを出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": ",.",
+        "meaning": {
+          "ja": "1 バイト読んで出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "[-]",
+        "meaning": {
+          "ja": "現在のセルをゼロにする"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "+++>++",
+        "meaning": {
+          "ja": "最初のセルを 3、右隣を 2 にする"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "++[>+++<-]>.",
+        "meaning": {
+          "ja": "値 6 のバイトを出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "+[.]",
+        "meaning": {
+          "ja": "値 1 を出力し続ける"
+        },
+        "kind": "program"
+      },
+      {
+        "text": ",[.,]",
+        "meaning": {
+          "ja": "ゼロが来るまで入力を出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "++++++++[>++++++++<-]>+.",
+        "meaning": {
+          "ja": "文字 A を出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "++++[>++<-]",
+        "meaning": {
+          "ja": "右隣のセルに 8 を作る"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "+>+>+",
+        "meaning": {
+          "ja": "連続する 3 セルを 1 にする"
+        },
+        "kind": "program"
+      },
+      {
+        "text": ">>>>",
+        "meaning": {
+          "ja": "ポインタを右へ 4 セル移す"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "++++++++++..",
+        "meaning": {
+          "ja": "改行コード LF を 2 回出力する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "+++[>+>+<<-]",
+        "meaning": {
+          "ja": "右の 2 セルに 3 を複製する"
+        },
+        "kind": "program"
+      },
+      {
+        "text": "++++++[>++++++++<-]>.",
+        "meaning": {
+          "ja": "数字の文字 0 を出力する"
+        },
+        "kind": "program"
+      }
+    ],
+    "source": "https://esolangs.org/wiki/Brainfuck"
+  },
+  {
+    "id": "html",
+    "name": {
+      "ja": "HTML"
+    },
+    "rank": 3,
+    "tags": ["markup", "web", "classic", "focus"],
+    "samples": [
+      {
+        "text": "<h2>Orbit</h2>",
+        "meaning": {
+          "ja": "第 2 レベルの見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<em>nova</em>",
+        "meaning": {
+          "ja": "語句を強調する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<ol><li>sky</li></ol>",
+        "meaning": {
+          "ja": "順序のあるリスト"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<a href=\"/map\">Map</a>",
+        "meaning": {
+          "ja": "別のページへのリンク"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<input type=\"date\">",
+        "meaning": {
+          "ja": "日付の入力欄"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<img alt=\"星\" src=\"star.png\">",
+        "meaning": {
+          "ja": "代替テキスト付きの画像"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<details open><summary>?</summary>x</details>",
+        "meaning": {
+          "ja": "初期状態で開いた折り畳み欄"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<progress value=\"3\" max=\"4\"></progress>",
+        "meaning": {
+          "ja": "75% の進捗"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<blockquote>Sky</blockquote>",
+        "meaning": {
+          "ja": "ブロック単位の引用"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<audio controls src=\"s.wav\"></audio>",
+        "meaning": {
+          "ja": "操作ボタンのある音声プレーヤー"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<table><tr><td>4</td></tr></table>",
+        "meaning": {
+          "ja": "1 行 1 列の表"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<textarea rows=\"3\"></textarea>",
+        "meaning": {
+          "ja": "3 行のテキスト入力欄"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<button disabled>Go</button>",
+        "meaning": {
+          "ja": "無効化されたボタン"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<ruby>空<rt>そら</rt></ruby>",
+        "meaning": {
+          "ja": "読み仮名付きの文字"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "markdown",
+    "name": {
+      "ja": "Markdown"
+    },
+    "rank": 29,
+    "tags": ["markup", "doc", "modern", "focus"],
+    "samples": [
+      {
+        "text": "## Comet",
+        "meaning": {
+          "ja": "第 2 レベルの見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "**nova**",
+        "meaning": {
+          "ja": "強い強調"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[map](/map)",
+        "meaning": {
+          "ja": "ページへのリンク"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "![sun](sun.png)",
+        "meaning": {
+          "ja": "画像の埋め込み"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "> orbit",
+        "meaning": {
+          "ja": "引用のブロック"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---",
+        "meaning": {
+          "ja": "区切り線"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "_sky_",
+        "meaning": {
+          "ja": "語句の強調"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "1. star",
+        "meaning": {
+          "ja": "順序付きリストの先頭"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "- cloud",
+        "meaning": {
+          "ja": "箇条書きの項目"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "### Note",
+        "meaning": {
+          "ja": "第 3 レベルの見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<https://example.org>",
+        "meaning": {
+          "ja": "URL の自動リンク"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\*star\\*",
+        "meaning": {
+          "ja": "星印を文字として表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[ref]: /info",
+        "meaning": {
+          "ja": "参照リンクの定義"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "# Paper",
+        "meaning": {
+          "ja": "最上位の見出し"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "latex",
+    "name": {
+      "ja": "LaTeX"
+    },
+    "rank": 9,
+    "tags": ["markup", "doc", "math", "classic", "focus"],
+    "samples": [
+      {
+        "text": "\\frac{a}{b}",
+        "meaning": {
+          "ja": "a を分子、b を分母とする分数"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\sqrt[3]{x}",
+        "meaning": {
+          "ja": "x の立方根"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\sum_{i=1}^n i",
+        "meaning": {
+          "ja": "1 から n までの和"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\int_0^1 x\\,dx",
+        "meaning": {
+          "ja": "区間 0 から 1 の定積分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\textbf{Hi}",
+        "meaning": {
+          "ja": "太字のテキスト"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\begin{itemize}\\item A\\end{itemize}",
+        "meaning": {
+          "ja": "箇条書き"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\section{Sky}",
+        "meaning": {
+          "ja": "節の見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\footnote{Note}",
+        "meaning": {
+          "ja": "脚注"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\overline{AB}",
+        "meaning": {
+          "ja": "AB の上に横線を引く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\binom{n}{k}",
+        "meaning": {
+          "ja": "二項係数"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\lim_{x\\to0} f(x)",
+        "meaning": {
+          "ja": "x がゼロに近づくときの極限"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\vec{v}",
+        "meaning": {
+          "ja": "ベクトルを表す矢印"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\prod_{k=1}^n k",
+        "meaning": {
+          "ja": "1 から n までの総積"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\newcommand{\\sky}{Blue}",
+        "meaning": {
+          "ja": "新しい命令を定義する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "css",
+    "name": {
+      "ja": "CSS"
+    },
+    "rank": 16,
+    "tags": ["markup", "web", "style", "declarative", "classic", "focus"],
+    "samples": [
+      {
+        "text": "p { color: tomato; }",
+        "meaning": {
+          "ja": "段落の文字色を変更する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".row { display: flex; }",
+        "meaning": {
+          "ja": "フレックスコンテナにする"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#tag { opacity: .5; }",
+        "meaning": {
+          "ja": "半透明にする"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "h1 { font-size: 3rem; }",
+        "meaning": {
+          "ja": "見出しの文字サイズを指定する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "button:hover { background: gold; }",
+        "meaning": {
+          "ja": "ポインタを重ねたボタンの背景を金色にする"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".dot { border-radius: 50%; }",
+        "meaning": {
+          "ja": "角を丸める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "a { text-decoration: none; }",
+        "meaning": {
+          "ja": "リンクの下線などを外す"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".box { padding: 2em; }",
+        "meaning": {
+          "ja": "内側の余白を設定する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "p + p { margin-top: 1em; }",
+        "meaning": {
+          "ja": "直後に続く段落の上に余白を置く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "input:focus { outline: 2px solid; }",
+        "meaning": {
+          "ja": "フォーカスされた入力欄に輪郭線を付ける"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".bin { overflow: hidden; }",
+        "meaning": {
+          "ja": "はみ出した部分を隠す"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".pic { transform: rotate(30deg); }",
+        "meaning": {
+          "ja": "30 度回転させる"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": ".rail { position: sticky; top: 0; }",
+        "meaning": {
+          "ja": "スクロール時に上端に留める"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "svg",
+    "name": {
+      "ja": "SVG"
+    },
+    "rank": 155,
+    "tags": ["markup", "graphics", "web", "declarative", "classic", "focus"],
+    "samples": [
+      {
+        "text": "<circle r=\"8\"/>",
+        "meaning": {
+          "ja": "半径 8 の円"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<rect width=\"2\" height=\"3\"/>",
+        "meaning": {
+          "ja": "幅 2、高さ 3 の長方形"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<path d=\"M0 0 L5 5\"/>",
+        "meaning": {
+          "ja": "原点から斜めに伸びる線分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<g fill=\"red\"></g>",
+        "meaning": {
+          "ja": "赤い塗りを指定したグループ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<text x=\"8\" y=\"9\">X</text>",
+        "meaning": {
+          "ja": "座標を指定して文字を配置する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<ellipse rx=\"8\" ry=\"4\"/>",
+        "meaning": {
+          "ja": "横長の楕円"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<polygon points=\"0,0 5,0 3,4\"/>",
+        "meaning": {
+          "ja": "三角形"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<linearGradient id=\"a\"/>",
+        "meaning": {
+          "ja": "線形グラデーションの定義"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<use href=\"#pin\"/>",
+        "meaning": {
+          "ja": "既存の図形を参照する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<path d=\"M2 3 h8\"/>",
+        "meaning": {
+          "ja": "右に 8 進む線分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<path d=\"M0 0 v5\"/>",
+        "meaning": {
+          "ja": "下へ 5 進む線分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<g transform=\"scale(2)\"></g>",
+        "meaning": {
+          "ja": "子要素を縦横 2 倍に拡大する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "mathml",
+    "name": {
+      "ja": "MathML"
+    },
+    "rank": 156,
+    "tags": ["markup", "web", "math", "classic", "focus"],
+    "samples": [
+      {
+        "text": "<mi>x</mi>",
+        "meaning": {
+          "ja": "識別子 x"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mn>27</mn>",
+        "meaning": {
+          "ja": "数値 27"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mo>+</mo>",
+        "meaning": {
+          "ja": "加算演算子"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<msup><mi>a</mi><mn>2</mn></msup>",
+        "meaning": {
+          "ja": "a の二乗"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<msub><mi>x</mi><mn>1</mn></msub>",
+        "meaning": {
+          "ja": "下付き添字 1 の x"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mfrac><mn>2</mn><mn>3</mn></mfrac>",
+        "meaning": {
+          "ja": "3 分の 2"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<msqrt><mi>y</mi></msqrt>",
+        "meaning": {
+          "ja": "y の平方根"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mroot><mi>x</mi><mn>3</mn></mroot>",
+        "meaning": {
+          "ja": "x の立方根"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mtext>if</mtext>",
+        "meaning": {
+          "ja": "数式中の通常テキスト"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow>",
+        "meaning": {
+          "ja": "a と b の和をグループ化する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mspace width=\"2em\"/>",
+        "meaning": {
+          "ja": "幅 2 em の空白"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<mphantom><mi>x</mi></mphantom>",
+        "meaning": {
+          "ja": "x の寸法を保って非表示にする"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "bbcode",
+    "name": {
+      "ja": "BBCode"
+    },
+    "rank": 157,
+    "tags": ["markup", "web", "doc", "classic", "focus"],
+    "samples": [
+      {
+        "text": "[b]moon[/b]",
+        "meaning": {
+          "ja": "太字"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[i]sky[/i]",
+        "meaning": {
+          "ja": "斜体"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[url=/]Home[/url]",
+        "meaning": {
+          "ja": "リンク"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[img]a.png[/img]",
+        "meaning": {
+          "ja": "画像の埋め込み"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[quote]why[/quote]",
+        "meaning": {
+          "ja": "引用文"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[code]x+1[/code]",
+        "meaning": {
+          "ja": "コードを表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[u]ink[/u]",
+        "meaning": {
+          "ja": "下線"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[s]book[/s]",
+        "meaning": {
+          "ja": "取り消し線"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[color=blue]b[/color]",
+        "meaning": {
+          "ja": "青い文字"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[size=18]star[/size]",
+        "meaning": {
+          "ja": "文字サイズを指定する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[list][*]a[*]b[/list]",
+        "meaning": {
+          "ja": "箇条書き"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[center]X[/center]",
+        "meaning": {
+          "ja": "中央揃え"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "typst",
+    "name": {
+      "ja": "Typst"
+    },
+    "rank": 158,
+    "tags": ["markup", "doc", "modern", "focus"],
+    "samples": [
+      {
+        "text": "= Moon",
+        "meaning": {
+          "ja": "最上位の見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "== Tide",
+        "meaning": {
+          "ja": "第 2 レベルの見出し"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#text(red)[Moon]",
+        "meaning": {
+          "ja": "赤い文字"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#strong[Orbit]",
+        "meaning": {
+          "ja": "強い強調"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#emph[Glow]",
+        "meaning": {
+          "ja": "語句の強調"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#image(\"sky.png\")",
+        "meaning": {
+          "ja": "画像の埋め込み"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#pagebreak()",
+        "meaning": {
+          "ja": "強制改ページ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#align(center)[A]",
+        "meaning": {
+          "ja": "中央揃え"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#underline[abc]",
+        "meaning": {
+          "ja": "下線"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#strike[zzz]",
+        "meaning": {
+          "ja": "取り消し線"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#let n = 5",
+        "meaning": {
+          "ja": "名前に値を束縛する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#grid(columns: 2, [A], [B])",
+        "meaning": {
+          "ja": "2 列のグリッド"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "#text(18pt)[Day]",
+        "meaning": {
+          "ja": "文字サイズを 18 ポイントにする"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "json",
+    "name": {
+      "ja": "JSON"
+    },
+    "rank": 33,
+    "tags": ["data", "declarative", "config", "focus"],
+    "samples": [
+      {
+        "text": "{\"pages\": 3}",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"stars\": 9}",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"title\": \"Luna\"}",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"speed\": 2.5}",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"active\": true}",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"level\": 4}",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"color\": \"lime\"}",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"retry\": false}",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"score\": 500}",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"tag\": \"sky\"}",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"count\": 0}",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"width\": 720}",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"height\": 400}",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{\"note\": \"ok\"}",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "yaml",
+    "name": {
+      "ja": "YAML"
+    },
+    "rank": 160,
+    "tags": ["data", "declarative", "config", "focus"],
+    "samples": [
+      {
+        "text": "---\npages: 3",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nstars: 9",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\ntitle: \"Luna\"",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nspeed: 2.5",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nactive: true",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nlevel: 4",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\ncolor: \"lime\"",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nretry: false",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nscore: 500",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\ntag: \"sky\"",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\ncount: 0",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nwidth: 720",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nheight: 400",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "---\nnote: \"ok\"",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "toml",
+    "name": {
+      "ja": "TOML"
+    },
+    "rank": 161,
+    "tags": ["data", "declarative", "config", "focus"],
+    "samples": [
+      {
+        "text": "[game]\npages = 3",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nstars = 9",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\ntitle = \"Luna\"",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nspeed = 2.5",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nactive = true",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nlevel = 4",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\ncolor = \"lime\"",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nretry = false",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nscore = 500",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\ntag = \"sky\"",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\ncount = 0",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nwidth = 720",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nheight = 400",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[game]\nnote = \"ok\"",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "xml",
+    "name": {
+      "ja": "XML"
+    },
+    "rank": 162,
+    "tags": ["data", "declarative", "markup", "web", "focus"],
+    "samples": [
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><pages>3</pages></game>",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><stars>9</stars></game>",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><title>Luna</title></game>",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><speed>2.5</speed></game>",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><active>true</active></game>",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><level>4</level></game>",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><color>lime</color></game>",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><retry>false</retry></game>",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><score>500</score></game>",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><tag>sky</tag></game>",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><count>0</count></game>",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><width>720</width></game>",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><height>400</height></game>",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "<?xml version=\"1.0\"?>\n<game><note>ok</note></game>",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "ini",
+    "name": {
+      "ja": "INI"
+    },
+    "rank": 163,
+    "tags": ["data", "declarative", "config", "focus"],
+    "samples": [
+      {
+        "text": "[prefs]\npages=3",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nstars=9",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\ntitle=Luna",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nspeed=2.5",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nactive=true",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nlevel=4",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\ncolor=lime",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nretry=false",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nscore=500",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\ntag=sky",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\ncount=0",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nwidth=720",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nheight=400",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[prefs]\nnote=ok",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "json5",
+    "name": {
+      "ja": "JSON5"
+    },
+    "rank": 164,
+    "tags": ["data", "declarative", "config", "focus"],
+    "samples": [
+      {
+        "text": "{ pages: 3, }",
+        "meaning": {
+          "ja": "ページ数を 3 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ stars: 9, }",
+        "meaning": {
+          "ja": "星の数を 9 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ title: \"Luna\", }",
+        "meaning": {
+          "ja": "タイトルを Luna と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ speed: 2.5, }",
+        "meaning": {
+          "ja": "速度を 2.5 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ active: true, }",
+        "meaning": {
+          "ja": "有効かどうかを true と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ level: 4, }",
+        "meaning": {
+          "ja": "レベルを 4 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ color: \"lime\", }",
+        "meaning": {
+          "ja": "色を lime と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ retry: false, }",
+        "meaning": {
+          "ja": "再試行するかどうかを false と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ score: 500, }",
+        "meaning": {
+          "ja": "得点を 500 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ tag: \"sky\", }",
+        "meaning": {
+          "ja": "タグを sky と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ count: 0, }",
+        "meaning": {
+          "ja": "個数を 0 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ width: 720, }",
+        "meaning": {
+          "ja": "幅を 720 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ height: 400, }",
+        "meaning": {
+          "ja": "高さを 400 と記述する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "{ note: \"ok\", }",
+        "meaning": {
+          "ja": "メモを ok と記述する"
+        },
+        "kind": "snippet"
+      }
+    ]
+  },
+  {
+    "id": "lambda",
+    "name": {
+      "ja": "ラムダ計算"
+    },
+    "rank": 5,
+    "tags": ["math", "logic", "functional", "classic", "focus"],
+    "samples": [
+      {
+        "text": "λx.x",
+        "meaning": {
+          "ja": "引数をそのまま返す恒等関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λx.λy.x",
+        "meaning": {
+          "ja": "第 1 引数を返す関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λx.λy.y",
+        "meaning": {
+          "ja": "第 2 引数を返す関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λx.x x",
+        "meaning": {
+          "ja": "引数をそれ自身に適用する関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "(λx.x) y",
+        "meaning": {
+          "ja": "簡約すると y になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λf.λx.f (f x)",
+        "meaning": {
+          "ja": "チャーチ数の 2"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λf.λx.f (f (f x))",
+        "meaning": {
+          "ja": "チャーチ数の 3"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λf.λg.λx.f (g x)",
+        "meaning": {
+          "ja": "関数合成"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "(λx.x x) (λx.x x)",
+        "meaning": {
+          "ja": "自分自身に簡約され続ける Ω"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "(λx.λy.x) a b",
+        "meaning": {
+          "ja": "簡約すると a になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "(λx.λy.y) c d",
+        "meaning": {
+          "ja": "簡約すると d になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λf.λx.x",
+        "meaning": {
+          "ja": "チャーチ数の 0"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λf.λx.f x",
+        "meaning": {
+          "ja": "チャーチ数の 1"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "λx.λy.λz.x z (y z)",
+        "meaning": {
+          "ja": "S コンビネータ"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "hilbert",
+    "name": {
+      "ja": "ヒルベルト流証明体系"
+    },
+    "rank": 37,
+    "tags": ["math", "logic", "proof", "classic", "focus"],
+    "samples": [
+      {
+        "text": "⊢ A → (B → A)",
+        "meaning": {
+          "ja": "前提を追加しても A を保持できる公理図式"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ (A → (B → C)) → ((A → B) → (A → C))",
+        "meaning": {
+          "ja": "含意を分配する公理図式"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A, A → B ⊢ B",
+        "meaning": {
+          "ja": "モーダスポネンスによる B の導出"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ (¬B → ¬A) → (A → B)",
+        "meaning": {
+          "ja": "対偶から元の含意を導く古典的図式"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ A → A",
+        "meaning": {
+          "ja": "自己含意の定理"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ (A ∧ B) → A",
+        "meaning": {
+          "ja": "連言から左項を得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ (A ∧ B) → B",
+        "meaning": {
+          "ja": "連言から右項を得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ A → (A ∨ B)",
+        "meaning": {
+          "ja": "A から選言を作る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ B → (A ∨ B)",
+        "meaning": {
+          "ja": "B から選言を作る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ A → (B → (A ∧ B))",
+        "meaning": {
+          "ja": "含意を使った連言の導入"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ ¬¬A → A",
+        "meaning": {
+          "ja": "二重否定の除去"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ A → ¬¬A",
+        "meaning": {
+          "ja": "二重否定の導入"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ ⊥ → A",
+        "meaning": {
+          "ja": "矛盾から任意の命題を導く"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ A ∨ ¬A",
+        "meaning": {
+          "ja": "排中律"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "newton",
+    "name": {
+      "ja": "ニュートンのドット記法"
+    },
+    "rank": 28,
+    "tags": ["math", "calculus", "classic", "focus"],
+    "samples": [
+      {
+        "text": "ẋ",
+        "meaning": {
+          "ja": "位置 x の時間微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ẍ",
+        "meaning": {
+          "ja": "位置 x の 2 階時間微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "x⃛",
+        "meaning": {
+          "ja": "位置 x の 3 階時間微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "v̇",
+        "meaning": {
+          "ja": "速度 v の時間変化率"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "θ̇",
+        "meaning": {
+          "ja": "角度 θ の時間変化率"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "θ̈",
+        "meaning": {
+          "ja": "角加速度"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Ė",
+        "meaning": {
+          "ja": "エネルギー E の時間変化率"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "mẍ = F",
+        "meaning": {
+          "ja": "質量と加速度の積が力になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "q̇ = I",
+        "meaning": {
+          "ja": "電荷の時間変化率が電流に等しい"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ṗ = F",
+        "meaning": {
+          "ja": "運動量の時間変化率が力に等しい"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ẋ = 0",
+        "meaning": {
+          "ja": "x がその瞬間に変化していない"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ẍ + ω²x = 0",
+        "meaning": {
+          "ja": "単振動の運動方程式"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ṙ",
+        "meaning": {
+          "ja": "半径 r の時間変化率"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Ḣ",
+        "meaning": {
+          "ja": "H の時間に関する 1 階微分"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "leibniz",
+    "name": {
+      "ja": "ライプニッツの微分記法"
+    },
+    "rank": 168,
+    "tags": ["math", "calculus", "classic", "focus"],
+    "samples": [
+      {
+        "text": "dy/dx",
+        "meaning": {
+          "ja": "y の x による微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d²y/dx²",
+        "meaning": {
+          "ja": "y の x による 2 階微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d³s/dt³",
+        "meaning": {
+          "ja": "s の時間による 3 階微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "dy/dx = (dy/du)(du/dx)",
+        "meaning": {
+          "ja": "合成関数の微分則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(x²)/dx = 2x",
+        "meaning": {
+          "ja": "二乗の微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(uv) = u dv + v du",
+        "meaning": {
+          "ja": "積の微分則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(sin x)/dx = cos x",
+        "meaning": {
+          "ja": "正弦の導関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(ln x)/dx = 1/x",
+        "meaning": {
+          "ja": "自然対数の導関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "dC/dx = 0",
+        "meaning": {
+          "ja": "定数 C の微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(eˣ)/dx = eˣ",
+        "meaning": {
+          "ja": "自然指数関数の微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "d(1/x)/dx = −1/x²",
+        "meaning": {
+          "ja": "逆数の微分"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "dⁿf/dxⁿ",
+        "meaning": {
+          "ja": "f の n 階導関数"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "set",
+    "name": {
+      "ja": "集合論の記法"
+    },
+    "rank": 38,
+    "tags": ["math", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "x ∈ A",
+        "meaning": {
+          "ja": "x は A の要素"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ⊆ B",
+        "meaning": {
+          "ja": "A は B の部分集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ∩ B",
+        "meaning": {
+          "ja": "両方に属する要素の集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ∪ B",
+        "meaning": {
+          "ja": "少なくとも一方に属する要素の集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ∖ B",
+        "meaning": {
+          "ja": "A に属し B に属さない要素の集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A × B",
+        "meaning": {
+          "ja": "A と B の直積"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∅",
+        "meaning": {
+          "ja": "要素のない集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "𝒫(A)",
+        "meaning": {
+          "ja": "A の全部分集合からなる集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "x ∉ B",
+        "meaning": {
+          "ja": "x は B の要素ではない"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ⊊ B",
+        "meaning": {
+          "ja": "A は B の真部分集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A △ B",
+        "meaning": {
+          "ja": "どちらか一方だけに属する要素の集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{n ∈ ℕ : n > 2}",
+        "meaning": {
+          "ja": "2 より大きな自然数の集合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⋃ᵢ Aᵢ",
+        "meaning": {
+          "ja": "集合族の和集合"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "predicate",
+    "name": {
+      "ja": "一階述語論理"
+    },
+    "rank": 170,
+    "tags": ["math", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "∀x P(x)",
+        "meaning": {
+          "ja": "すべての x が P を満たす"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∃x Q(x)",
+        "meaning": {
+          "ja": "Q を満たす x が存在する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "¬∃x P(x)",
+        "meaning": {
+          "ja": "P を満たす x は存在しない"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x∃y R(x,y)",
+        "meaning": {
+          "ja": "各 x について関係 R にある y が存在する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∃y∀x R(x,y)",
+        "meaning": {
+          "ja": "すべての x に共通する y が存在する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x (P(x) → Q(x))",
+        "meaning": {
+          "ja": "P ならば必ず Q である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∃x (P(x) ∧ ¬Q(x))",
+        "meaning": {
+          "ja": "P だが Q でないものがある"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x x = x",
+        "meaning": {
+          "ja": "等号の反射律"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∃x∃y ¬(x = y)",
+        "meaning": {
+          "ja": "異なる 2 要素がある"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x∀y (R(x,y) → R(y,x))",
+        "meaning": {
+          "ja": "二項関係の対称性"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x ¬R(x,x)",
+        "meaning": {
+          "ja": "関係 R は非反射的"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∀x (P(x) ↔ Q(x))",
+        "meaning": {
+          "ja": "P と Q は同じ対象に成り立つ"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "modal",
+    "name": {
+      "ja": "様相論理"
+    },
+    "rank": 171,
+    "tags": ["math", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "□P",
+        "meaning": {
+          "ja": "P は必然的である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "◇P",
+        "meaning": {
+          "ja": "P は可能である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "¬◇P",
+        "meaning": {
+          "ja": "P は不可能である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "◇¬P",
+        "meaning": {
+          "ja": "P が偽である可能性がある"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "□(P → Q)",
+        "meaning": {
+          "ja": "P ならば Q が必然的に成り立つ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "□P → P",
+        "meaning": {
+          "ja": "公理 T"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "□P → □□P",
+        "meaning": {
+          "ja": "公理 4"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "◇P → □◇P",
+        "meaning": {
+          "ja": "公理 5"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "□P → ◇P",
+        "meaning": {
+          "ja": "公理 D"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "P → □◇P",
+        "meaning": {
+          "ja": "公理 B"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "□(P → Q) → (□P → □Q)",
+        "meaning": {
+          "ja": "公理 K"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "◇P ∧ ◇¬P",
+        "meaning": {
+          "ja": "P とその否定がともに可能"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "ltl",
+    "name": {
+      "ja": "線形時相論理 LTL"
+    },
+    "rank": 172,
+    "tags": ["math", "logic", "proof", "focus"],
+    "samples": [
+      {
+        "text": "G p",
+        "meaning": {
+          "ja": "今後常に p が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "F p",
+        "meaning": {
+          "ja": "いずれ p が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "X p",
+        "meaning": {
+          "ja": "次の時点で p が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "p U q",
+        "meaning": {
+          "ja": "q が成立するまで p が成立し、いずれ q となる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "G F p",
+        "meaning": {
+          "ja": "p が何度でも成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "F G p",
+        "meaning": {
+          "ja": "ある時点からずっと p が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "G (p → F q)",
+        "meaning": {
+          "ja": "p のたびにいずれ q が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "G ¬p",
+        "meaning": {
+          "ja": "p は一度も成立しない"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "F (p ∧ q)",
+        "meaning": {
+          "ja": "いずれ p と q が同時に成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "X X p",
+        "meaning": {
+          "ja": "2 ステップ後に p が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "G (p → X q)",
+        "meaning": {
+          "ja": "p の次には必ず q が成立する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "¬F ¬p",
+        "meaning": {
+          "ja": "p が偽になる時点は存在しない"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "dirac",
+    "name": {
+      "ja": "ディラックのブラケット記法"
+    },
+    "rank": 173,
+    "tags": ["math", "science", "classic", "focus"],
+    "samples": [
+      {
+        "text": "⟨φ∣ψ⟩",
+        "meaning": {
+          "ja": "状態 φ と ψ の内積"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∣ψ⟩",
+        "meaning": {
+          "ja": "ケットベクトル"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⟨ψ∣",
+        "meaning": {
+          "ja": "ブラベクトル"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∣0⟩⟨0∣",
+        "meaning": {
+          "ja": "基底状態 0 への射影"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⟨ψ∣A∣ψ⟩",
+        "meaning": {
+          "ja": "正規化した状態 ψ における A の期待値"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⟨0∣1⟩ = 0",
+        "meaning": {
+          "ja": "2 つの基底状態が直交する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⟨ψ∣ψ⟩ = 1",
+        "meaning": {
+          "ja": "状態 ψ の正規化条件"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∣0⟩ ⊗ ∣1⟩",
+        "meaning": {
+          "ja": "2 状態のテンソル積"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∣+⟩ = (∣0⟩ + ∣1⟩)/√2",
+        "meaning": {
+          "ja": "同位相の等重ね合わせ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⟨x∣ψ⟩",
+        "meaning": {
+          "ja": "位置表示での波動関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A∣a⟩ = a∣a⟩",
+        "meaning": {
+          "ja": "作用素 A の固有値方程式"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∣ψ⟩⟨φ∣",
+        "meaning": {
+          "ja": "ケットとブラの外積"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "category",
+    "name": {
+      "ja": "圏論の記法"
+    },
+    "rank": 174,
+    "tags": ["math", "functional", "classic", "focus"],
+    "samples": [
+      {
+        "text": "f : A ⟶ B",
+        "meaning": {
+          "ja": "A から B への射"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "g ∘ f",
+        "meaning": {
+          "ja": "先に f、次に g を適用する合成射"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "id_A",
+        "meaning": {
+          "ja": "対象 A の恒等射"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Hom(A,B)",
+        "meaning": {
+          "ja": "A から B への射の集合（局所的に小さい圏）"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "F : 𝒞 ⟶ 𝒟",
+        "meaning": {
+          "ja": "圏の間の関手"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "α : F ⇒ G",
+        "meaning": {
+          "ja": "関手 F から G への自然変換"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "𝒞ᵒᵖ",
+        "meaning": {
+          "ja": "圏 𝒞 の反対圏"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "F ⊣ G",
+        "meaning": {
+          "ja": "F は G の左随伴"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ⨿ B",
+        "meaning": {
+          "ja": "対象 A と B の余積"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "A ×ₛ B",
+        "meaning": {
+          "ja": "S 上の引き戻し"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "lim D",
+        "meaning": {
+          "ja": "図式 D の極限"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "colim D",
+        "meaning": {
+          "ja": "図式 D の余極限"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "ski",
+    "name": {
+      "ja": "SKI コンビネータ計算"
+    },
+    "rank": 175,
+    "tags": ["math", "functional", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "I a → a",
+        "meaning": {
+          "ja": "恒等規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "K x y → x",
+        "meaning": {
+          "ja": "第 2 引数を捨てる規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S f g x → f x (g x)",
+        "meaning": {
+          "ja": "引数を 2 か所に渡す規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S K K",
+        "meaning": {
+          "ja": "恒等関数と同じ振る舞い"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "K I a b",
+        "meaning": {
+          "ja": "簡約結果は b"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S I I x",
+        "meaning": {
+          "ja": "x の自己適用"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "I (K x) y",
+        "meaning": {
+          "ja": "簡約結果は x"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "K (I a) b",
+        "meaning": {
+          "ja": "簡約結果は a"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "I I I",
+        "meaning": {
+          "ja": "簡約結果は I"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S (K f) (K g) z",
+        "meaning": {
+          "ja": "簡約結果は f g"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S (K f) I z",
+        "meaning": {
+          "ja": "簡約結果は f z"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "K K I",
+        "meaning": {
+          "ja": "簡約結果は K"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "bnf",
+    "name": {
+      "ja": "バッカス・ナウア記法"
+    },
+    "rank": 176,
+    "tags": ["math", "grammar", "classic", "focus"],
+    "samples": [
+      {
+        "text": "<bit> ::= '0' | '1'",
+        "meaning": {
+          "ja": "ビットを 0 または 1 と定義する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<pair> ::= <x> <y>",
+        "meaning": {
+          "ja": "x と y を順に連結する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<name> ::= <letter>",
+        "meaning": {
+          "ja": "名前を 1 文字に限定する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<list> ::= <item> ',' <list> | <item>",
+        "meaning": {
+          "ja": "空でないコンマ区切りの列"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<sum> ::= <sum> '+' <n> | <n>",
+        "meaning": {
+          "ja": "加算の左再帰規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<sign> ::= '+' | '-'",
+        "meaning": {
+          "ja": "正負どちらかの符号"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<word> ::= 'hi'",
+        "meaning": {
+          "ja": "単語を hi に限定する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<empty> ::= ε",
+        "meaning": {
+          "ja": "空語を生成する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<group> ::= '(' <expr> ')'",
+        "meaning": {
+          "ja": "式を丸括弧で囲む"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<start> ::= <line> <start> | ε",
+        "meaning": {
+          "ja": "行の 0 回以上の反復"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<tag> ::= '[' <name> ']'",
+        "meaning": {
+          "ja": "角括弧で名前を囲む"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "<bool> ::= 'yes' | 'no'",
+        "meaning": {
+          "ja": "真偽を yes と no で表す"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "esperanto",
+    "name": {
+      "ja": "エスペラント"
+    },
+    "rank": 4,
+    "tags": ["conlang", "aux", "classic", "focus"],
+    "samples": [
+      {
+        "text": "La kato dormas.",
+        "meaning": {
+          "ja": "猫が眠っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi amas vin.",
+        "meaning": {
+          "ja": "私はあなたを愛している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ĉu vi trinkas teon?",
+        "meaning": {
+          "ja": "あなたはお茶を飲みますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La suno brilas.",
+        "meaning": {
+          "ja": "太陽が輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ni legas librojn.",
+        "meaning": {
+          "ja": "私たちは本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kie estas la maro?",
+        "meaning": {
+          "ja": "海はどこですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Morgaŭ pluvos.",
+        "meaning": {
+          "ja": "明日は雨が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ŝi havas du hundojn.",
+        "meaning": {
+          "ja": "彼女は犬を 2 匹飼っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La pordo estas blua.",
+        "meaning": {
+          "ja": "ドアは青い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bonan nokton!",
+        "meaning": {
+          "ja": "おやすみなさい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi ne scias.",
+        "meaning": {
+          "ja": "私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Venu ĉi tien!",
+        "meaning": {
+          "ja": "ここに来てください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kiel vi fartas?",
+        "meaning": {
+          "ja": "お元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ili iris hejmen.",
+        "meaning": {
+          "ja": "彼らは家へ帰った。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://lernu.net/gramatiko"
+  },
+  {
+    "id": "lojban",
+    "name": {
+      "ja": "ロジバン（Lojban）"
+    },
+    "rank": 10,
+    "tags": ["conlang", "loglang", "logic", "classic", "focus"],
+    "samples": [
+      {
+        "text": "mi klama",
+        "meaning": {
+          "ja": "私は行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "do citka lo plise",
+        "meaning": {
+          "ja": "あなたはリンゴを食べる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi nelci do",
+        "meaning": {
+          "ja": "私はあなたが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "xu do sipna",
+        "meaning": {
+          "ja": "あなたは眠っていますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "lo mlatu cu xekri",
+        "meaning": {
+          "ja": "猫は黒い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi pinxe lo djacu",
+        "meaning": {
+          "ja": "私は水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "do tavla mi",
+        "meaning": {
+          "ja": "あなたは私に話す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi pu cadzu",
+        "meaning": {
+          "ja": "私は歩いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ma klama",
+        "meaning": {
+          "ja": "誰が行きますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "lo gerku cu bajra",
+        "meaning": {
+          "ja": "犬が走る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "coi ro do",
+        "meaning": {
+          "ja": "みなさん、こんにちは。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi na jimpe",
+        "meaning": {
+          "ja": "私は理解していない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "lo solri cu glare",
+        "meaning": {
+          "ja": "太陽は熱い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi viska lo cipni",
+        "meaning": {
+          "ja": "私は鳥を見る。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://lojban.org/publications/cll/"
+  },
+  {
+    "id": "tokipona",
+    "name": {
+      "ja": "トキポナ"
+    },
+    "rank": 30,
+    "tags": ["conlang", "art", "minimal", "modern", "focus"],
+    "samples": [
+      {
+        "text": "mi lape.",
+        "meaning": {
+          "ja": "私は眠る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "sina pona.",
+        "meaning": {
+          "ja": "あなたはよい人だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "suno li suli.",
+        "meaning": {
+          "ja": "太陽は大きい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi moku e telo.",
+        "meaning": {
+          "ja": "私は水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "waso li tawa.",
+        "meaning": {
+          "ja": "鳥が移動する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi olin e sina.",
+        "meaning": {
+          "ja": "私はあなたを愛している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ona li lukin e mun.",
+        "meaning": {
+          "ja": "その人は月を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "jan li toki.",
+        "meaning": {
+          "ja": "人が話す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "kala li lon telo.",
+        "meaning": {
+          "ja": "魚が水の中にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi sona ala.",
+        "meaning": {
+          "ja": "私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "o kama!",
+        "meaning": {
+          "ja": "来てください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "tomo mi li lili.",
+        "meaning": {
+          "ja": "私の家は小さい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "kili li loje.",
+        "meaning": {
+          "ja": "果実は赤い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "sina wile e seme?",
+        "meaning": {
+          "ja": "あなたは何が欲しいですか。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://tokipona.org/"
+  },
+  {
+    "id": "arka",
+    "name": {
+      "ja": "アルカ"
+    },
+    "rank": 34,
+    "tags": ["conlang", "art", "world", "cjk", "focus"],
+    "samples": [
+      {
+        "text": "ti et kai",
+        "meaning": {
+          "ja": "あなたは大きい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "la et lif",
+        "meaning": {
+          "ja": "あの人は若い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "an et sor",
+        "meaning": {
+          "ja": "私は背が高い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ti at lif",
+        "meaning": {
+          "ja": "あなたは若かった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "la at kai",
+        "meaning": {
+          "ja": "あの人は大きかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "an sil sor",
+        "meaning": {
+          "ja": "私は背が高くなるだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ti de min",
+        "meaning": {
+          "ja": "あなたは女性ではない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "an de kai",
+        "meaning": {
+          "ja": "私は大きくない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "la tur lif",
+        "meaning": {
+          "ja": "あの人は今は若い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "an en ke",
+        "meaning": {
+          "ja": "私は行かない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ti et sor",
+        "meaning": {
+          "ja": "あなたは背が高い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "la de lif",
+        "meaning": {
+          "ja": "あの人は若くない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "an at min",
+        "meaning": {
+          "ja": "私は女性だった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ti sil kai",
+        "meaning": {
+          "ja": "あなたは大きくなるだろう。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://conlinguistics.org/arka/study_yuli_14.html"
+  },
+  {
+    "id": "lineparine",
+    "name": {
+      "ja": "リパライン語"
+    },
+    "rank": 35,
+    "tags": ["conlang", "art", "world", "cjk", "focus"],
+    "samples": [
+      {
+        "text": "mi klie.",
+        "meaning": {
+          "ja": "私は来る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "co klie.",
+        "meaning": {
+          "ja": "あなたは来る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi knloan ietost.",
+        "meaning": {
+          "ja": "私は水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "co knloan ietost.",
+        "meaning": {
+          "ja": "あなたは水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "larta tydiest.",
+        "meaning": {
+          "ja": "人が行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mion klie.",
+        "meaning": {
+          "ja": "少年が来る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mian klie.",
+        "meaning": {
+          "ja": "少女が来る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "si tydiest niv.",
+        "meaning": {
+          "ja": "彼は行かない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi es larta.",
+        "meaning": {
+          "ja": "私は人間だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "co es annia.",
+        "meaning": {
+          "ja": "あなたは男性だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "larta knloan ietost.",
+        "meaning": {
+          "ja": "人が水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi tydiest jesnyp.",
+        "meaning": {
+          "ja": "私は学校へ行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mian tydiest niv.",
+        "meaning": {
+          "ja": "少女は行かない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mion tydiest jesnyp.",
+        "meaning": {
+          "ja": "少年が学校へ行く。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://migdal.jp/sashimiwiki/翻訳の例文-50-選リパライン語版-3d93"
+  },
+  {
+    "id": "baronh",
+    "name": {
+      "ja": "アーヴ語（Baronh）"
+    },
+    "rank": 36,
+    "tags": ["conlang", "art", "fiction", "world", "cjk", "focus"],
+    "samples": [
+      {
+        "text": "Cluge sa?",
+        "meaning": {
+          "ja": "出会いの挨拶"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Frybarec Gloer Gor Bari",
+        "meaning": {
+          "ja": "アーヴによる人類帝国"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Ath",
+        "meaning": {
+          "ja": "アーヴ文字"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Aip",
+        "meaning": {
+          "ja": "地上人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Byr",
+        "meaning": {
+          "ja": "艦隊"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Datakirl",
+        "meaning": {
+          "ja": "情報処理用の結晶中枢"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Dath",
+        "meaning": {
+          "ja": "通常の三次元空間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Fath",
+        "meaning": {
+          "ja": "平面宇宙"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Flasath",
+        "meaning": {
+          "ja": "時空泡"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Gahorl",
+        "meaning": {
+          "ja": "艦橋"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Isath",
+        "meaning": {
+          "ja": "輸送船"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Kenru",
+        "meaning": {
+          "ja": "軍の学校"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Lartbei",
+        "meaning": {
+          "ja": "王宮"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Labule",
+        "meaning": {
+          "ja": "星界軍"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://crestofthestars.thecomicseries.com/dictionary/"
+  },
+  {
+    "id": "klingon",
+    "name": {
+      "ja": "クリンゴン語"
+    },
+    "rank": 27,
+    "tags": ["conlang", "art", "fiction", "world", "classic", "focus"],
+    "samples": [
+      {
+        "text": "nuqneH",
+        "meaning": {
+          "ja": "何の用だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qapla'",
+        "meaning": {
+          "ja": "成功を。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "qatlho'",
+        "meaning": {
+          "ja": "感謝します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "jIyajbe'",
+        "meaning": {
+          "ja": "私は理解できない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "tlhIngan Hol Dajatlh'a'?",
+        "meaning": {
+          "ja": "クリンゴン語を話しますか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "bIpIv'a'?",
+        "meaning": {
+          "ja": "元気ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "jIghung",
+        "meaning": {
+          "ja": "私は空腹だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "jI'oj",
+        "meaning": {
+          "ja": "私は喉が渇いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Duj vIlegh",
+        "meaning": {
+          "ja": "私は船を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "jIQong",
+        "meaning": {
+          "ja": "私は眠る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "bIjatlh",
+        "meaning": {
+          "ja": "あなたは話す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nuq 'oH ponglIj'e'?",
+        "meaning": {
+          "ja": "あなたの名前は何ですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "HIja'",
+        "meaning": {
+          "ja": "はい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ghobe'",
+        "meaning": {
+          "ja": "いいえ。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://www.kli.org/about-klingon/klingon-phrases/"
+  },
+  {
+    "id": "ido",
+    "name": {
+      "ja": "イド語"
+    },
+    "rank": 184,
+    "tags": ["conlang", "aux", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Me esas kontenta.",
+        "meaning": {
+          "ja": "私は満足している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me amas vu.",
+        "meaning": {
+          "ja": "私はあなたを愛している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vu esas bona.",
+        "meaning": {
+          "ja": "あなたは親切だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me drinkas aquo.",
+        "meaning": {
+          "ja": "私は水を飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me vidas hundo.",
+        "meaning": {
+          "ja": "私は犬を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ni lektas libro.",
+        "meaning": {
+          "ja": "私たちは本を読む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La domo esas granda.",
+        "meaning": {
+          "ja": "家は大きい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La floro esas bela.",
+        "meaning": {
+          "ja": "花は美しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me ne savas.",
+        "meaning": {
+          "ja": "私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona nokto!",
+        "meaning": {
+          "ja": "おやすみなさい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dankon multe!",
+        "meaning": {
+          "ja": "どうもありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "La kato esas nigra.",
+        "meaning": {
+          "ja": "猫は黒い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me skribas letro.",
+        "meaning": {
+          "ja": "私は手紙を書く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vu parolas.",
+        "meaning": {
+          "ja": "あなたは話す。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://www.ido.li/"
+  },
+  {
+    "id": "interlingua",
+    "name": {
+      "ja": "インターリングア"
+    },
+    "rank": 185,
+    "tags": ["conlang", "aux", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Io lege un libro.",
+        "meaning": {
+          "ja": "私は本を読む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le sol brilla.",
+        "meaning": {
+          "ja": "太陽が輝く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tu es mi amico.",
+        "meaning": {
+          "ja": "あなたは私の友人だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le aqua es frigide.",
+        "meaning": {
+          "ja": "水は冷たい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Illes canta.",
+        "meaning": {
+          "ja": "彼らは歌う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Io non sape.",
+        "meaning": {
+          "ja": "私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le porta es aperte.",
+        "meaning": {
+          "ja": "扉は開いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nos ama le musica.",
+        "meaning": {
+          "ja": "私たちは音楽が好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le flor es rubie.",
+        "meaning": {
+          "ja": "花は赤い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bon nocte!",
+        "meaning": {
+          "ja": "おやすみなさい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ubi es le station?",
+        "meaning": {
+          "ja": "駅はどこですか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le casa es parve.",
+        "meaning": {
+          "ja": "家は小さい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Io vide le luna.",
+        "meaning": {
+          "ja": "私は月を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Multe gratias!",
+        "meaning": {
+          "ja": "どうもありがとう。"
+        },
+        "kind": "phrase"
+      }
+    ],
+    "source": "https://www.interlingua.com/"
+  },
+  {
+    "id": "volapuk",
+    "name": {
+      "ja": "ヴォラピュク"
+    },
+    "rank": 186,
+    "tags": ["conlang", "aux", "classic", "focus"],
+    "samples": [
+      {
+        "text": "sol",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mun",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vat",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fil",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tal",
+        "meaning": {
+          "ja": "地面・大地"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "stel",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sil",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mel",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "men",
+        "meaning": {
+          "ja": "人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dom",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bim",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "böd",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fit",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dog",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kat",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buk",
+        "meaning": {
+          "ja": "本"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pük",
+        "meaning": {
+          "ja": "言語"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bel",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "neit",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "del",
+        "meaning": {
+          "ja": "日・昼間"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://volapuk.evertype.com/"
+  },
+  {
+    "id": "lfn",
+    "name": {
+      "ja": "リングア・フランカ・ノバ"
+    },
+    "rank": 187,
+    "tags": ["conlang", "aux", "classic", "focus"],
+    "samples": [
+      {
+        "text": "luna",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "acua",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "foco",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tera",
+        "meaning": {
+          "ja": "地面・大地"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "stele",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sielo",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mar",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uman",
+        "meaning": {
+          "ja": "人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "casa",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arbor",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "avia",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pex",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "can",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gato",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "libro",
+        "meaning": {
+          "ja": "本"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lingua",
+        "meaning": {
+          "ja": "言語"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "monte",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "note",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dia",
+        "meaning": {
+          "ja": "日・昼間"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://elefen.org/disionario/"
+  },
+  {
+    "id": "quenya",
+    "name": {
+      "ja": "クウェンヤ"
+    },
+    "rank": 188,
+    "tags": ["conlang", "art", "fiction", "world", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Anar",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Isil",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nén",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nár",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cemen",
+        "meaning": {
+          "ja": "地面・大地"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "elen",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "menel",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ëar",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Atan",
+        "meaning": {
+          "ja": "人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "coa",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "alda",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aiwë",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lingwë",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "huo",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miu",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parma",
+        "meaning": {
+          "ja": "本"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lambë",
+        "meaning": {
+          "ja": "言語"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oron",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lómë",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aurë",
+        "meaning": {
+          "ja": "日・昼間"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://eldamo.org/"
+  },
+  {
+    "id": "sindarin",
+    "name": {
+      "ja": "シンダール語"
+    },
+    "rank": 189,
+    "tags": ["conlang", "art", "fiction", "world", "classic", "focus"],
+    "samples": [
+      {
+        "text": "Anor",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Ithil",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nen",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naur",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ceven",
+        "meaning": {
+          "ja": "地面・大地"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "êl",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaear",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Adan",
+        "meaning": {
+          "ja": "人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bar",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galadh",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aew",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lim",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hû",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ],
+    "source": "https://eldamo.org/"
+  }
+]

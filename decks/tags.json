@@ -1,0 +1,185 @@
+{
+  "focus": {
+    "ja": "基本セレクト"
+  },
+  "code": {
+    "ja": "プログラミング"
+  },
+  "conlang": {
+    "ja": "人工言語・会話"
+  },
+  "math": {
+    "ja": "数学の記法"
+  },
+  "markup": {
+    "ja": "マークアップ"
+  },
+  "functional": {
+    "ja": "関数型"
+  },
+  "oop": {
+    "ja": "オブジェクト指向"
+  },
+  "logic": {
+    "ja": "論理"
+  },
+  "proof": {
+    "ja": "定理証明"
+  },
+  "loglang": {
+    "ja": "論理言語"
+  },
+  "aux": {
+    "ja": "国際補助語"
+  },
+  "art": {
+    "ja": "芸術言語"
+  },
+  "fiction": {
+    "ja": "フィクション"
+  },
+  "world": {
+    "ja": "架空世界"
+  },
+  "minimal": {
+    "ja": "ミニマル"
+  },
+  "cjk": {
+    "ja": "日本・東アジア"
+  },
+  "eso": {
+    "ja": "難解言語"
+  },
+  "classic": {
+    "ja": "2000年より前"
+  },
+  "modern": {
+    "ja": "2000〜2019年"
+  },
+  "new": {
+    "ja": "2020年以降"
+  },
+  "systems": {
+    "ja": "システム開発"
+  },
+  "web": {
+    "ja": "ウェブ"
+  },
+  "shell": {
+    "ja": "シェル"
+  },
+  "data": {
+    "ja": "データ形式"
+  },
+  "doc": {
+    "ja": "文書"
+  },
+  "config": {
+    "ja": "設定ファイル"
+  },
+  "style": {
+    "ja": "スタイル"
+  },
+  "graphics": {
+    "ja": "図形"
+  },
+  "grammar": {
+    "ja": "形式文法"
+  },
+  "query": {
+    "ja": "クエリ"
+  },
+  "science": {
+    "ja": "科学計算・物理"
+  },
+  "calculus": {
+    "ja": "微積分"
+  },
+  "hardware": {
+    "ja": "ハードウェア"
+  },
+  "typed": {
+    "ja": "静的型付け"
+  },
+  "declarative": {
+    "ja": "宣言型"
+  },
+  "procedural": {
+    "ja": "手続き型"
+  },
+  "script": {
+    "ja": "スクリプト"
+  },
+  "concurrent": {
+    "ja": "並行・並列"
+  },
+  "retro": {
+    "ja": "レトロ"
+  },
+  "macro": {
+    "ja": "マクロ"
+  },
+  "array": {
+    "ja": "配列指向"
+  },
+  "stack": {
+    "ja": "スタック"
+  },
+  "cell": {
+    "ja": "セル"
+  },
+  "low": {
+    "ja": "低水準"
+  },
+  "bf": {
+    "ja": "Brainfuck 系"
+  },
+  "fish": {
+    "ja": "Deadfish 系"
+  },
+  "grid": {
+    "ja": "二次元"
+  },
+  "joke": {
+    "ja": "ジョーク"
+  },
+  "natural": {
+    "ja": "自然言語風"
+  },
+  "theme": {
+    "ja": "テーマあり"
+  },
+  "queue": {
+    "ja": "キュー"
+  },
+  "golf": {
+    "ja": "コードゴルフ"
+  },
+  "rewrite": {
+    "ja": "書き換え系"
+  },
+  "finite": {
+    "ja": "有限オートマトン"
+  },
+  "selfmod": {
+    "ja": "自己書き換え"
+  },
+  "nondeterminism": {
+    "ja": "非決定性"
+  },
+  "random": {
+    "ja": "確率的"
+  },
+  "oisc": {
+    "ja": "単一命令"
+  },
+  "reversible": {
+    "ja": "可逆計算"
+  },
+  "implemented": {
+    "ja": "実装あり（Wiki 分類）"
+  },
+  "turing": {
+    "ja": "チューリング完全（Wiki 分類）"
+  }
+}
