@@ -8,6 +8,8 @@
 
 コード・文・単語・数式・記号から「何語か」「何を意味するか」を当てて遊ぶ、ブラウザー向けのオンライン言語カードゲーム。
 
+**[今すぐ遊ぶ → https://glyph-party.anosatsuk124.icu](https://glyph-party.anosatsuk124.icu)**
+
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
 [![Built with SolidJS](https://img.shields.io/badge/SolidJS-TypeScript-2c4f7c.svg)](https://www.solidjs.com/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers%20%2B%20Durable%20Objects-f38020.svg)](https://developers.cloudflare.com/workers/)
