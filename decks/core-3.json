@@ -5,7 +5,7 @@
       "ja": "Cypher"
     },
     "rank": 140,
-    "tags": ["code", "query", "declarative", "modern", "focus"],
+    "tags": ["code", "query", "declarative", "modern", "focus", "dsl"],
     "samples": [
       {
         "text": "RETURN (17 + 3) AS score",
@@ -120,7 +120,7 @@
       "ja": "XQuery"
     },
     "rank": 141,
-    "tags": ["code", "query", "functional", "markup", "modern", "focus"],
+    "tags": ["code", "query", "functional", "markup", "modern", "focus", "dsl"],
     "samples": [
       {
         "text": "let $v := (20 + 3) return <v>{$v}</v>",
@@ -235,7 +235,7 @@
       "ja": "XPath"
     },
     "rank": 142,
-    "tags": ["code", "query", "markup", "classic", "focus"],
+    "tags": ["code", "query", "markup", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "string((19 + 3))",
@@ -350,7 +350,7 @@
       "ja": "jq"
     },
     "rank": 143,
-    "tags": ["code", "query", "functional", "modern", "focus"],
+    "tags": ["code", "query", "functional", "modern", "focus", "dsl"],
     "samples": [
       {
         "text": "{value: ((21 + 6))}",
@@ -465,7 +465,7 @@
       "ja": "JSONata"
     },
     "rank": 144,
-    "tags": ["code", "query", "functional", "modern", "focus"],
+    "tags": ["code", "query", "functional", "modern", "focus", "dsl"],
     "samples": [
       {
         "text": "($n := (14 + 6); $string($n))",
@@ -1040,7 +1040,7 @@
       "ja": "SMT-LIB"
     },
     "rank": 149,
-    "tags": ["code", "logic", "declarative", "modern", "focus"],
+    "tags": ["code", "logic", "declarative", "modern", "focus", "verify", "dsl"],
     "samples": [
       {
         "text": "(simplify (+ 13 6))",
@@ -1264,7 +1264,7 @@
       "ja": "HTML"
     },
     "rank": 3,
-    "tags": ["markup", "web", "classic", "focus"],
+    "tags": ["markup", "web", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "<h2>Orbit</h2>",
@@ -1480,7 +1480,7 @@
       "ja": "LaTeX"
     },
     "rank": 9,
-    "tags": ["markup", "doc", "math", "classic", "focus"],
+    "tags": ["markup", "doc", "math", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "\\frac{a}{b}",
@@ -1588,7 +1588,7 @@
       "ja": "CSS"
     },
     "rank": 16,
-    "tags": ["markup", "web", "style", "declarative", "classic", "focus"],
+    "tags": ["markup", "web", "style", "declarative", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "p { color: tomato; }",
@@ -1689,7 +1689,7 @@
       "ja": "SVG"
     },
     "rank": 155,
-    "tags": ["markup", "graphics", "web", "declarative", "classic", "focus"],
+    "tags": ["markup", "graphics", "web", "declarative", "classic", "focus", "diagram", "dsl"],
     "samples": [
       {
         "text": "<circle r=\"8\"/>",
@@ -1783,7 +1783,7 @@
       "ja": "MathML"
     },
     "rank": 156,
-    "tags": ["markup", "web", "math", "classic", "focus"],
+    "tags": ["markup", "web", "math", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "<mi>x</mi>",
@@ -3427,7 +3427,7 @@
       "ja": "線形時相論理 LTL"
     },
     "rank": 172,
-    "tags": ["math", "logic", "proof", "focus"],
+    "tags": ["math", "logic", "proof", "focus", "verify"],
     "samples": [
       {
         "text": "G p",

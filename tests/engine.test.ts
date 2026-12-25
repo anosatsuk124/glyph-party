@@ -1,5 +1,5 @@
 import { describe, expect, test as it } from "bun:test";
-import { act, arrive, depart, type Game, tick, view } from "../server/engine.ts";
+import { act, arrive, catalog, depart, type Game, tick, view } from "../server/engine.ts";
 import { at } from "../shared/content.ts";
 import { defaults } from "../shared/game.ts";
 import { db, seeded, setup } from "./fixture.ts";
@@ -70,6 +70,7 @@ describe("memory", () => {
   });
 });
 describe("quizzes", () => {
+  const oneLanguage = catalog(db.entries.filter((lang) => lang.id === "bnf"));
   it("12 players can answer at one step, with no score or choice leak until reveal", () => {
     const { game, peers, choose, run, frame, answer } = setup(
       { mode: "identify", cap: 0, choices: 10 },
@@ -94,12 +95,16 @@ describe("quizzes", () => {
     expect(frame().quiz?.solution?.name).toBe(game.quiz?.options[correct] ?? "");
   });
   it("meaning quiz with a single language and ten distinct options", () => {
-    const { game, run, answer, choose, frame } = setup({
-      mode: "interpret",
-      tags: ["grammar"],
-      choices: 10,
-      questions: 1,
-    });
+    const { game, run, answer, choose, frame } = setup(
+      {
+        mode: "interpret",
+        choices: 10,
+        questions: 1,
+      },
+      1,
+      42,
+      oneLanguage,
+    );
     expect(run("start")).toBe(true);
     expect(game.pool).toHaveLength(1);
     const q = frame().quiz;
@@ -147,11 +152,15 @@ describe("quizzes", () => {
     expect(game.players.map((p) => p.score)).toEqual([100, 0]);
   });
   it("a language's samples are not repeated before exhaustion", () => {
-    const { run, answer, choose, frame } = setup({
-      mode: "interpret",
-      tags: ["grammar"],
-      questions: 12,
-    });
+    const { run, answer, choose, frame } = setup(
+      {
+        mode: "interpret",
+        questions: 12,
+      },
+      1,
+      42,
+      oneLanguage,
+    );
     run("start");
     const prompts = new Set<string>();
     for (let i = 0; i < 12; i++) {

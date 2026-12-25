@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "hoare",
+    "name": {
+      "ja": "ホーア論理"
+    },
+    "rank": 39,
+    "tags": ["focus", "math", "proof", "logic", "verify", "classic"],
+    "samples": [
+      {
+        "text": "{x = 3} x := x + 1 {x = 4}",
+        "meaning": {
+          "ja": "事前に 3 だった x が 4 になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{P} skip {P}",
+        "meaning": {
+          "ja": "何もしない命令は条件 P を保存する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{true} y := 0 {y = 0}",
+        "meaning": {
+          "ja": "前提によらず y をゼロにする"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{x = n} y := x {y = n}",
+        "meaning": {
+          "ja": "x の元の値を y に写す"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{x ≥ 0} x := 2*x {x ≥ 0}",
+        "meaning": {
+          "ja": "非負の値を 2 倍しても非負である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{false} C {Q}",
+        "meaning": {
+          "ja": "事前条件が偽なので任意の事後条件が成り立つ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{x = a ∧ y = b} t := x; x := y; y := t {x = b ∧ y = a}",
+        "meaning": {
+          "ja": "一時変数を使った値の交換を保証する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{x > 0} x := x - 1 {x ≥ 0}",
+        "meaning": {
+          "ja": "正の整数から 1 を引いた結果は非負である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{Q[E/x]} x := E {Q}",
+        "meaning": {
+          "ja": "式の代入を使う代入公理"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{I ∧ B} C {I}",
+        "meaning": {
+          "ja": "ガードが真のときに本体が不変条件を保つ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{I} while B do C {I ∧ ¬B}",
+        "meaning": {
+          "ja": "ループの終了時に不変条件とガードの否定が成り立つ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{P} C₁ {R}   {R} C₂ {Q}\n──────────────────────\n     {P} C₁; C₂ {Q}",
+        "meaning": {
+          "ja": "中間条件で二つの命令をつなぐ逐次合成規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{P ∧ B} S {Q}   {P ∧ ¬B} T {Q}\n─────────────────────────\n  {P} if B then S else T {Q}",
+        "meaning": {
+          "ja": "両方の分岐から同じ事後条件を示す条件分岐規則"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "{true} while true do skip {false}",
+        "meaning": {
+          "ja": "停止しないので部分正当性の意味では成立する"
+        },
+        "kind": "formula"
+      }
+    ],
+    "source": "https://softwarefoundations.cis.upenn.edu/plf-current/Hoare.html"
+  },
+  {
+    "id": "relational-algebra",
+    "name": {
+      "ja": "関係代数"
+    },
+    "rank": 40,
+    "tags": ["focus", "math", "logic", "query", "data", "classic"],
+    "samples": [
+      {
+        "text": "σ_{age ≥ 20}(People)",
+        "meaning": {
+          "ja": "年齢が 20 以上の行を選ぶ"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{name,city}(People)",
+        "meaning": {
+          "ja": "名前と都市の列に射影する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Orders ⋈ Customers",
+        "meaning": {
+          "ja": "注文と顧客を共通の属性名で自然結合する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Products × Stores",
+        "meaning": {
+          "ja": "二つの関係の直積を取る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{name}(Users) ∪ π_{name}(Staff)",
+        "meaning": {
+          "ja": "どちらかに含まれる組を集める"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{id}(Authors) ∩ π_{id}(Reviewers)",
+        "meaning": {
+          "ja": "両方に含まれる組を集める"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{id}(R) − π_{id}(S)",
+        "meaning": {
+          "ja": "R の id のうち S にないものを得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ρ_{T}(R)",
+        "meaning": {
+          "ja": "関係 R の名前を T に変える"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{city}(σ_{age < 18}(Users))",
+        "meaning": {
+          "ja": "18 歳未満の利用者が属する都市だけを得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "R ⋈_{R.k = S.id} S",
+        "meaning": {
+          "ja": "二つの指定列が等しい場合だけ結合する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "R ⋉ S",
+        "meaning": {
+          "ja": "S に対応する組のある R 側だけを残す半結合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "R ⟕ S",
+        "meaning": {
+          "ja": "対応する S がなくても R の組を残す左外部結合"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Enroll(student,course) ÷ Required(course)",
+        "meaning": {
+          "ja": "必修科目をすべて履修する学生を求める"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "π_{x}(R) − π_{x}(S)",
+        "meaning": {
+          "ja": "R の x 列にあって S の x 列にはない値を得る"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "asymptotics",
+    "name": {
+      "ja": "ランダウの漸近記法"
+    },
+    "rank": 41,
+    "tags": ["focus", "math", "science", "classic"],
+    "samples": [
+      {
+        "text": "T(n) ∈ O(1)",
+        "meaning": {
+          "ja": "実行時間が定数で上から抑えられる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(n)",
+        "meaning": {
+          "ja": "実行時間は線形のオーダーである"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "S(n) ∈ Ω(n²)",
+        "meaning": {
+          "ja": "使用領域の漸近的な下界が二次である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(log n)",
+        "meaning": {
+          "ja": "実行時間は対数のオーダーである"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(n) = o(n)",
+        "meaning": {
+          "ja": "n に対する関数の比がゼロに近づく"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(n) = ω(n)",
+        "meaning": {
+          "ja": "n に対する関数の比が正の無限大に発散する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(n log n)",
+        "meaning": {
+          "ja": "実行時間は n とその対数の積のオーダーである"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(n) ∼ g(n)  (n → ∞)",
+        "meaning": {
+          "ja": "二つの関数の比が 1 に近づく"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(x) = O(x²)  (x → 0)",
+        "meaning": {
+          "ja": "原点の近くで絶対値が x の二乗の定数倍以下になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(n) = o(1)  (n → ∞)",
+        "meaning": {
+          "ja": "関数の値そのものがゼロに近づく"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(2ⁿ)",
+        "meaning": {
+          "ja": "2 を底とする指数関数と同じオーダーである"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(n!)",
+        "meaning": {
+          "ja": "実行時間は階乗のオーダーである"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f(n) = o(g(n))",
+        "meaning": {
+          "ja": "g に対して f が漸近的に無視できる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "T(n) ∈ Θ(√n)",
+        "meaning": {
+          "ja": "実行時間は平方根のオーダーである"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "einstein",
+    "name": {
+      "ja": "アインシュタインの縮約記法"
+    },
+    "rank": 42,
+    "tags": ["focus", "math", "science", "classic"],
+    "samples": [
+      {
+        "text": "aᵢ bⁱ",
+        "meaning": {
+          "ja": "添字 i について和を取ってスカラーを得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Aⁱⱼ xʲ",
+        "meaning": {
+          "ja": "行列とベクトルを掛けて第 i 成分を得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Aⁱᵢ",
+        "meaning": {
+          "ja": "行列 A のトレースを取る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Cⁱⱼ = Aⁱₖ Bᵏⱼ",
+        "meaning": {
+          "ja": "k について縮約して行列積の成分を作る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "δⁱⱼ vʲ = vⁱ",
+        "meaning": {
+          "ja": "クロネッカーのデルタが恒等写像として働く"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "gᵢⱼ vʲ = vᵢ",
+        "meaning": {
+          "ja": "計量でベクトルの添字を下げる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "gⁱʲ uⱼ = uⁱ",
+        "meaning": {
+          "ja": "逆計量で添字を上げる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "∂ᵢ Vⁱ",
+        "meaning": {
+          "ja": "直交デカルト座標でベクトル場の発散を取る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "ds² = gᵢⱼ dxⁱ dxʲ",
+        "meaning": {
+          "ja": "計量から線素の二乗を求める"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "δⁱᵢ = n",
+        "meaning": {
+          "ja": "n 次元で恒等写像のトレースは n である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Tⁱⱼ = uⁱ vⱼ",
+        "meaning": {
+          "ja": "縮約せずにベクトルと共変ベクトルの外積を作る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Aⁱⱼ Bʲᵢ",
+        "meaning": {
+          "ja": "行列積 AB のトレースを取る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "gⁱᵏ gₖⱼ = δⁱⱼ",
+        "meaning": {
+          "ja": "計量と逆計量の積が単位行列になる"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "εᵢⱼₖ aⁱ bʲ cᵏ",
+        "meaning": {
+          "ja": "3 次元の正規直交座標でスカラー三重積を表す"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "stlc",
+    "name": {
+      "ja": "単純型付きラムダ計算"
+    },
+    "rank": 43,
+    "tags": ["focus", "math", "functional", "typed", "proof", "logic", "classic"],
+    "samples": [
+      {
+        "text": "⊢ λx:A. x : A → A",
+        "meaning": {
+          "ja": "型 A の恒等関数の型付け"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "x:A, y:B ⊢ x : A",
+        "meaning": {
+          "ja": "文脈から変数 x の型を取り出す"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λx:A. λy:B. x : A → B → A",
+        "meaning": {
+          "ja": "2 引数のうち最初の引数を返す型付き関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λx:A. λy:B. y : A → B → B",
+        "meaning": {
+          "ja": "2 番目の引数を返す型付き関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f:A → B, a:A ⊢ f a : B",
+        "meaning": {
+          "ja": "関数適用によって型 B の項を得る"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λf:A → A. λx:A. f (f x) : (A → A) → A → A",
+        "meaning": {
+          "ja": "同じ関数を 2 回適用する高階関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λb:Bool. if b then false else true : Bool → Bool",
+        "meaning": {
+          "ja": "真偽値の否定を定義する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λp:A × B. π₁ p : A × B → A",
+        "meaning": {
+          "ja": "直積の第 1 成分への射影"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λp:A × B. π₂ p : A × B → B",
+        "meaning": {
+          "ja": "直積の第 2 成分への射影"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "a:A, b:B ⊢ ⟨a,b⟩ : A × B",
+        "meaning": {
+          "ja": "二つの項を組にして直積型を導入する"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ (λx:Bool. x) true : Bool",
+        "meaning": {
+          "ja": "型付き恒等関数を真に適用した項の型は Bool である"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "f:B → C, g:A → B ⊢ λx:A. f (g x) : A → C",
+        "meaning": {
+          "ja": "合成関数に A から C への型を与える"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "⊢ λf:A → B. λx:A. f x : (A → B) → A → B",
+        "meaning": {
+          "ja": "受け取った関数を引数に適用する関数"
+        },
+        "kind": "formula"
+      },
+      {
+        "text": "Γ, x:A ⊢ t : B\n─────────────────\nΓ ⊢ λx:A. t : A → B",
+        "meaning": {
+          "ja": "文脈から仮定を外して関数型を導く抽象規則"
+        },
+        "kind": "formula"
+      }
+    ]
+  },
+  {
+    "id": "regexp",
+    "name": {
+      "ja": "正規表現（ECMAScript）"
+    },
+    "rank": 44,
+    "tags": ["focus", "pattern", "grammar", "dsl", "classic"],
+    "samples": [
+      {
+        "text": "^[0-9]{4}$",
+        "meaning": {
+          "ja": "半角数字 4 桁だけの文字列に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "colou?r",
+        "meaning": {
+          "ja": "color と colour のどちらにも一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "^(?:ab)+$",
+        "meaning": {
+          "ja": "ab を 1 回以上繰り返す文字列に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[^0-9]",
+        "meaning": {
+          "ja": "半角数字以外の 1 文字に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "^https?://",
+        "meaning": {
+          "ja": "先頭の http または https と続く区切りに一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "([A-Z])\\1",
+        "meaning": {
+          "ja": "同じ英大文字が連続する箇所に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\bcat\\b",
+        "meaning": {
+          "ja": "単語境界に挟まれた cat に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "^(red|blue)$",
+        "meaning": {
+          "ja": "red または blue だけの文字列に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[ \\t]+",
+        "meaning": {
+          "ja": "半角空白かタブの 1 個以上の連なりに一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "\\.txt$",
+        "meaning": {
+          "ja": "末尾の拡張子 .txt に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "[0-9]+(?=円)",
+        "meaning": {
+          "ja": "円の直前にある数字列だけに一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "^$",
+        "meaning": {
+          "ja": "空文字列だけに一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "^[a-z][a-z0-9_]*$",
+        "meaning": {
+          "ja": "英小文字で始まり英小文字と数字と下線だけが続く識別子に一致する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "a{2,4}",
+        "meaning": {
+          "ja": "a の 2 個から 4 個の連続に一致する"
+        },
+        "kind": "snippet"
+      }
+    ],
+    "source": "https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Regular_expressions"
+  },
+  {
+    "id": "jsonpath",
+    "name": {
+      "ja": "JSONPath"
+    },
+    "rank": 45,
+    "tags": ["focus", "data", "query", "dsl", "declarative", "modern"],
+    "samples": [
+      {
+        "text": "$.users[0].name",
+        "meaning": {
+          "ja": "最初のユーザーの名前を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$..price",
+        "meaning": {
+          "ja": "任意の深さにある price の値を集める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$['a.b']",
+        "meaning": {
+          "ja": "ドットを含むキー a.b の値を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.items[-1]",
+        "meaning": {
+          "ja": "items 配列の最後の要素を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.items[1:4]",
+        "meaning": {
+          "ja": "items の添字 1 から 3 までを選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.users[*].id",
+        "meaning": {
+          "ja": "users の各要素から id を集める"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$[0,2]",
+        "meaning": {
+          "ja": "ルート配列の先頭と 3 番目の要素を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.book[?@.price < 50]",
+        "meaning": {
+          "ja": "価格が 50 未満の本を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$['name','color']",
+        "meaning": {
+          "ja": "ルートの name と color の値を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.numbers[::2]",
+        "meaning": {
+          "ja": "先頭から一つおきに数を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$..*",
+        "meaning": {
+          "ja": "ルートを除いた全子孫を選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.map.*",
+        "meaning": {
+          "ja": "map の直下の値をすべて選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.users[?@.email]",
+        "meaning": {
+          "ja": "email メンバーが存在するユーザーを選ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "$.rows[::-1]",
+        "meaning": {
+          "ja": "rows 配列を逆順に選ぶ"
+        },
+        "kind": "snippet"
+      }
+    ],
+    "source": "https://www.rfc-editor.org/rfc/rfc9535.html"
+  },
+  {
+    "id": "crontab",
+    "name": {
+      "ja": "cron 式（5 フィールド）"
+    },
+    "rank": 46,
+    "tags": ["focus", "dsl", "config", "shell", "classic"],
+    "samples": [
+      {
+        "text": "0 9 * * 1-5",
+        "meaning": {
+          "ja": "月曜から金曜の午前 9 時"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "*/15 * * * *",
+        "meaning": {
+          "ja": "毎時 0 分、15 分、30 分、45 分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "30 6 * * *",
+        "meaning": {
+          "ja": "毎日午前 6 時半"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 0 1 * *",
+        "meaning": {
+          "ja": "毎月 1 日の午前 0 時"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 12 * * 0",
+        "meaning": {
+          "ja": "毎週日曜の正午"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "5 * * * *",
+        "meaning": {
+          "ja": "毎時 5 分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 0 1 1 *",
+        "meaning": {
+          "ja": "毎年 1 月 1 日の午前 0 時"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 8,20 * * *",
+        "meaning": {
+          "ja": "毎日 8 時と 20 時の 0 分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "45 23 * * 5",
+        "meaning": {
+          "ja": "毎週金曜の 23 時 45 分"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 */3 * * *",
+        "meaning": {
+          "ja": "午前 0 時から 3 時間おき"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "30 10 15 * *",
+        "meaning": {
+          "ja": "毎月 15 日の午前 10 時半"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 18 * * 6,0",
+        "meaning": {
+          "ja": "毎週土曜と日曜の 18 時"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "0 4 29 2 *",
+        "meaning": {
+          "ja": "2 月 29 日の午前 4 時"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "10 7 * 4-6 *",
+        "meaning": {
+          "ja": "4 月から 6 月の毎朝 7 時 10 分"
+        },
+        "kind": "snippet"
+      }
+    ],
+    "source": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+  },
+  {
+    "id": "dot-lang",
+    "name": {
+      "ja": "Graphviz DOT"
+    },
+    "rank": 47,
+    "tags": ["focus", "diagram", "graphics", "dsl", "declarative", "classic"],
+    "samples": [
+      {
+        "text": "digraph { a -> b }",
+        "meaning": {
+          "ja": "a から b への有向辺を描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "graph { x -- y }",
+        "meaning": {
+          "ja": "x と y を無向辺で結ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { A -> B -> C }",
+        "meaning": {
+          "ja": "A から B を経由して C に至る経路を描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { a -> a }",
+        "meaning": {
+          "ja": "自己ループを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "graph { u -- v -- w -- u }",
+        "meaning": {
+          "ja": "無向の三角形を作る"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { node [shape=box]; A; B }",
+        "meaning": {
+          "ja": "2 頂点を箱形で描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { a -> b [label=\"go\"] }",
+        "meaning": {
+          "ja": "辺のラベルを go にする"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "graph { x [color=red] }",
+        "meaning": {
+          "ja": "頂点 x の輪郭を赤にする"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { a -> { b c } }",
+        "meaning": {
+          "ja": "a から b と c へ分岐する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { { a b } -> c }",
+        "meaning": {
+          "ja": "a と b から c へ合流する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { rankdir=LR; i -> j }",
+        "meaning": {
+          "ja": "階層を左から右に並べる"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "graph { a; b; c }",
+        "meaning": {
+          "ja": "互いに結ばれていない 3 頂点を描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "digraph { v -> w [style=dashed] }",
+        "meaning": {
+          "ja": "有向辺を破線で描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "strict graph { a -- b; a -- b }",
+        "meaning": {
+          "ja": "同じ無向辺を重複させず 1 本として扱う"
+        },
+        "kind": "snippet"
+      }
+    ],
+    "source": "https://graphviz.org/doc/info/lang.html"
+  },
+  {
+    "id": "mermaid",
+    "name": {
+      "ja": "Mermaid"
+    },
+    "rank": 48,
+    "tags": ["focus", "diagram", "markup", "doc", "dsl", "modern"],
+    "samples": [
+      {
+        "text": "flowchart LR\n  A --> B",
+        "meaning": {
+          "ja": "左から右に進むフローチャートを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart TD\n  A --> B",
+        "meaning": {
+          "ja": "上から下に進むフローチャートを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A -->|yes| B",
+        "meaning": {
+          "ja": "矢印に yes と表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart TD\n  A{Ready?}",
+        "meaning": {
+          "ja": "ひし形の判断ノードを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A((Orbit))",
+        "meaning": {
+          "ja": "円形のノードを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A -.-> B",
+        "meaning": {
+          "ja": "点線の矢印で結ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A ==> B",
+        "meaning": {
+          "ja": "太い矢印で結ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart TD\n  A --> B & C",
+        "meaning": {
+          "ja": "一つのノードから二つのノードに分岐する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart TD\n  A & B --> C",
+        "meaning": {
+          "ja": "二つのノードから一つに合流する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A --- B",
+        "meaning": {
+          "ja": "矢印のない実線で結ぶ"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A --> B --> A",
+        "meaning": {
+          "ja": "二つのノードを往復する閉路を描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart TD\n  A[(Store)]",
+        "meaning": {
+          "ja": "円筒形のデータベース記号を描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart LR\n  A([Start])",
+        "meaning": {
+          "ja": "両端が丸いスタジアム形のノードを描く"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "flowchart BT\n  A --> B",
+        "meaning": {
+          "ja": "下から上に進むフローチャートを描く"
+        },
+        "kind": "snippet"
+      }
+    ],
+    "source": "https://mermaid.js.org/syntax/flowchart.html"
+  }
+]

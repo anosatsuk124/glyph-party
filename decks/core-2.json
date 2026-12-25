@@ -2098,7 +2098,7 @@
       "ja": "Gnuplot"
     },
     "rank": 108,
-    "tags": ["code", "science", "classic", "focus"],
+    "tags": ["code", "science", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "print (6 + 2)",
@@ -4173,7 +4173,7 @@
       "ja": "Lean"
     },
     "rank": 31,
-    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus"],
+    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus", "verify"],
     "samples": [
       {
         "text": "#check Nat.succ",
@@ -4288,7 +4288,7 @@
       "ja": "Rocq / Coq"
     },
     "rank": 127,
-    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus"],
+    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus", "verify"],
     "samples": [
       {
         "text": "Eval compute in ((16 + 6))%nat.",
@@ -4403,7 +4403,7 @@
       "ja": "Agda"
     },
     "rank": 128,
-    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus"],
+    "tags": ["code", "proof", "functional", "typed", "logic", "classic", "focus", "verify"],
     "samples": [
       {
         "text": "x : ℕ\nx = (12 + 4)",
@@ -4518,7 +4518,7 @@
       "ja": "Idris"
     },
     "rank": 129,
-    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus"],
+    "tags": ["code", "proof", "functional", "typed", "logic", "modern", "focus", "verify"],
     "samples": [
       {
         "text": "main : IO ()\nmain = printLn ((18 + 3))",
@@ -4633,7 +4633,7 @@
       "ja": "Prolog"
     },
     "rank": 21,
-    "tags": ["code", "logic", "declarative", "classic", "focus"],
+    "tags": ["code", "logic", "declarative", "classic", "focus", "pattern"],
     "samples": [
       {
         "text": "?- member(X, [a,b,c]).",
@@ -5553,7 +5553,7 @@
       "ja": "SQL"
     },
     "rank": 8,
-    "tags": ["code", "query", "declarative", "classic", "focus"],
+    "tags": ["code", "query", "declarative", "classic", "focus", "dsl"],
     "samples": [
       {
         "text": "SELECT COUNT(*) FROM stars;",
@@ -5668,7 +5668,7 @@
       "ja": "SPARQL"
     },
     "rank": 139,
-    "tags": ["code", "query", "declarative", "modern", "focus"],
+    "tags": ["code", "query", "declarative", "modern", "focus", "dsl"],
     "samples": [
       {
         "text": "SELECT ((13 + 4) AS ?score) WHERE {}",

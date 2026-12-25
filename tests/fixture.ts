@@ -21,7 +21,7 @@ export function seeded(seed: number) {
     return x / 4_294_967_296;
   };
 }
-export function setup(patch: Partial<Settings> = {}, count = 1, seed = 42) {
+export function setup(patch: Partial<Settings> = {}, count = 1, seed = 42, collection = db) {
   const game = initial();
   const rng = seeded(seed);
   let now = 100;
@@ -29,10 +29,10 @@ export function setup(patch: Partial<Settings> = {}, count = 1, seed = 42) {
   for (const p of peers) {
     arrive(game, p, p, now);
   }
-  const apply = (a: Action, id = "p0") => act(db, game, id, a, now, rng);
+  const apply = (a: Action, id = "p0") => act(collection, game, id, a, now, rng);
   const run = (type: "start" | "next" | "reset", id = "p0") => apply({ type, step: game.step }, id);
   const choose = (index: number, id = "p0") => apply({ type: "pick", index, step: game.step }, id);
-  const frame = () => view(db, game, now);
+  const frame = () => view(collection, game, now);
   const expire = () => {
     now = game.deadline;
     return tick(game, now);

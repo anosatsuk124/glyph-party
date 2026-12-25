@@ -2474,7 +2474,7 @@
       "ja": "AWK"
     },
     "rank": 60,
-    "tags": ["code", "shell", "script", "classic", "focus"],
+    "tags": ["code", "shell", "script", "classic", "focus", "pattern", "dsl"],
     "samples": [
       {
         "text": "BEGIN { print 14 + 2 }",
