@@ -52,7 +52,7 @@
   },
   "overrides": [
     {
-      "includes": ["web/src/**/*.tsx", "web/src/session.ts"],
+      "includes": ["web/src/**/*.tsx", "web/src/session.ts", "web/src/sound.ts"],
       "linter": {
         "rules": {
           "correctness": {

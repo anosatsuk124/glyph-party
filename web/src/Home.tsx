@@ -6,6 +6,7 @@ import { Icon, Modes } from "./Icons.tsx";
 import { modesJa, t } from "./ja.ts";
 import { Party } from "./Party.tsx";
 import { guest, type RoomSession } from "./session.ts";
+import { play } from "./sound.ts";
 export function Home(p: { room: RoomSession }) {
   const r = p.room;
   const invited = () => Boolean(location.pathname !== "/" && r.code().length > 0);
@@ -56,7 +57,10 @@ export function Home(p: { room: RoomSession }) {
               type="button"
               title={t.dice}
               aria-label={t.dice}
-              onClick={() => r.setNick(guest())}
+              onClick={() => {
+                play("tap");
+                r.setNick(guest());
+              }}
             >
               <Icon name="dice" size={25} />
             </button>
@@ -112,7 +116,13 @@ export function Home(p: { room: RoomSession }) {
           </h2>
           <small>{t.modesSub}</small>
         </div>
-        <Modes mode={r.mode()} onChange={r.setMode} />
+        <Modes
+          mode={r.mode()}
+          onChange={(m) => {
+            play("tap");
+            r.setMode(m);
+          }}
+        />
         <div class="mode-info">
           <Icon name="help" size={18} />
           <span>{modesJa[r.mode()].help}</span>

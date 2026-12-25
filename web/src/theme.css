@@ -202,6 +202,12 @@ nav {
   border-radius: 30px;
   min-height: 40px;
 }
+.sound-btn {
+  padding: 8px 11px;
+}
+.sound-btn[aria-pressed="false"] {
+  opacity: 0.65;
+}
 .primary {
   border: var(--border);
   background: var(--sun);
@@ -1867,6 +1873,9 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
   }
   .plain svg {
     display: none;
+  }
+  .sound-btn svg {
+    display: block;
   }
   .room-code button:first-child {
     font-size: 16px;

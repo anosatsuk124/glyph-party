@@ -164,6 +164,8 @@ export const t = {
   waitingAnswer: "回答待ち",
   titleEnd: "！",
   nextSteps: "次へ",
+  soundOn: "効果音オン",
+  soundOff: "効果音オフ",
 } as const;
 export const nicknames = [
   "そらまめ",

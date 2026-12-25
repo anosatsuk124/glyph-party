@@ -1,4 +1,4 @@
-import { createSignal, Show } from "solid-js";
+import { createSignal, onCleanup, onMount, Show } from "solid-js";
 import { render } from "solid-js/web";
 import { Dialog, Home } from "./Home.tsx";
 import { Icon } from "./Icons.tsx";
@@ -6,6 +6,7 @@ import { t } from "./ja.ts";
 import { Lobby, type Scene } from "./Lobby.tsx";
 import { MatchView, Players } from "./Match.tsx";
 import { useRoom } from "./session.ts";
+import { isSoundEnabled, play, toggleSound, unlockAudio } from "./sound.ts";
 import "./theme.css";
 
 function Room(p: Scene) {
@@ -13,6 +14,7 @@ function Room(p: Scene) {
   async function copy(text: string) {
     try {
       await navigator.clipboard.writeText(text);
+      play("tap");
       p.room.notify(t.copied);
     } catch {
       setManual(text);
@@ -71,6 +73,14 @@ function Room(p: Scene) {
 function App() {
   const room = useRoom();
   const [modal, setModal] = createSignal<"book" | "guide" | null>(null);
+  onMount(() => {
+    globalThis.addEventListener("pointerdown", unlockAudio, { passive: true });
+    globalThis.addEventListener("keydown", unlockAudio, { passive: true });
+    onCleanup(() => {
+      globalThis.removeEventListener("pointerdown", unlockAudio);
+      globalThis.removeEventListener("keydown", unlockAudio);
+    });
+  });
   return (
     <>
       <header>
@@ -81,11 +91,35 @@ function App() {
           </span>
         </div>
         <nav>
-          <button class="plain" type="button" onClick={() => setModal("book")}>
+          <button
+            class="plain sound-btn"
+            type="button"
+            aria-pressed={isSoundEnabled()}
+            aria-label={isSoundEnabled() ? t.soundOn : t.soundOff}
+            title={isSoundEnabled() ? t.soundOn : t.soundOff}
+            onClick={() => toggleSound()}
+          >
+            <Icon name={isSoundEnabled() ? "sound" : "mute"} />
+          </button>
+          <button
+            class="plain"
+            type="button"
+            onClick={() => {
+              play("tap");
+              setModal("book");
+            }}
+          >
             <Icon name="book" />
             {t.book}
           </button>
-          <button class="plain" type="button" onClick={() => setModal("guide")}>
+          <button
+            class="plain"
+            type="button"
+            onClick={() => {
+              play("tap");
+              setModal("guide");
+            }}
+          >
             <Icon name="help" />
             {t.play}
           </button>

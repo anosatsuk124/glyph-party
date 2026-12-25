@@ -27,6 +27,8 @@ const paths = {
   shuffle: "M3 7h3c5 0 6 10 11 10h4m-3-3 3 3-3 3M3 17h3c2 0 3-2 4-3m4-5q1-2 4-2h3m-3 3 3-3-3-3",
   trophy: "M6 4h12v4c0 11-12 11-12 0zM6 6H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v4m-4 1h8",
   home: "M2 11 12 3l10 8M5 10v11h14V10m-9 10v-6h4v6",
+  sound: "M11 5 6 9H2v6h4l5 4V5Zm4.5 3.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13",
+  mute: "M11 5 6 9H2v6h4l5 4V5Zm11 4-6 6m0-6 6 6",
 };
 export function Icon(p: { name: keyof typeof paths; size?: number }) {
   return (

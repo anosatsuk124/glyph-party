@@ -8,7 +8,9 @@ import {
   roomPattern,
   type Snapshot,
 } from "../../shared/game.ts";
+import { transitionSound } from "../../shared/sound.ts";
 import { nicknames, t } from "./ja.ts";
+import { play } from "./sound.ts";
 
 export function guest() {
   const number = crypto.getRandomValues(new Uint32Array(1))[0] ?? 0;
@@ -96,6 +98,7 @@ export function useRoom() {
       if (packet.type !== "state") {
         return;
       }
+      const prev = confirmed;
       const s = packet.state;
       const predicted = state();
       const local =
@@ -107,6 +110,12 @@ export function useRoom() {
           ? predicted
           : undefined;
       confirmed = s;
+      if (prev) {
+        const sfx = transitionSound(prev, s, me());
+        if (sfx) {
+          play(sfx);
+        }
+      }
       if (
         s.phase !== state()?.phase &&
         (s.phase === "quiz" ||

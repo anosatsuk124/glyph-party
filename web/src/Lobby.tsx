@@ -15,6 +15,7 @@ import { catalog, counts, formatted, tagName } from "./catalog.ts";
 import { Icon, Modes } from "./Icons.tsx";
 import { modesJa, pacesJa, t } from "./ja.ts";
 import type { RoomSession } from "./session.ts";
+import { play } from "./sound.ts";
 
 interface Dial {
   label: string;
@@ -227,6 +228,7 @@ export function Lobby(p: Scene) {
   const locked = () => !p.room.owner();
   const allowed = () => size() >= need();
   function change(patch: Partial<Settings>) {
+    play("tap");
     const next = { ...s(), ...patch };
     if (patch.mode !== undefined) {
       if (patch.mode === "mix" || patch.mode === "random") {

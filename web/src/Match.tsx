@@ -3,6 +3,7 @@ import type { Face, Key, PublicQuiz, Snapshot } from "../../shared/game.ts";
 import { Icon } from "./Icons.tsx";
 import { kindsJa, modesJa, pacesJa, t } from "./ja.ts";
 import type { Scene } from "./Lobby.tsx";
+import { play } from "./sound.ts";
 export function Players(p: Scene) {
   const sorted = () => [...p.state.players].sort((a, b) => b.score - a.score);
   return (
@@ -62,7 +63,16 @@ function Timer(p: { state: Snapshot }) {
   createEffect(() => {
     const s = p.state;
     const until = performance.now() + s.deadline - s.now;
-    const update = () => setRemain(Math.max(0, until - performance.now()));
+    let lastTick = 6;
+    const update = () => {
+      const left = Math.max(0, until - performance.now());
+      setRemain(left);
+      const sec = Math.ceil(left / 1000);
+      if ((s.phase === "quiz" || s.phase === "memory") && sec > 0 && sec <= 5 && sec < lastTick) {
+        lastTick = sec;
+        play("tick");
+      }
+    };
     update();
     const handle = globalThis.setInterval(update, 100);
     onCleanup(() => globalThis.clearInterval(handle));
@@ -258,6 +268,7 @@ function Board(p: Scene) {
   function click(i: number) {
     const tile = p.state.tiles[i];
     if (tile?.owner) {
+      play("tap");
       setReview(i);
       return;
     }
