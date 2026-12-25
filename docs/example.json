@@ -1,0 +1,54 @@
+[
+  {
+    "id": "demo-pile",
+    "rank": 9001,
+    "name": { "ja": "練習用スタック記法", "en": "Practice Stack" },
+    "tags": ["stack", "dsl"],
+    "samples": [
+      {
+        "kind": "snippet",
+        "text": "pile: 3 4 ADD",
+        "meaning": { "ja": "和は 7", "en": "The sum is 7" }
+      },
+      { "kind": "snippet", "text": "pile: 8 3 SUB", "meaning": { "ja": "差は 5" } },
+      { "kind": "snippet", "text": "pile: 6 4 MUL", "meaning": { "ja": "積は 24" } },
+      { "kind": "snippet", "text": "pile: 18 3 DIV", "meaning": { "ja": "商は 6" } },
+      {
+        "kind": "snippet",
+        "text": "pile: 9 DUP ADD",
+        "meaning": { "ja": "9 を複製して足した結果は 18" }
+      },
+      {
+        "kind": "snippet",
+        "text": "pile: 4 DUP MUL",
+        "meaning": { "ja": "4 を二乗した結果は 16" }
+      },
+      { "kind": "snippet", "text": "pile: 7 8 DROP", "meaning": { "ja": "8 を捨てて 7 を残す" } },
+      {
+        "kind": "snippet",
+        "text": "pile: 2 5 SWAP SUB",
+        "meaning": { "ja": "5 から 2 を引いた結果は 3" }
+      },
+      {
+        "kind": "snippet",
+        "text": "pile: 2 3 ADD 4 MUL",
+        "meaning": { "ja": "和に 4 を掛けた結果は 20" }
+      },
+      {
+        "kind": "snippet",
+        "text": "pile: 24 2 DIV 1 ADD",
+        "meaning": { "ja": "商に 1 を足した結果は 13" }
+      },
+      {
+        "kind": "snippet",
+        "text": "pile: 7 3 MOD",
+        "meaning": { "ja": "7 を 3 で割った余りは 1" }
+      },
+      {
+        "kind": "snippet",
+        "text": "pile: 1 0 SWAP SUB",
+        "meaning": { "ja": "0 から 1 を引いた結果は -1" }
+      }
+    ]
+  }
+]

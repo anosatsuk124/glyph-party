@@ -41,6 +41,18 @@ function sample(x: unknown, context: string): asserts x is Sample {
   check(isRecord(x) && member(kinds, x["kind"]), context);
   value(x["text"], 1600, context);
   label(x["meaning"], 320, context);
+  if (x["kind"] === "ops" || x["kind"] === "programs") {
+    const delimiter = x["kind"] === "ops" ? "\n" : "\n⋯⋯⋯\n";
+    const parts = x["text"].split(delimiter);
+    check(parts.length >= 2 && parts.every((part) => part.trim()), context);
+    for (const translation of Object.values(x["meaning"])) {
+      const meanings = translation.split(" ／ ");
+      check(
+        meanings.length === parts.length && meanings.every((part) => part.trim()),
+        `${context} grouped answers`,
+      );
+    }
+  }
   if (x["note"] !== undefined) {
     value(x["note"], 1200, context);
   }

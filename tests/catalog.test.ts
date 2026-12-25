@@ -1,4 +1,5 @@
 import { describe, expect, test as it } from "bun:test";
+import example from "../docs/example.json" with { type: "json" };
 import { validate } from "../scripts/validate.ts";
 import { pack, unpack } from "../server/pack.ts";
 import { at, translate } from "../shared/content.ts";
@@ -57,6 +58,15 @@ describe("content integrity", () => {
     expect(() => validate([input, { ...input, id: "second", name: { ja: "other" } }])).toThrow();
     expect(() => validate([{ ...input, name: { en: "X" } }])).toThrow();
     expect(() => validate([{ ...input, tags: ["missing"] }])).toThrow();
+  });
+  it("the example can be dropped into the collection, but misaligned commands cannot", () => {
+    expect(validate(example)).toHaveLength(1);
+    const demo = at(example, 0);
+    const invalid = {
+      ...demo,
+      samples: [...demo.samples, { kind: "ops", text: "push\npop", meaning: { ja: "追加" } }],
+    };
+    expect(() => validate([invalid])).toThrow("grouped answers");
   });
   it("locale fallback", () => {
     expect(translate({ ja: "ねこ", en: "cat" }, "en")).toBe("cat");
