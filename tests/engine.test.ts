@@ -78,6 +78,7 @@ describe("quizzes", () => {
     run("start");
     const correct = answer();
     expect(frame().quiz?.options.length).toBe(10);
+    expect(frame().quiz?.language).toBeNull();
     expect(frame().quiz?.solution).toBeNull();
     expect(frame().quiz?.correct).toBeNull();
     for (const peer of peers.slice(0, -1)) {
@@ -103,6 +104,7 @@ describe("quizzes", () => {
     expect(game.pool).toHaveLength(1);
     const q = frame().quiz;
     expect(new Set(q?.options).size).toBe(10);
+    expect(q?.language).toBeTruthy();
     const n = answer();
     choose(n);
     expect(frame().quiz?.solution?.meaning).toBe(q?.options[n] ?? "");
@@ -264,4 +266,24 @@ describe("room integrity and match schedule", () => {
     }
     expect([...optionSizes]).toEqual([4]);
   });
+});
+
+it("forms a ten-way meaning quiz for every shipped language, with matching group sizes", () => {
+  const rng = seeded(456);
+  for (const lang of db.entries) {
+    const { game } = setup({ mode: "interpret", questions: 1, choices: 10 });
+    const single = { entries: [lang], byId: db.byId, hints: db.hints };
+    if (!act(single, game, "p0", { type: "start", step: game.step }, 100, rng)) {
+      throw new Error(lang.id);
+    }
+    const q = game.quiz;
+    if (!q) {
+      throw new Error(lang.id);
+    }
+    const s = at(lang.samples, q.target.sample);
+    expect(new Set(q.options).size).toBe(10);
+    expect(q.options[q.correct]).toBe(s.meaning.ja);
+    const lines = s.meaning.ja.split(" ／ ").length;
+    expect(q.options.every((v) => v.split(" ／ ").length === lines)).toBe(true);
+  }
 });

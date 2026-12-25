@@ -16,6 +16,7 @@ import {
   type Summary,
 } from "../shared/game.ts";
 
+import { type Alternatives, alternatives, family } from "./choices.ts";
 export type Random = () => number;
 interface Card {
   lang: string;
@@ -74,11 +75,12 @@ export function initial(): Game {
   };
 }
 export interface Catalog {
+  hints: Alternatives;
   entries: readonly Language[];
   byId: Map<string, Language>;
 }
-export function catalog(entries: readonly Language[]): Catalog {
-  return { entries, byId: new Map(entries.map((d) => [d.id, d])) };
+export function catalog(entries: readonly Language[], hints = alternatives(entries)): Catalog {
+  return { entries, hints, byId: new Map(entries.map((d) => [d.id, d])) };
 }
 function language(data: Catalog, id: string): Language {
   const lang = data.byId.get(id);
@@ -121,6 +123,21 @@ function draw(data: Catalog, g: Game, id: string, rng: Random, except = -1): Car
   if (available.length === 0) {
     used.length = 0;
     available = indices;
+  }
+  // Weight single examples so command tables do not drown out programs.
+  const singles = available.filter((i) => {
+    const kind = at(samples, i).kind;
+    return kind === "program" || kind === "excerpt";
+  });
+  if (
+    singles.length > 0 &&
+    available.some((i) => {
+      const kind = at(samples, i).kind;
+      return kind === "ops" || kind === "programs";
+    }) &&
+    rng() < 0.48
+  ) {
+    available = singles;
   }
   const chosen = at(available, Math.floor(rng() * available.length));
   g.used[`lang-${id}`] = [...used, chosen];
@@ -184,34 +201,25 @@ function optionList(data: Catalog, g: Game, target: Card, rng: Random): Quiz {
     }
   } else {
     const near = language(data, target.lang).samples;
-    for (const s of shuffled(near, rng)) {
-      if (s.kind === item.kind) {
-        choices.add(translate(s.meaning));
-      }
-      if (choices.size >= limit) {
-        break;
-      }
-    }
-    if (choices.size < limit) {
-      for (const s of shuffled(near, rng)) {
-        choices.add(translate(s.meaning));
+    const group = family(sample(data, target));
+    function add(values: string[]) {
+      for (const value of shuffled(values, rng)) {
         if (choices.size >= limit) {
           break;
         }
+        choices.add(value);
       }
     }
+    add(near.filter((s) => family(s) === group).map((s) => translate(s.meaning)));
     if (choices.size < limit) {
-      for (const lang of data.entries) {
-        for (const s of lang.samples) {
-          choices.add(translate(s.meaning));
-          if (choices.size >= limit) {
-            break;
-          }
-        }
-        if (choices.size >= limit) {
-          break;
-        }
-      }
+      add(data.hints[group] ?? []);
+    }
+    // A custom pack may introduce a new group with fewer distinct meanings.
+    if (choices.size < limit) {
+      add(near.map((s) => translate(s.meaning)));
+    }
+    if (choices.size < limit) {
+      add(Object.values(data.hints).flat());
     }
   }
   const options = shuffled([...choices], rng);
@@ -516,6 +524,8 @@ export function view(data: Catalog, g: Game, now: number): Snapshot {
     history: g.history,
     quiz: q
       ? {
+          language:
+            round(g).style === "interpret" ? translate(language(data, q.target.lang).name) : null,
           front: { text: sample(data, q.target).text, kind: sample(data, q.target).kind },
           options: q.options,
           solution: revealQuiz ? key(data, q.target) : null,

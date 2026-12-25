@@ -158,6 +158,7 @@ export interface PublicPlayer extends Person {
   choice: number | null;
 }
 export interface PublicQuiz {
+  language: string | null;
   front: Face;
   options: string[];
   solution: Key | null;

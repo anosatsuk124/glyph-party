@@ -1,5 +1,7 @@
 import type { Language, Listing, Sample } from "../shared/content.ts";
 
+import { type Alternatives, alternatives } from "./choices.ts";
+
 interface Row extends Listing {
   from: number;
   to: number;
@@ -17,13 +19,16 @@ export function pack(languages: readonly Language[]) {
     offset += chunk.length;
     return { ...meta, from, to: offset };
   });
-  return { manifest: JSON.stringify(rows), body: chunks.join("") };
+  return {
+    manifest: JSON.stringify({ rows, hints: alternatives(languages) }),
+    body: chunks.join(""),
+  };
 }
 
-export function unpack(manifest: string, body: string): Language[] {
-  const rows: Row[] = JSON.parse(manifest);
+export function unpack(manifest: string, body: string) {
+  const { rows, hints }: { rows: Row[]; hints: Alternatives } = JSON.parse(manifest);
   // Most requests need the index and just one language. Keep cold starts cheap.
-  return rows.map(({ from, to, ...meta }) => {
+  const entries: Language[] = rows.map(({ from, to, ...meta }) => {
     let cache: Sample[] | undefined;
     return {
       ...meta,
@@ -36,4 +41,5 @@ export function unpack(manifest: string, body: string): Language[] {
       },
     };
   });
+  return { entries, hints };
 }

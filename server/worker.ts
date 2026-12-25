@@ -35,8 +35,8 @@ const stateKey = "game-v1";
 let catalogCache: Catalog | undefined;
 function data(): Catalog {
   if (!catalogCache) {
-    const languages = unpack(manifest, raw);
-    catalogCache = catalog(languages);
+    const { entries, hints } = unpack(manifest, raw);
+    catalogCache = catalog(entries, hints);
   }
   return catalogCache;
 }

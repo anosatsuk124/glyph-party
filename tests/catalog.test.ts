@@ -129,7 +129,8 @@ describe("wire validation", () => {
 
 it("lazy Worker data decoding preserves every sample, symbol and attribution", () => {
   const packed = pack(db.entries);
-  const result = unpack(packed.manifest, packed.body);
+  const { entries: result, hints } = unpack(packed.manifest, packed.body);
+  expect(hints).toEqual(db.hints);
   expect(result.length).toBe(db.entries.length);
   for (const [id, language] of result.entries()) {
     const original = at(db.entries, id);

@@ -1,9 +1,11 @@
 import { bindings, defineConfig, exports } from "cf/config";
 
+const workerName = "glyph-party";
+
 // biome-ignore lint/style/noDefaultExport: The configuration loader imports the default export.
 export default defineConfig({
   worker: {
-    name: "glyph-party",
+    name: workerName,
     compatibilityDate: "2026-04-01",
     entrypoint: "server/worker.ts",
     workersDev: true,
@@ -13,7 +15,7 @@ export default defineConfig({
     },
     env: {
       ROOMS: bindings.durableObject({
-        worker: "glyph-party",
+        worker: workerName,
         exportName: "Room",
       }),
     },
