@@ -16,7 +16,7 @@ export function Players(p: Scene) {
       </div>
       <div class="score-row">
         <For each={sorted()}>
-          {(v, i) => (
+          {(v) => (
             <div class="person" data-self={v.id === p.room.me()} data-offline={!v.online}>
               <div class="avatar" data-n={p.state.players.findIndex((x) => x.id === v.id) % 5}>
                 {Array.from(v.name)[0]}
@@ -45,7 +45,9 @@ export function Players(p: Scene) {
               <Show when={v.id === p.state.turn && p.state.phase === "memory"}>
                 <Icon name="play" size={16} />
               </Show>
-              <Show when={i() === 0 && p.state.phase === "over" && v.score > 0}>
+              <Show
+                when={v.score === sorted()[0]?.score && p.state.phase === "over" && v.score > 0}
+              >
                 <Icon name="crown" />
               </Show>
             </div>
@@ -93,14 +95,17 @@ function Solution(p: { answer: Key }) {
     </div>
   );
 }
-function Prompt(p: { front: Face }) {
+function Prompt(p: { front: Face; language: string | null }) {
   return (
     <div class="prompt">
       <div>
         <i />
         <i />
         <i />
-        <strong>{kindsJa[p.front.kind]}</strong>
+        <strong>
+          {p.language ? p.language + " ・ " : ""}
+          {kindsJa[p.front.kind]}
+        </strong>
       </div>
       <pre dir="auto" classList={{ long: p.front.text.length > 90 }}>
         {p.front.text}
@@ -164,7 +169,7 @@ function Quiz(p: Scene & { quiz: PublicQuiz }) {
         </b>
       </div>
       <h2>{promptTitle(p.state, p.quiz)}</h2>
-      <Prompt front={p.quiz.front} />
+      <Prompt language={p.quiz.language} front={p.quiz.front} />
       <div class="answers">
         <Index each={p.quiz.options}>
           {(option, i) => (
@@ -370,6 +375,29 @@ function Results(p: Scene) {
         </For>
       </div>
       <Next {...p} />
+      <Show when={p.state.tiles.length > 0}>
+        <details class="recap">
+          <summary>
+            {t.review}（{p.state.moves}
+            {t.flips}）
+          </summary>
+          <For each={p.state.tiles}>
+            {(tile, i) => (
+              <Show when={tile.solution}>
+                {(answer) => (
+                  <article>
+                    <b>
+                      #{i() + 1}　{kindsJa[answer().kind]}
+                    </b>
+                    <pre dir="auto">{answer().text}</pre>
+                    <Solution answer={answer()} />
+                  </article>
+                )}
+              </Show>
+            )}
+          </For>
+        </details>
+      </Show>
     </section>
   );
 }

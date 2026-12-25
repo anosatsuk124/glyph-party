@@ -31,6 +31,7 @@ export function useRoom() {
   const [status, setStatus] = createSignal<"home" | "wait" | "ready" | "retry">("home");
   const [notice, setNotice] = createSignal("");
   let current: WebSocket | undefined;
+  let confirmed: Snapshot | undefined;
   let reconnect = 0;
   let generation = 0;
   let timer = 0;
@@ -45,6 +46,11 @@ export function useRoom() {
   function send(a: Action) {
     if (current?.readyState === WebSocket.OPEN) {
       current.send(JSON.stringify(a));
+      // Socket messages are ordered. Apply a host edit immediately, even before the echo.
+      const room = state();
+      if (a.type === "settings" && room?.phase === "lobby" && owner()) {
+        setState({ ...room, settings: a.settings, step: room.step + 1 });
+      }
     }
   }
   function stop() {
@@ -70,12 +76,16 @@ export function useRoom() {
     const socket = new WebSocket(target, ["glyph-v1", `p.${secret}`]);
     current = socket;
     let prepare = first;
+    confirmed = undefined;
     socket.onmessage = (event: MessageEvent<string>) => {
       if (no !== generation || socket !== current) {
         return;
       }
       const packet: Message = JSON.parse(event.data);
       if (packet.type === "error") {
+        if (confirmed) {
+          setState(confirmed);
+        }
         notify(t.invalid);
         return;
       }
@@ -87,6 +97,16 @@ export function useRoom() {
         return;
       }
       const s = packet.state;
+      const predicted = state();
+      const local =
+        confirmed &&
+        predicted?.phase === "lobby" &&
+        s.phase === "lobby" &&
+        s.host === me() &&
+        s.step < predicted.step
+          ? predicted
+          : undefined;
+      confirmed = s;
       if (
         s.phase !== state()?.phase &&
         (s.phase === "quiz" ||
@@ -97,7 +117,7 @@ export function useRoom() {
       ) {
         globalThis.scrollTo(0, 0);
       }
-      setState(s);
+      setState(local ? { ...s, settings: local.settings, step: local.step } : s);
       setStatus("ready");
       attempts = 0;
       if (prepare && owner() && s.phase === "lobby") {

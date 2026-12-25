@@ -151,6 +151,7 @@ export const t = {
   guide2: "得点と回答方法",
   guide3: "カードについて",
   list: "出題候補を見る",
+  review: "このセットのカードを見返す",
   soloRecord: "ひとりプレイ",
   maxName: "18文字以内",
   soloJoin: "1人から遊べます",

@@ -999,6 +999,7 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
   background: var(--mint);
 }
 .prompt strong {
+  overflow-wrap: anywhere;
   font-size: 12px;
   color: #ddd6ff;
   margin-left: 5px;
@@ -1245,6 +1246,24 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
 }
 .results {
   text-align: center;
+}
+.recap {
+  text-align: left;
+  margin-top: 24px;
+}
+.recap article {
+  border-top: 2px dashed #dad4ed;
+  margin-top: 12px;
+  padding: 14px 0;
+}
+.recap article > pre {
+  margin-top: 8px;
+  background: #262246;
+  color: #fffdf5;
+  padding: 14px;
+  border-radius: 12px;
+  max-height: 42vh;
+  overflow: auto;
 }
 .results h2 {
   justify-content: center;
