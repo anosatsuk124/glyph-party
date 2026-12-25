@@ -1,0 +1,134 @@
+/* Unicode-range sliced WOFF2 fonts (SIL OFL 1.1). */
+@font-face {
+  font-family: Display;
+  src: url("/fonts/display.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  unicode-range:
+    U+20-7E, U+2026, U+3000-3002, U+300C-300F, U+301C, U+3041-3094, U+30A1-30FC, U+51FA, U+56F3, U+5B9A, U+5BFE, U+6210, U+6226, U+65B9, U+679C, U+7D50, U+7E3E, U+8A00, U+8A2D, U+8A9E, U+904A, U+9451, U+984C, U+FF01, U+FF08-FF09, U+FF1F;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-zen-01.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range:
+    U+4E10-55A8, U+55F7-57D6, U+583D-59D9, U+5A40-5A6C, U+5ABC-6327, U+636B-67C0, U+6801-6844;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-zen-02.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+6846-72BE, U+7324-78BE, U+7911-7E9C, U+7F3A-7F58;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-zen-03.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+7F5F-80AD, U+8109-8B8E, U+8C3A-8D13, U+8D67-8D81, U+8DDB-8F63, U+8FA7-943A;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-zen-04.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range:
+    U+9441-9481, U+9587-95E5, U+9628-9874, U+98B6-9955, U+9997-9A6A, U+9AAD-9C32, U+9C76,
+    U+9CE7-9E1B, U+9E7D-9F9D, U+F929, U+F9DC-FA2D;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-ext.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range:
+    U+348-37F, U+464-4A9, U+514-52F, U+900-97F, U+10FB, U+1AB0-1ACE, U+1C80-1C88, U+1D02-1DFF, U+2000-2189, U+2C60-2C7F, U+2DE0-2E5D, U+A640-A69F, U+A700-A7FF, U+A8FF-A92E, U+AB30-AB6B, U+FE00-FE2F, U+FEFF, U+FFFC-FFFD, U+10780-107BA, U+1DF00-1DF1E;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-sym.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range:
+    U+100-51D, U+591-5F4, U+E3F, U+1D00-1FFE, U+2070-20B5, U+2102-232A, U+23CE-2473, U+24B8-26B9, U+2713-271D, U+2776-2793, U+27E6-27E9, U+2A00-2A2F, U+2C71-2C7D, U+2E17-2E29, U+2E85-2FD5, U+31F0-31FF, U+3251-325F, U+32B1-32BF, U+471F, U+A730-A731, U+A78A-A78C, U+FA11, U+FA66, U+FB00-FB06, U+FE19-FE46, U+1B000-1B001, U+1D538-1D55C, U+1D715, U+1D7D8-1D7F6, U+201A2, U+20B9F-20BB7, U+25771, U+2634C, U+26ED9, U+27FB7;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-01.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+4E01-546A;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-02.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+5471-5C6E;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-03.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+5C6F-62F7;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-04.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+62FE-69AE;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-05.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+69B4-7235;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-06.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+723A-7AD3;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-07.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+7AD5-7E96, U+7F36-82A6;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-08.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+82AD-8B9A, U+8C37-8C79;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-09.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+8C8A-8D16, U+8D66-947F, U+9580-968D;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-cjk-10.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range: U+968F-9C78, U+9CE9-9E1E, U+9E75-9FA0;
+}
+@font-face {
+  font-family: Round;
+  src: url("/fonts/round-core.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 950;
+  unicode-range:
+    U+20-7E, U+A0-FF, U+2002-2007, U+2009, U+2010-2027, U+2030-2037, U+2039-2040, U+2043-204B, U+204F-2050, U+2052-2053, U+3000-301F, U+3030-3035, U+303B-303D, U+3041-3096, U+3099-30FF, U+4E00, U+4E09-4E0B, U+4E16, U+4E26, U+4E2D, U+4E3B, U+4E57, U+4E71, U+4E86, U+4E88, U+4E8B-4E8C, U+4E92, U+4EA4, U+4EBA, U+4ECA, U+4ED5-4ED6, U+4ED8, U+4EE3-4EE5, U+4EF6, U+4F11, U+4F1A, U+4F1D, U+4F3C, U+4F4D-4F4F, U+4F53, U+4F55, U+4F59, U+4F5C, U+4F7F, U+4F8B, U+4FC2, U+4FDD, U+4FE1, U+500B, U+500D, U+5019, U+501F, U+5024, U+505C, U+5076, U+5098, U+50CD, U+512A, U+5143-5144, U+5148, U+5165, U+5168, U+516C, U+5171, U+5178, U+5185, U+518A, U+518D, U+51AC, U+51B7, U+51E6, U+51FA, U+5206-5207, U+5217, U+521D, U+5224-5225, U+5230, U+5236, U+523A, U+5247, U+524D, U+5272, U+529B, U+529F-52A0, U+52A9, U+52B9, U+52C9, U+52D5, U+52DD, U+52E2, U+5316-5317, U+5339-533A, U+5348, U+534A, U+5354, U+5357-5358, U+5370, U+539A, U+539F, U+53BB, U+53C2, U+53CB, U+53CD-53CE, U+53D6-53D7, U+53E4, U+53EF-53F0, U+53F2-53F3, U+53F7, U+5404, U+5408, U+540C-540D, U+5411, U+541B, U+5426, U+542B, U+5438-5439, U+5473, U+547C-547D, U+548C, U+54B2, U+54C1, U+54E1, U+554F, U+56DE, U+56F2-56F3, U+56FA, U+56FD, U+570F, U+5712, U+571F, U+5728, U+5730, U+578B, U+57FA, U+5834, U+5897, U+58F0, U+5909, U+590F, U+5915-5916, U+591A, U+591C, U+5927, U+5929-592A, U+592E, U+5947, U+5973, U+597D, U+59C9, U+59CB, U+5B50, U+5B57-5B58, U+5B64, U+5B66, U+5B8C, U+5B9A, U+5B9F, U+5BA2-5BA3, U+5BB6, U+5BCC, U+5BFE, U+5C04, U+5C0E-5C0F, U+5C11, U+5C3E, U+5C48, U+5C4B, U+5C5E, U+5C71, U+5CB8, U+5DDD, U+5DE5-5DE6, U+5DF1, U+5E02, U+5E2B, U+5E2D, U+5E30, U+5E45, U+5E73-5E74, U+5E83, U+5E97, U+5EA6-5EA7, U+5EAD, U+5EFA, U+5F0F, U+5F15, U+5F1F, U+5F31, U+5F37, U+5F53, U+5F62, U+5F7C, U+5F85, U+5F8C, U+5F97, U+5FA1, U+5FAE, U+5FC3, U+5FC5, U+5FD8, U+5FDC, U+5FF5, U+601D, U+6025, U+6027, U+6052, U+610F, U+611B, U+611F, U+614B, U+6210, U+6226, U+623B, U+6240, U+624B, U+6298, U+629C, U+629E, U+62B1, U+62BC-62BD, U+62DB, U+62E0, U+62F6, U+6301, U+6307, U+6311, U+6328, U+6368, U+6392, U+639B, U+63A2, U+63A5, U+63CF, U+63DB, U+64CD, U+6539, U+6559, U+6563, U+6570, U+6574, U+6587, U+6589, U+6599, U+65AD, U+65B0, U+65B9, U+65C5, U+65CF, U+65E5, U+65E9, U+660E, U+6613, U+661F, U+6625, U+6628, U+663C, U+6642, U+6669, U+6674, U+6691, U+6696-6697, U+66DC, U+66F4, U+66F8, U+66FF-6700, U+6708-6709, U+671D, U+6728, U+672B-672C, U+673A, U+6751, U+6761, U+6765, U+676F, U+6771, U+6790, U+679A, U+679C, U+67B6, U+6821, U+6839, U+683C, U+68B0, U+68EE, U+691C, U+697D, U+6A2A, U+6A5F, U+6B21, U+6B4C, U+6B62-6B63, U+6B69, U+6B74, U+6B8B, U+6BCD-6BCE, U+6BD4, U+6C17, U+6C34, U+6C42, U+6C7A, U+6C88, U+6CD5, U+6CE8, U+6D3B, U+6D3E, U+6D41, U+6D5C, U+6D77, U+6D88, U+6DBC, U+6DF1, U+6E1B, U+6E21, U+6E29, U+6E56, U+6E80, U+6E96, U+6F84, U+6FC0, U+6FE1, U+706B, U+70B9, U+7121, U+7126, U+7136, U+713C, U+7167, U+71B1, U+7236, U+7247, U+725B, U+7269, U+72AC, U+72B6, U+72EC, U+732B, U+7372, U+7387, U+73FE, U+7406, U+7409, U+751F, U+7528, U+7531, U+7537, U+753A-753B, U+754C, U+756A, U+767A, U+767D, U+7684, U+76EE, U+76F4, U+76F8, U+771F-7720, U+7740, U+77E5, U+7802, U+78BA, U+793A, U+7956, U+795E, U+79C1, U+79CB, U+79D1-79D2, U+79F0, U+79FB, U+7A2E, U+7A4D, U+7A4F, U+7A7A, U+7A93, U+7ACB, U+7AF6, U+7B11, U+7B26, U+7B2C, U+7B49, U+7B54, U+7B97, U+7BC0, U+7BC4, U+7C21, U+7C8B, U+7CFB, U+7D04, U+7D19, U+7D20, U+7D22, U+7D42, U+7D44, U+7D4C, U+7D50, U+7D76, U+7D9A, U+7DD1-7DD2, U+7DDA, U+7E70, U+7F6E, U+7F8E, U+7FA4, U+7FA9, U+8005, U+805E, U+8089, U+80A2, U+80FD, U+81A0, U+81EA, U+81F4, U+821E-821F, U+8239, U+826F, U+8272, U+82B1, U+82B8, U+82F1, U+8336, U+8349, U+83DC, U+843D, U+8449, U+884C, U+8853, U+8857, U+8868, U+8870, U+88C5, U+88DC, U+88FD, U+8907, U+8981, U+898B, U+898F, U+89AA, U+89B3, U+89D2, U+89E3, U+8A00, U+8A08, U+8A18, U+8A2D, U+8A33, U+8A3C, U+8A5E, U+8A71-8A72, U+8A8D, U+8A9E, U+8AA4, U+8AAC-8AAD, U+8ABF, U+8AD6, U+8AF8, U+8B1D, U+8C4A, U+8CB7, U+8CC7, U+8D64, U+8D70, U+8DB3, U+8EAB, U+8ECA, U+8EE2, U+8F03, U+8F1D, U+8FBA, U+8FBC, U+8FD1, U+8FD4, U+8FF0, U+8FFD, U+9000, U+9006, U+9014, U+901A, U+901F, U+9023, U+9031-9032, U+904A-904B, U+904E, U+9053-9055, U+9060, U+9069, U+9078, U+90E8, U+90F7, U+90FD, U+914D, U+91C8, U+91CD-91CF, U+91D1, U+9244, U+9332, U+9451, U+9577, U+9589, U+958B, U+9593, U+95A2, U+964D, U+9650, U+9664, U+967D, U+968E, U+969B, U+96C6, U+96E2-96E3, U+96E8, U+96EA, U+96FB, U+9752, U+9759, U+975E, U+9762, U+97F3, U+9805-9806, U+982D, U+984C, U+985E, U+98A8, U+98DB, U+98DF, U+98EF, U+98F2, U+9928, U+9999, U+99C5, U+9AD8, U+9B5A, U+9BAE, U+9CE5, U+9EC4, U+9ED2, U+FF01-FF9F, U+FFE0-FFE6;
+}

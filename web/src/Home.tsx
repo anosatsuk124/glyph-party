@@ -182,7 +182,17 @@ function Guide() {
           </li>
           <li>
             <a href="/OFL-rounded.txt" target="_blank" rel="noreferrer">
-              Rounded M+ (OFL)
+              M PLUS Rounded 1c (OFL)
+            </a>
+          </li>
+          <li>
+            <a href="/OFL-zenmaru.txt" target="_blank" rel="noreferrer">
+              Zen Maru Gothic (OFL)
+            </a>
+          </li>
+          <li>
+            <a href="/OFL-noto.txt" target="_blank" rel="noreferrer">
+              Noto Sans (OFL)
             </a>
           </li>
         </ul>

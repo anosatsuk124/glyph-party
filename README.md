@@ -99,4 +99,4 @@ mise run deploy
 
 - [Esolang wiki](https://esolangs.org/wiki/Esolang:Copyrights)（CC0 1.0）
 - [TheRenegadeCoder / Sample Programs](web/public/SAMPLE-LICENSE.txt)（MIT）
-- [Dela Gothic One](web/public/OFL-heading.txt) / [M PLUS Rounded 1c](web/public/OFL-rounded.txt)（SIL OFL 1.1）
+- [Dela Gothic One](web/public/OFL-heading.txt) / [M PLUS Rounded 1c](web/public/OFL-rounded.txt) / [Zen Maru Gothic](web/public/OFL-zenmaru.txt) / [Noto Sans](web/public/OFL-noto.txt)（SIL OFL 1.1）

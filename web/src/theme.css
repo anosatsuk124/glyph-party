@@ -1,14 +1,3 @@
-@font-face {
-  font-family: Round;
-  src: url(/round.woff2) format("woff2");
-  font-display: swap;
-  font-weight: 400 950;
-}
-@font-face {
-  font-family: Display;
-  src: url(/display.woff) format("woff");
-  font-display: swap;
-}
 :root {
   --ink: #241f45;
   --paper: #fffdf6;
@@ -22,10 +11,12 @@
   --small: 2px solid var(--ink);
   --shadow: 0 5px 0 var(--ink);
   color: var(--ink);
-  font-family: Round, "Hiragino Maru Gothic ProN", "Noto Sans CJK JP", sans-serif;
+  font-family:
+    Round, "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", "Noto Sans CJK JP",
+    "Meiryo", sans-serif;
   font-weight: 800;
   background: #fff9e9;
-  font-synthesis: none;
+  font-synthesis: style small-caps;
   -webkit-font-smoothing: antialiased;
 }
 * {
@@ -137,13 +128,43 @@ pre {
   font:
     600 15px / 1.55 ui-monospace,
     SFMono-Regular,
+    "SF Mono",
+    Menlo,
     Consolas,
     "Liberation Mono",
+    "Noto Sans Mono",
     monospace;
   overflow-wrap: anywhere;
   white-space: pre-wrap;
   tab-size: 2;
   unicode-bidi: plaintext;
+}
+pre.prose {
+  font-family:
+    "Noto Sans",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    "Hiragino Sans",
+    "BIZ UDPGothic",
+    "Yu Gothic UI",
+    "Apple SD Gothic Neo",
+    "Noto Sans CJK JP",
+    "Geeza Pro",
+    "Kohinoor Devanagari",
+    "Kohinoor Bangla",
+    "Thonburi",
+    "Myanmar Sangam MN",
+    "Khmer Sangam MN",
+    "Kefa",
+    "Euphemia UCAS",
+    "Plantagenet Cherokee",
+    sans-serif;
+  font-weight: 500;
+  line-height: 1.65;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
 }
 label {
   font-size: 15px;
@@ -569,7 +590,10 @@ dialog::backdrop {
 .guide li {
   font:
     600 15px / 1.8 "Hiragino Sans",
+    "BIZ UDPGothic",
+    "Yu Gothic UI",
     "Noto Sans CJK JP",
+    "Meiryo",
     sans-serif;
   margin: 6px 0 18px;
 }
@@ -1203,6 +1227,10 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
   width: 100%;
   font-size: 12px;
   line-height: 1.3;
+}
+.tile pre.prose {
+  -webkit-line-clamp: 4;
+  line-height: 1.45;
 }
 .tile b {
   font-size: 12px;

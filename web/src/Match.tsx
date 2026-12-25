@@ -1,9 +1,14 @@
 import { createEffect, createSignal, For, Index, Match, onCleanup, Show, Switch } from "solid-js";
+import type { Kind } from "../../shared/content.ts";
 import type { Face, Key, PublicQuiz, Snapshot } from "../../shared/game.ts";
 import { Icon } from "./Icons.tsx";
 import { kindsJa, modesJa, pacesJa, t } from "./ja.ts";
 import type { Scene } from "./Lobby.tsx";
 import { play } from "./sound.ts";
+
+function isProse(kind: Kind) {
+  return kind === "word" || kind === "phrase";
+}
 export function Players(p: Scene) {
   const sorted = () => [...p.state.players].sort((a, b) => b.score - a.score);
   return (
@@ -117,7 +122,7 @@ function Prompt(p: { front: Face; language: string | null }) {
           {kindsJa[p.front.kind]}
         </strong>
       </div>
-      <pre dir="auto" classList={{ long: p.front.text.length > 90 }}>
+      <pre dir="auto" classList={{ long: p.front.text.length > 90, prose: isProse(p.front.kind) }}>
         {p.front.text}
       </pre>
     </div>
@@ -313,7 +318,9 @@ function Board(p: Scene) {
               >
                 {(f) => (
                   <>
-                    <pre dir="auto">{f().text}</pre>
+                    <pre dir="auto" classList={{ prose: isProse(f().kind) }}>
+                      {f().text}
+                    </pre>
                     <Show when={tile().solution}>{(info) => <b>{info().name}</b>}</Show>
                   </>
                 )}
@@ -331,7 +338,9 @@ function Board(p: Scene) {
                   <b>
                     #{n + 1}　{kindsJa[face().kind]}
                   </b>
-                  <pre dir="auto">{face().text}</pre>
+                  <pre dir="auto" classList={{ prose: isProse(face().kind) }}>
+                    {face().text}
+                  </pre>
                   <Show when={p.state.tiles[n]?.solution}>{(a) => <Solution answer={a()} />}</Show>
                 </article>
               )}
@@ -400,7 +409,9 @@ function Results(p: Scene) {
                     <b>
                       #{i() + 1}　{kindsJa[answer().kind]}
                     </b>
-                    <pre dir="auto">{answer().text}</pre>
+                    <pre dir="auto" classList={{ prose: isProse(answer().kind) }}>
+                      {answer().text}
+                    </pre>
                     <Solution answer={answer()} />
                   </article>
                 )}

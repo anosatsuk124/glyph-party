@@ -7,6 +7,7 @@ import { Lobby, type Scene } from "./Lobby.tsx";
 import { MatchView, Players } from "./Match.tsx";
 import { useRoom } from "./session.ts";
 import { isSoundEnabled, play, toggleSound, unlockAudio } from "./sound.ts";
+import "./fonts.css";
 import "./theme.css";
 
 function Room(p: Scene) {
