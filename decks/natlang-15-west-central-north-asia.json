@@ -1,0 +1,5719 @@
+[
+  {
+    "id": "old-aramaic-samalian",
+    "name": {
+      "ja": "古代アラム語"
+    },
+    "rank": 2671,
+    "tags": ["natlang", "classical", "afroasiatic", "semitic"],
+    "source": "https://glottolog.org/resource/languoid/id/olda1245",
+    "samples": [
+      {
+        "text": "summāḳ ̃ semmōḳ",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ṭablā ̃ tuppā",
+        "meaning": {
+          "ja": "太鼓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pāraχtā",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "meṭrā",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "šāṭ ̃ šʁaṭ",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳešṭǎ",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rūχā",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lamχārtā",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barḳā",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parχā",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χwā ̃ χmā",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʁeḳḳārā",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "parthian",
+    "name": {
+      "ja": "パルティア語"
+    },
+    "rank": 2701,
+    "tags": ["natlang", "classical", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/part1239",
+    "samples": [
+      {
+        "text": "astārag",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mihr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ādur",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "isprahmag",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "māh",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "āb",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "zrēh",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "māsyāg",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kōf",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rōd",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ispag",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "āsmān",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "khotanese",
+    "name": {
+      "ja": "ホタネセ語"
+    },
+    "rank": 2713,
+    "tags": ["natlang", "classical", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/khot1251",
+    "samples": [
+      {
+        "text": "urmaysde",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "māstä",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "stārai",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ūtca",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ggarä",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dai",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pryaurä",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nätā",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "haṃdramä",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vāmu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baṃhyä",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gvāysirūna",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bakhtiari",
+    "name": {
+      "ja": "バフティヤーリー語"
+    },
+    "rank": 2791,
+    "tags": ["natlang", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/bakh1245",
+    "samples": [
+      {
+        "text": "aftaw",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "āstāre",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mahle kerdak",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "deryā",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taš",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "didak ≠ bine",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mā",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aw",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "āsemun",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bāldār",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "koh",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rud",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "baraba-tatar",
+    "name": {
+      "ja": "バラバ方言"
+    },
+    "rank": 2803,
+    "tags": ["natlang", "dialect", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/bara1273",
+    "samples": [
+      {
+        "text": "ḳoyaš",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "täŋgis",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yïlɣa",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yanɣïr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ay",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ot",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pOlOt",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balïḳ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yOmïrtḳa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čičäk",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yapraḳ",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yĕl",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bashkir",
+    "name": {
+      "ja": "バシキール語"
+    },
+    "rank": 2809,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/bash1264",
+    "samples": [
+      {
+        "text": "qojaʃ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jondoð",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "diŋgeð",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯlɣa",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hïw",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jamɣɯr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aj",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ut",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bolot",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balɯq",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jomortqa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "säskä",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "crimean-tatar",
+    "name": {
+      "ja": "クリミア・タタール語"
+    },
+    "rank": 2911,
+    "tags": ["natlang", "turkic", "classifier", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/crim1257",
+    "samples": [
+      {
+        "text": "kyneʃ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯldɯz",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "suw",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "deŋiz",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "øzen",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jaɣɯʃ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "køpek",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulut",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "terek",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʨiʨek",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "japraq",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯmɯrta",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "cypriot-arabic",
+    "name": {
+      "ja": "アラビア語キプロス方言"
+    },
+    "rank": 2923,
+    "tags": ["natlang", "dialect", "afroasiatic", "semitic", "grammatical-gender"],
+    "source": "https://glottolog.org/resource/languoid/id/cypr1248",
+    "samples": [
+      {
+        "text": "ʒipel",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k-l-b",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɣ-y-r",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l-y-l",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kilep",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ity-d",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n-w-m",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔ-k-l",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃ-r-b",
+        "meaning": {
+          "ja": "飲む"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɣ-s-l",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "q-ʃ-ʕ",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miʃi",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dagur",
+    "name": {
+      "ja": "ダウール語"
+    },
+    "rank": 2929,
+    "tags": ["natlang", "mongolic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/daur1238",
+    "samples": [
+      {
+        "text": "sarūla",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nara",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gali",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oso",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalje",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ǯagusa",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gol",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "odə",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "huar",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oulun",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kein",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mo:də",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "digor-ossetian",
+    "name": {
+      "ja": "ディゴル方言"
+    },
+    "rank": 2947,
+    "tags": ["natlang", "dialect", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/digo1242",
+    "samples": [
+      {
+        "text": "k'æʒæx",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "st'alu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dengiz",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xor",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "don",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "art",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "funæj kænun",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kæsalgæ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dedenæg",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dumgæ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xæʒaræ",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bælasæ",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dolgan",
+    "name": {
+      "ja": "ドルガン語"
+    },
+    "rank": 2959,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/dolg1241",
+    "samples": [
+      {
+        "text": "hulus",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uot",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kalla:n",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hamï:r",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ïy",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hebirdek",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ebe",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bïlït",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tïal",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kötör",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d'ie",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dongxiang",
+    "name": {
+      "ja": "サンタ語"
+    },
+    "rank": 2965,
+    "tags": ["natlang", "mongolic", "classifier", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/dong1285",
+    "samples": [
+      {
+        "text": "dʐaɣasun",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "moron",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xodun",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qan",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "asɯman",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʂasun",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "futʂuɣudu",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noɣəi",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Gura",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oliən",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bunʥu",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mutun",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "east-yugur",
+    "name": {
+      "ja": "東部ユグル語"
+    },
+    "rank": 2983,
+    "tags": ["natlang", "mongolic"],
+    "source": "https://glottolog.org/resource/languoid/id/east2337",
+    "samples": [
+      {
+        "text": "naran",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qusun",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mereen",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dʒaʁasən",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hodən",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalii",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Gal",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "salGən",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noxGui",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʃasən",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɔ:dən",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "even",
+    "name": {
+      "ja": "エヴェン語"
+    },
+    "rank": 3043,
+    "tags": ["natlang", "tungusic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/even1260",
+    "samples": [
+      {
+        "text": "aˁtkiˁqaˁn",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oˁːsiˁqaˁt",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ńoːlten",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oˁqaˁːt",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "toˁɣ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɲaˁːɲiˁn",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miˁ͡aˁwuˁn",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ħaˁlgaˁn-daˁ",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iˁ͡aˁsaˁ́l",
+        "meaning": {
+          "ja": "目"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uˁdaˁn",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iˁmenre",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "togečin",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gagauz",
+    "name": {
+      "ja": "ガガウズ語"
+    },
+    "rank": 3055,
+    "tags": ["natlang", "turkic", "evidentiality", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/gaga1249",
+    "samples": [
+      {
+        "text": "gyneʃ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yïldïz",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "deniz",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ja:mur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "köpek",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balïk",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čiček",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "japrak",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ka:r",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yïmïrta",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gök",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "halh-mongolian",
+    "name": {
+      "ja": "ハルハ・モンゴル語"
+    },
+    "rank": 3103,
+    "tags": ["natlang", "mongolic", "case-rich", "evidentiality", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/halh1238",
+    "samples": [
+      {
+        "text": "t̪s̪het̪s̪heg",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔɢt̪hɔrɢʊi",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɵt̪s̪hjɵgt̪ɵr",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n̪ar",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪aɮai",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪s̪aɢas",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɢaɮ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪s̪haɢaan̪",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mʊβʊʊn̪",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "us",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n̪ɔxɔi",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pɔrɔɔ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "hokkaido-ainu",
+    "name": {
+      "ja": "北海道アイヌ語"
+    },
+    "rank": 3139,
+    "tags": [
+      "natlang",
+      "paleosiberian",
+      "classifier",
+      "evidentiality",
+      "polysynthetic",
+      "sov",
+      "tonal"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/ainu1240",
+    "samples": [
+      {
+        "text": "sírpeker cúpkamuy",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kúnne cúpkamuy",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kinásutun kamúy",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wakka",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nupurí",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nɔtʃiw",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "únci",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niskotor",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kamujhum",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "antʃikaɾ",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "acuy",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hapáppo",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "iron-ossetian",
+    "name": {
+      "ja": "イロン方言"
+    },
+    "rank": 3177,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "iranian",
+      "grammatical-gender",
+      "nominative",
+      "polysynthetic",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/iron1242",
+    "samples": [
+      {
+        "text": "рацу-бацу кæнын",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "истæмæ бæллын",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "денджыз",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "цæхæр",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "арвырттывд",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "цæстытыл уайын",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "стъалы",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "сæумæрайсом",
+        "meaning": {
+          "ja": "朝"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "арвырдын",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "саувадыг",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "хур",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "мæй",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "judeo-iraqi-arabic",
+    "name": {
+      "ja": "ユダヤ・イラク・アラビア語"
+    },
+    "rank": 3212,
+    "tags": ["natlang", "afroasiatic", "semitic"],
+    "source": "https://glottolog.org/resource/languoid/id/jude1266",
+    "samples": [
+      {
+        "text": "ʃamis",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na:rˁ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma:j",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʧalib",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tˁeer",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "leela",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃaxisˁ",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "əsəm",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ħaliq",
+        "meaning": {
+          "ja": "口"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fa:d",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔi:d",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʕirig",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "judeo-tat",
+    "name": {
+      "ja": "ユダヤ・タート語"
+    },
+    "rank": 3217,
+    "tags": ["natlang", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/jude1256",
+    "samples": [
+      {
+        "text": "муьгьбетлуь бире",
+        "meaning": {
+          "ja": "愛する"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "видов-видов сохде",
+        "meaning": {
+          "ja": "走る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "чуьшме",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гІэтош",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "хьофдранге",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гуром-гуром",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "дерьёгь",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "биренгъине",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "астара",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "менг",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "овозе кешире",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гІов",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "judeo-yemeni-arabic",
+    "name": {
+      "ja": "ユダヤ・イエメン・アラビア語"
+    },
+    "rank": 3222,
+    "tags": ["natlang", "afroasiatic", "semitic"],
+    "source": "https://glottolog.org/resource/languoid/id/jude1267",
+    "samples": [
+      {
+        "text": "maaʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tˁajr",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ħuut",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔism",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lajl",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galb",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʕajn",
+        "meaning": {
+          "ja": "目"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ragad",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ibsˁar",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔakal",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃirib",
+        "meaning": {
+          "ja": "飲む"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yad",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "jurchen",
+    "name": {
+      "ja": "女真語"
+    },
+    "rank": 3227,
+    "tags": ["natlang", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/jurc1239",
+    "samples": [
+      {
+        "text": "šəun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biəa",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "timahanəŋgi",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ušiha",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bira",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mədə",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "indahu",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imaŋgi",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimuha",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "šisənəŋgi",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dobori",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "agua",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kalmyk",
+    "name": {
+      "ja": "カルムイク語"
+    },
+    "rank": 3242,
+    "tags": ["natlang", "dialect", "mongolic", "evidentiality"],
+    "source": "https://glottolog.org/resource/languoid/id/kalm1244",
+    "samples": [
+      {
+        "text": "narn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sar",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "usn",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gal",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sal'kn",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hol",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "odn",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "zahsn",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "šuvun",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "öčküldür",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noxa",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kangjia",
+    "name": {
+      "ja": "康家語"
+    },
+    "rank": 3252,
+    "tags": ["natlang", "mongolic"],
+    "source": "https://glottolog.org/resource/languoid/id/kang1281",
+    "samples": [
+      {
+        "text": "narɔ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʤiʁasun",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murɔ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "futɔ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nuʁuai",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "asmani",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χai",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gura",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʧasun",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʤasun",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʧiʧiu",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kara-kalpak",
+    "name": {
+      "ja": "カラカルパク語"
+    },
+    "rank": 3257,
+    "tags": ["natlang", "turkic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kara1467",
+    "samples": [
+      {
+        "text": "ʒ˳aːlən",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʒ˳ɨldɨz̥",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qʉjaʃ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʲeŋiz̥",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d̥arja",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sʊː",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "žawïn",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "samal",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gøbʲelʲɛk",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kiʃkʲentaj",
+        "meaning": {
+          "ja": "小さい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taʊ",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daraxt",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "karachay-balkar",
+    "name": {
+      "ja": "カラチャイ・バルカル語"
+    },
+    "rank": 3262,
+    "tags": ["natlang", "turkic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kara1465",
+    "samples": [
+      {
+        "text": "ǰulduz",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kyn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "teŋiz",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qanatlɯ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ǰaŋur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čabaḳ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čapraḳ",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ǰel",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kök",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ǰïlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qar",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "keče",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "karaim",
+    "name": {
+      "ja": "カライム語"
+    },
+    "rank": 3267,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/kara1464",
+    "samples": [
+      {
+        "text": "kujaʃ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jumurtχa etc",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "julduz",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tengiz",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "suv",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jamɣur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "özän",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čečägi",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balɯk",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tørɛk",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃɯra oχu",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yel",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "khakas",
+    "name": {
+      "ja": "ハカス語"
+    },
+    "rank": 3292,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/khak1248",
+    "samples": [
+      {
+        "text": "čïltïs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kün",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "suɣ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naŋmïr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čaχayaχ",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tigɘr",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pulut",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palïχ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "adaj",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čil",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nïmïrχa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χaraa",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "khalaj-turkic",
+    "name": {
+      "ja": "チュルク・ハラジ語"
+    },
+    "rank": 3297,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/turk1303",
+    "samples": [
+      {
+        "text": "ʨɔ:bɔ:n",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ha:aj",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hu:ot",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulɯt",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ki:eʨɛ",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "haɣaʨ",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jila:n",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qa:r",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jumurqa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bɔ:ba",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hɛv",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jirɛk",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kumyk",
+    "name": {
+      "ja": "クムク語"
+    },
+    "rank": 3387,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/kumy1244",
+    "samples": [
+      {
+        "text": "коьк коькурей",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "къара булут",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "яшмын яшнай",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гюнеш",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "адамны аты",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "денгиз",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ялин",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "сайанжая",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "туш гоьрмек",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "юлдуз",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "агъачликъ",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "сув",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kur-urmi",
+    "name": {
+      "ja": "キリ語"
+    },
+    "rank": 3397,
+    "tags": ["natlang", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/kuro1242",
+    "samples": [
+      {
+        "text": "sjiun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "osịakta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mukə",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bjɪra",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bjæ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "toː",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lamʊ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "enakịn",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ela.kta",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tigdə",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čeokon",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "emana",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mogholi",
+    "name": {
+      "ja": "モゴール語"
+    },
+    "rank": 3487,
+    "tags": ["natlang", "mongolic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/mogh1245",
+    "samples": [
+      {
+        "text": "nʌrãn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sεtɔra",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "usun",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɣo:l",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čo:sun",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noqɛi",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʉndaɣo:n",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "modun",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kei",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maɣōī",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "abr",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɔi",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mongghul",
+    "name": {
+      "ja": "モングォル語"
+    },
+    "rank": 3497,
+    "tags": ["natlang", "mongolic"],
+    "source": "https://glottolog.org/resource/languoid/id/huzh1238",
+    "samples": [
+      {
+        "text": "muroon",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ghal",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "foodə",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʂʣu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dʑiGasɘ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɕdʑoosə",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noxuai",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "salki",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕasə",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕigudur",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɛdoG",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mughui",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mrassu-shor-tutal",
+    "name": {
+      "ja": "ショル語"
+    },
+    "rank": 3502,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/shor1247",
+    "samples": [
+      {
+        "text": "tɕɯltɯs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕulat",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕaqkijek",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naɣbur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palïḳ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nïbïrtḳa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aday",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aɣaš",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čïlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳar",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "quʃ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čürek",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nanai",
+    "name": {
+      "ja": "ナナイ語"
+    },
+    "rank": 3522,
+    "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/nana1257",
+    "samples": [
+      {
+        "text": "χwosaqta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "siwun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maɴbwo",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bjæː",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mwuə",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tawa",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "swoɢdata",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puːŋiči",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "twugdə",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "təwəksə",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xədwun",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niəčəːn",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "negidal",
+    "name": {
+      "ja": "ネギダール語"
+    },
+    "rank": 3527,
+    "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/negi1245",
+    "samples": [
+      {
+        "text": "sigwun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oːsikta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "beːga",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "toɣʷo",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nena.hin",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muː",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "abdahaːn",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dolboniː",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "beja",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tematnanin",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laːm",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bagda-jiːn",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nogai",
+    "name": {
+      "ja": "ノガイ語"
+    },
+    "rank": 3537,
+    "tags": ["natlang", "turkic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/noga1249",
+    "samples": [
+      {
+        "text": "коьк гуьрилдев",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "эртенъги шак",
+        "meaning": {
+          "ja": "朝"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "курткашык",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "туьс коьруьв",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "куьн",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "колдынъ ушы",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "йулдыз",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "тенъиз",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "айындырык",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "йамгыр",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "дуьмбирдек",
+        "meaning": {
+          "ja": "太鼓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ай",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "north-azerbaijani",
+    "name": {
+      "ja": "北アゼルバイジャン語"
+    },
+    "rank": 3542,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/nort2697",
+    "samples": [
+      {
+        "text": "ҝөј ҝурултусу",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ҝөј гуршағы",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гуьнеш",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "гара булуд",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "йуху гуьрмек",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "махни охумаг",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "улдуз",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "дерйа",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ајағын алты",
+        "meaning": {
+          "ja": "足"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "куьлек",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "бал чибини",
+        "meaning": {
+          "ja": "ハチ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ај",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "northern-altai",
+    "name": {
+      "ja": "北アルタイ語"
+    },
+    "rank": 3557,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/nort2686",
+    "samples": [
+      {
+        "text": "jɯldɯs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aɣaʃ+arazɯ",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nʲaŋmɯr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "teŋis",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕalbɯraq",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tegri",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʨeʥek",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕɯlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nʲurtqa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tura",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɕyrek",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aɣaʃ",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "oroch",
+    "name": {
+      "ja": "オロチ語"
+    },
+    "rank": 3642,
+    "tags": ["natlang", "tungusic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/oroc1248",
+    "samples": [
+      {
+        "text": "χɔsjikta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "səu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bäː",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naːmo",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɔː",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inaxqji",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sogʤasa",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "olji",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ila.kta",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "humpə",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mjiːkji",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imasa",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "orok",
+    "name": {
+      "ja": "ウィルタ語"
+    },
+    "rank": 3647,
+    "tags": ["natlang", "tungusic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/orok1265",
+    "samples": [
+      {
+        "text": "uniɣəri",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃuːn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɑwɑ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃuŋdɑtːɑ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bɛː",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɵː",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃimɑtːɑ",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "təwəʃkə",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dɔl̥bɔni",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nɑmu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naŋ.na",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χɑmdɑtːɑ",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "oroqen",
+    "name": {
+      "ja": "オロチョン語"
+    },
+    "rank": 3652,
+    "tags": ["natlang", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/oroq1238",
+    "samples": [
+      {
+        "text": "dɪlatʃa",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔʃɪkta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bɛga",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɔɣɔ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalay",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋanakin",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʃinəkə",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ayir-kan",
+        "meaning": {
+          "ja": "村"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃə:run",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "talɪɲʊ",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɔrətʃin",
+        "meaning": {
+          "ja": "舟"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɲandʒa",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "qashqa-darya-arabic",
+    "name": {
+      "ja": "アラビア語中央アジア方言"
+    },
+    "rank": 3674,
+    "tags": ["natlang", "dialect", "afroasiatic", "semitic"],
+    "source": "https://glottolog.org/resource/languoid/id/uzbe1248",
+    "samples": [
+      {
+        "text": "qamar",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃams",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dƷabal",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nudƷum",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "samak",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tayra",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "γarab",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kalb",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "γeem",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔisim",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔabiyad",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "salar",
+    "name": {
+      "ja": "サラール語"
+    },
+    "rank": 3683,
+    "tags": ["natlang", "turkic", "evidentiality"],
+    "source": "https://glottolog.org/resource/languoid/id/sala1264",
+    "samples": [
+      {
+        "text": "jultus",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jaɣmur",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uzen",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baluχ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čičeχ",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jarfaq",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jomurta",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aɣač",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "išt",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jilan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "geǰe",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "solon",
+    "name": {
+      "ja": "ソロン方言"
+    },
+    "rank": 3722,
+    "tags": ["natlang", "dialect", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/solo1263",
+    "samples": [
+      {
+        "text": "be̞ːga",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "šiguŋ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ͻːšitt",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nini.hiŋ",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tͻg",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bera",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "namʊ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uːn.ši",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imanda",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tima.šhiŋ",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gilta-riŋ",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "southern-altai",
+    "name": {
+      "ja": "南アルタイ語"
+    },
+    "rank": 3728,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/sout2694",
+    "samples": [
+      {
+        "text": "d'ïldïs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "suu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t́albïraḳ",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ńaŋmïr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "teŋeri",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d'ïmïrtχa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balïq",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čeček",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d'ïlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d'ürek",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aγaš",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qoʒondo",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "southern-yukaghir",
+    "name": {
+      "ja": "コリマ・ユカギール語"
+    },
+    "rank": 3743,
+    "tags": ["natlang", "paleosiberian", "case-rich", "evidentiality", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/sout2750",
+    "samples": [
+      {
+        "text": "jeʎoodʒø",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "irguʒeje",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kindʒø",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ooʒii",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "loçil",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jalʁil",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jed̪ulne",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "unuŋ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪oukø",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪ibo",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ilejø",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pee",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tuvinian",
+    "name": {
+      "ja": "トゥヴァ語"
+    },
+    "rank": 3788,
+    "tags": ["natlang", "turkic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/tuvi1240",
+    "samples": [
+      {
+        "text": "sïldïs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χyn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χem",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bažïŋ",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "deer",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʨeʨek",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χat",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ïyaš",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʨɯlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳuš",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čuurɣa",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "düne",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "udihe",
+    "name": {
+      "ja": "ウデゲ語"
+    },
+    "rank": 3794,
+    "tags": ["natlang", "tungusic", "case-rich", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/udih1248",
+    "samples": [
+      {
+        "text": "wajkta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ulji",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thoː",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "suː",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bæ̰sa",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bä",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "namu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xulaljiɣji",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thokjø",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cindˀa",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inəŋinji",
+        "meaning": {
+          "ja": "昼・日中"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ina̰i",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ulch",
+    "name": {
+      "ja": "ウリチ語"
+    },
+    "rank": 3800,
+    "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/ulch1241",
+    "samples": [
+      {
+        "text": "siwu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bjeː",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maŋgo",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xosta",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sogdata",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tugdə",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "semata",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʧiːndə",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "χabdata",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xədu",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xagdu",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "duəntə",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "west-itelmen",
+    "name": {
+      "ja": "イテリメン語"
+    },
+    "rank": 3812,
+    "tags": ["natlang", "paleosiberian", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/itel1242",
+    "samples": [
+      {
+        "text": "e̞n̪e̞z̪in̪q",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "je̞alkin̪",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s̪pʼe̞lqʼaz̪",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʃin̪e̞kʼe̞tʃ",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kʼe̞kʼe̞le̞n̪e̞",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋe̞in̪e̞",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kʼlxikʼn̪e̞n̪ʎ",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kʼis̪xqe̞k",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋiz̪an̪n̪ʎ",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ximʎx",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʎŋe̞z̪e̞xt̪ʼʎ",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laq",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "west-yugur",
+    "name": {
+      "ja": "西ユグル語"
+    },
+    "rank": 3815,
+    "tags": ["natlang", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/west2402",
+    "samples": [
+      {
+        "text": "jultɯs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jaɣmɯr",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ygys",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "teŋir",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čüčüg",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jil",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ïšt",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yïlan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qus",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jyrek",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯltɯs",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qaŋrɯq",
+        "meaning": {
+          "ja": "鼻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "xibe",
+    "name": {
+      "ja": "シベ語"
+    },
+    "rank": 3833,
+    "tags": ["natlang", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/xibe1242",
+    "samples": [
+      {
+        "text": "i.n.d.a.χ.ɔ.n",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "u.s.i.χ.a",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.u.k.ə",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.u.v.a",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.o.b.o.r.i",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.b.d.a.χ.a",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.i.m.χ.a",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɢ.a.s.χ.a",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɘdɘrj",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʂ.a.ŋ.ɡ.i.j.a.n",
+        "meaning": {
+          "ja": "煙"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ə.d.u.n",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.u.n.i.j.ə.x.ə",
+        "meaning": {
+          "ja": "髪・毛"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yagnobi",
+    "name": {
+      "ja": "ヤグノビ語"
+    },
+    "rank": 3836,
+    "tags": ["natlang", "ie", "iranian"],
+    "source": "https://glottolog.org/resource/languoid/id/yagn1238",
+    "samples": [
+      {
+        "text": "mahtɔb",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sitɔra",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔlɔw",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xir",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dajrɔ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔb̥",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bahar",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃamɔl",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɣar",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔsmun",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mahiː",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʤangal",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "khamnigan-mongol",
+    "name": {
+      "ja": "ハムニガン・モンゴル語"
+    },
+    "rank": 3947,
+    "tags": ["natlang", "mongolic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kham1281",
+    "samples": [
+      {
+        "text": "haran",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "müren",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ohu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tengeri",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "halkin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʒagahun",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "odon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marga:dür",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ücügülder",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nokoy",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xura",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "casun",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kilen",
+    "name": {
+      "ja": "キレン語"
+    },
+    "rank": 3951,
+    "tags": ["natlang", "tungusic", "grammatical-gender", "nominative", "polysynthetic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kile1243",
+    "samples": [
+      {
+        "text": "uɕiakhthə",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɕiwʊn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mukhə",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thua",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pia",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iɬgɑɬkhi",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thikdə",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thukhsu",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puxaɕhən",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inakhi",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aptakhsə",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kɑskhə",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mangghuer",
+    "name": {
+      "ja": "マンググエル語"
+    },
+    "rank": 3967,
+    "tags": ["natlang", "mongolic", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/minh1238",
+    "samples": [
+      {
+        "text": "sdzu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ghar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "moran",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nughuai",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cheghzi",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "xotu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "khura",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wolian",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "shibao",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "khaj",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "zhuerge",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mughashi",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "peripheral-mongolian",
+    "name": {
+      "ja": "ペリフェラル・モンゴリアン語"
+    },
+    "rank": 3991,
+    "tags": ["natlang", "mongolic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/peri1253",
+    "samples": [
+      {
+        "text": "b.ɔ.r.ɔː.n",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "o.tʃʰ.i.k.t.o.r",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.ɛ.lʲ.xʲ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tʃ.a.k.a.s",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.a.l",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.ɔ.x.œː",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʃ.ʊ.p.ʊː",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʊ.s",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.ɛ.p.tʃʰ",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "o.n.t.o.k",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔ.t",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "u.n.t.ə.s",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "sungari",
+    "name": {
+      "ja": "スンガリ方言"
+    },
+    "rank": 4023,
+    "tags": ["natlang", "dialect", "tungusic"],
+    "source": "https://glottolog.org/resource/languoid/id/sung1269",
+    "samples": [
+      {
+        "text": "čiwun",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "učiaktə",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mamŋə",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bia",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lamu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ilgalki",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inaki",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "huŋči",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "abdaksə",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imanə",
+        "meaning": {
+          "ja": "雪"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tuksu",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ədin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tofa",
+    "name": {
+      "ja": "トファ方言"
+    },
+    "rank": 4033,
+    "tags": ["natlang", "dialect", "turkic"],
+    "source": "https://glottolog.org/resource/languoid/id/tofa1248",
+    "samples": [
+      {
+        "text": "sïltïs",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "öˁsken",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳuˁšḳaš",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hem",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "čïdïɣ",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "de:re",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n'umurha",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳat",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dünne",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḳaˁḳḳïr",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aḳaš",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "neš",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8109 @@
+[
+  {
+    "id": "arabana",
+    "name": {
+      "ja": "アラバナ語"
+    },
+    "rank": 2652,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/arab1267",
+    "samples": [
+      {
+        "text": "kuraradunjinta",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarkani",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kardipila",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurarapalku",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kutha",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marna-palji",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kalibilibili",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muju",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "winjiwinjiri",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karndi-karndi",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maka",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wampitji",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "butchulla",
+    "name": {
+      "ja": "バティアラ語"
+    },
+    "rank": 2658,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/baty1234",
+    "samples": [
+      {
+        "text": "barbuin",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "beegee",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murru-guray",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maning-bu",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhawun-gu",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "doongi",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gung",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gira",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "diray",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dargiin",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buruwinj",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dghange-li-m",
+        "meaning": {
+          "ja": "飛ぶ"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dieri",
+    "name": {
+      "ja": "ディヤリ語"
+    },
+    "rank": 2664,
+    "tags": [
+      "natlang",
+      "pama-nyungan",
+      "australian",
+      "ergative",
+      "evidentiality",
+      "grammatical-gender",
+      "nominative",
+      "sov"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/dier1241",
+    "samples": [
+      {
+        "text": "tjiltijindata",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pildripildri",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kinhthala",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pariwilpa",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurikirra",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "diji",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thangkuparna",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pira",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tudu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mangathanrra",
+        "meaning": {
+          "ja": "頭"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wathara",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "woldawarili",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dyaberdyaber",
+    "name": {
+      "ja": "ジャビルジャビル語"
+    },
+    "rank": 2670,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/dyab1238",
+    "samples": [
+      {
+        "text": "barranggoman",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kunyol",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngangarlikarra",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garrambal",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "walg",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yarre-geden",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gambur",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gumbu",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimarla",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nilababa",
+        "meaning": {
+          "ja": "耳"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma-geden",
+        "meaning": {
+          "ja": "飲む"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "berai",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gaagudju",
+    "name": {
+      "ja": "ガーグジュ語"
+    },
+    "rank": 2676,
+    "tags": ["natlang", "isolate", "grammatical-gender", "polysynthetic", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/gaga1251",
+    "samples": [
+      {
+        "text": "moobijumoobiju",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaboolbiɾ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goɭogaaŋgi",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɲimeebili",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guɟaali",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɻabaalaɾ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maadajuwalaalu",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maaɖbu",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɟideemaɾ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaɖagaaja",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaaɖu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biɾiwooŋgo",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gooniyandi",
+    "name": {
+      "ja": "グニヤンディ語"
+    },
+    "rank": 2682,
+    "tags": [
+      "natlang",
+      "australian",
+      "case-rich",
+      "ergative",
+      "evidentiality",
+      "free-order",
+      "nominative"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/goon1238",
+    "samples": [
+      {
+        "text": "jaalinyi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wajandi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngoomoorroo",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waɭibiɾi",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jimirlooroo",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "middi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gamba",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yimarraarra",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yiwirndi",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "girngali",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "birrinyi",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "joornanygarra",
+        "meaning": {
+          "ja": "良い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gurindji",
+    "name": {
+      "ja": "グリンジ語"
+    },
+    "rank": 2688,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/guri1247",
+    "samples": [
+      {
+        "text": "wurlngarn",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jakiling",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wangkuwala",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngawa",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warlu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngurrakin",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "janginyina",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kulumarra",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karrikurn-karrikurn",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wurrkawurrkal",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palngawurn",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wutungarna",
+        "meaning": {
+          "ja": "サル"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "guugu-yimidhirr",
+    "name": {
+      "ja": "グーグ・イミディル語"
+    },
+    "rank": 2694,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/gugu1255",
+    "samples": [
+      {
+        "text": "meanang",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gallan",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gi:dha",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "darri-malli",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daan.gaay",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nilawudurbe",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "purai",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dauar",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yirmbal",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngulban",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "piri",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "poteea",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "jaru",
+    "name": {
+      "ja": "ジャル語"
+    },
+    "rank": 2700,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/jaru1254",
+    "samples": [
+      {
+        "text": "ŋaolaŋgalan",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "golibawaran",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "walur",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ginda",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaba",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djao",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djaŋinina",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warurrula",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maiaon",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gili",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wada",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunjar",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kala-lagaw-ya",
+    "name": {
+      "ja": "カラ・ラガウ・ヤ語"
+    },
+    "rank": 2706,
+    "tags": ["natlang", "pama-nyungan", "australian", "case-rich", "grammatical-gender", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kala1377",
+    "samples": [
+      {
+        "text": "duba-malgui",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaiga",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kisal",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguki",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "giitad-gamul",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inurad-gamul",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sarka",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "titoi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "moi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bolad-gamul",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ponipani",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oripara",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kaurna",
+    "name": {
+      "ja": "ガウナ語"
+    },
+    "rank": 2712,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative"],
+    "source": "https://glottolog.org/resource/languoid/id/kaur1267",
+    "samples": [
+      {
+        "text": "kanggallanggalla",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tindo",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wayakka",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kauwe",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gadla",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pinngarenn",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yurrekaityandi",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parriparu",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wodliappa",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "piki",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaityerli",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngunyawaieti",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kayardild",
+    "name": {
+      "ja": "ヤンカール語"
+    },
+    "rank": 2718,
+    "tags": ["natlang", "australian", "case-rich", "evidentiality", "free-order", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/kaya1319",
+    "samples": [
+      {
+        "text": "kuɻt̪urawarajarpa",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurankurinta",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waltara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kapurpa",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "patarapa",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warku",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kat̪ara",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋuku",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "malaa",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jaɻputa",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parunt̪aja",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "put̪uɻaaca",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "lower-riverland",
+    "name": {
+      "ja": "ンガヤウング語"
+    },
+    "rank": 2724,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/lowe1402",
+    "samples": [
+      {
+        "text": "kappangko",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ghucong",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nangke",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngukko",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yakkailyangun",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngernk$e",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murroko",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pedli",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tirrikeblin",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wooroongal",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nukkuwur",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palgarinyi",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "murriny-patha",
+    "name": {
+      "ja": "ムリンパタ語"
+    },
+    "rank": 2730,
+    "tags": ["natlang", "australian", "grammatical-gender", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/murr1258",
+    "samples": [
+      {
+        "text": "ŋipilin̪",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪uŋku",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kalakkalak",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋuŋa",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palyir",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pilin̪",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mərk",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t̪ar",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "malaɳtat̪",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buukmant̪ar",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wirwir",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murirbə",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "muruwari",
+    "name": {
+      "ja": "ムルワリ語"
+    },
+    "rank": 2736,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/muru1266",
+    "samples": [
+      {
+        "text": "tharringara",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjuki-tjuki",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngulu-ngulu",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirrinj",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kiyan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngapa",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marrki-marrki",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maangingaɾa",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "duri",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parriyal",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thangkurruma",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurnan-kurnan",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nakara",
+    "name": {
+      "ja": "ナッカラ"
+    },
+    "rank": 2742,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/naka1260",
+    "samples": [
+      {
+        "text": "wunaŋurbbilbbila",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "najarawara",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nadjoka",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nabena",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wurambalkka",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naɽamala",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wunakarabaɖabaɖda",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kukka",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɖoɖbalkkalija",
+        "meaning": {
+          "ja": "美しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ndjawandja",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balbbala",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nakamana",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "narrinyeri",
+    "name": {
+      "ja": "ンガリンジェリ語"
+    },
+    "rank": 2748,
+    "tags": ["natlang", "pama-nyungan", "australian", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/narr1259",
+    "samples": [
+      {
+        "text": "tappatauwe",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "turiitparni",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thupathuwi",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thupadhawi",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "naggi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "purrinunggi",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karlow-anyeri",
+        "meaning": {
+          "ja": "新しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "itja",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "re:ringbarin",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wireraiperi",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yonguldye",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thula",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ngaanyatjarra",
+    "name": {
+      "ja": "ンガーニャチャラ語"
+    },
+    "rank": 2754,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "grammatical-gender", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/ngaa1240",
+    "samples": [
+      {
+        "text": "nyirlpa",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirntirri",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kirnara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyurnma",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjurtirangu",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kapingkatja",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarrikutjirnturringku",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjitirn-tjitirnpa",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuurr-kuurrpa",
+        "meaning": {
+          "ja": "フクロウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kapi",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanangara",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yirnuntji",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nimanbur",
+    "name": {
+      "ja": "ニマンブル語"
+    },
+    "rank": 2760,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/nima1245",
+    "samples": [
+      {
+        "text": "warrabalany",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunjul",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimijilaburdany",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warlg",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garambal",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dyergabinj",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waamburinyi",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wol",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waŋal",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "badaŋg",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minyaw",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma-molgan",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nyigina",
+    "name": {
+      "ja": "ニギナ語"
+    },
+    "rank": 2766,
+    "tags": ["natlang", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/nyig1240",
+    "samples": [
+      {
+        "text": "rdardarda",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "joongkoo",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jilbidikoodanyoon",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gabarlawurru",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bandalmada",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barra",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimarrangga",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wila",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gurruwal",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tyikurrtyunu",
+        "meaning": {
+          "ja": "蜂蜜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gambura",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jirrbal",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nyulnyul",
+    "name": {
+      "ja": "ニュルニュル語"
+    },
+    "rank": 2772,
+    "tags": ["natlang", "australian", "ergative", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/nyul1247",
+    "samples": [
+      {
+        "text": "warrabalag",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunyul",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barrbEgun",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waalg",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yareweden-wid",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karrambal",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yanjelbarra",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bardangg",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gurrwal",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gam-makaman",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma-bugaren",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garrinygam",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nyunga",
+    "name": {
+      "ja": "ヌーンガー語"
+    },
+    "rank": 2778,
+    "tags": ["natlang", "pama-nyungan", "australian", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/nyun1247",
+    "samples": [
+      {
+        "text": "ngungga",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngunggal",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goolanggurra",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "meeka",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gabby",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kahrl",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Peerle",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wandurka",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mullgarra",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bibbeegooree",
+        "meaning": {
+          "ja": "乳・ミルク"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bindibindi",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murraduk",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "paakantyi",
+    "name": {
+      "ja": "バーガンジ語"
+    },
+    "rank": 2784,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/darl1243",
+    "samples": [
+      {
+        "text": "baidjuga",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guniga",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bilju-biljuga",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yugu-baḷu",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yugu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bandji",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "poolia",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋugu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galgara",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gargarga-la",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maḍa-mara",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "boolyunga",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pintupi-luritja",
+    "name": {
+      "ja": "ピントゥピ・ロリジャ語"
+    },
+    "rank": 2790,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative"],
+    "source": "https://glottolog.org/resource/languoid/id/pint1250",
+    "samples": [
+      {
+        "text": "kulyingarrpa",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurrngalypa",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muluwalarri",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pintirri",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kinara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjutirangu",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mulyanyitilpa",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngalarra",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "piya",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjarrngu",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuwarritjanu",
+        "meaning": {
+          "ja": "新しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurrkapi",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "sydney",
+    "name": {
+      "ja": "ダルク語"
+    },
+    "rank": 2796,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/sydn1236",
+    "samples": [
+      {
+        "text": "cambaragiling",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Manwersal",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Gueyong",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Curra-yu-ra",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Jillak",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "couroukme",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Birrang",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bâ-do",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Jir-ra-bity",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "koon",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Moorongal",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baru-dyi-ra",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "warrgamay",
+    "name": {
+      "ja": "ワルガマイ語"
+    },
+    "rank": 2802,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/warr1255",
+    "samples": [
+      {
+        "text": "yuɽalbara",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wumbugiri",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gawulgawul",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biranbiran",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mayba",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maydyala",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yamani",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dya:bu",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋulmuɽu",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balgan",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dyura",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mangka",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "warrongo",
+    "name": {
+      "ja": "ワルング語"
+    },
+    "rank": 2808,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/waru1264",
+    "samples": [
+      {
+        "text": "bunabara",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gumburrgumburr",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jurrajurra",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gundabara",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunyjubara",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gari",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yuramu",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galgabara",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gamu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maynggi",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gulubu",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "warrwa",
+    "name": {
+      "ja": "ワラワ語"
+    },
+    "rank": 2814,
+    "tags": ["natlang", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/warr1258",
+    "samples": [
+      {
+        "text": "binkarr",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ganyingana",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gidi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wela",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jalmarra",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "birimbirri",
+        "meaning": {
+          "ja": "塩"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "larn",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minyawu",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimelgarr",
+        "meaning": {
+          "ja": "目"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanangarri",
+        "meaning": {
+          "ja": "石"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gamanggaya",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wirrwiny",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "warumungu",
+    "name": {
+      "ja": "ワルムング語"
+    },
+    "rank": 2820,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/waru1265",
+    "samples": [
+      {
+        "text": "warlukun",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kilyirr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karnkka",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngama-ngama",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngappa",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tapinyngara",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palamparr",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lukunu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jarlpparr",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puḎurruḎurru",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marnturlka",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warnapartta",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wik-mungkan",
+    "name": {
+      "ja": "ウィク・ムンカン語"
+    },
+    "rank": 2826,
+    "tags": ["natlang", "pama-nyungan", "australian", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/wikm1247",
+    "samples": [
+      {
+        "text": "uparup",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuchantang",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pung",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngak",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wachampungAN",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "konkoniyang",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguch",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thoonth",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wa7w",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyiingkanam",
+        "meaning": {
+          "ja": "新しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thaalant",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thuun",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wiradhuri",
+    "name": {
+      "ja": "ウィラドゥリ語"
+    },
+    "rank": 2832,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/wira1262",
+    "samples": [
+      {
+        "text": "yuuluubirrgiyn",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guunanggalang",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dirranbirrang",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muurruubarraay",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barruundhang",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "giwang",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "babbir-ba-mba-rra",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galing",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanggi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dangaru-ma-nha",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguurruunggal",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guunang-guunang",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yawarawarga",
+    "name": {
+      "ja": "ヤワラワーガ語"
+    },
+    "rank": 2838,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yawa1258",
+    "samples": [
+      {
+        "text": "ngamiarapannja",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nganjarajinkindri",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dritji",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wadnitampanari",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirra",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dauadikadikari",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "drikindri",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "padlakiljera",
+        "meaning": {
+          "ja": "砂"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tidnapalto",
+        "meaning": {
+          "ja": "道"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tajiri",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjinkindri",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarilju",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yawuru",
+    "name": {
+      "ja": "ヤウル語"
+    },
+    "rank": 2844,
+    "tags": ["natlang", "australian", "ergative", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/yawu1244",
+    "samples": [
+      {
+        "text": "girridin",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barndalmarda",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rumarra",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jalalu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bilyurrbilyurr",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarrungkarra",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimarrangka",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wiriny",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wula",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wangal",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yalwarr",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bundulbundul",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yuwaalaraay-gamilaraay",
+    "name": {
+      "ja": "カミラロイ語"
+    },
+    "rank": 2850,
+    "tags": ["natlang", "pama-nyungan", "australian", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/gami1243",
+    "samples": [
+      {
+        "text": "yaraay",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngurubillal",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gilay",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kally",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Poomoandie",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunagulla",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yuluwirri",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buggai",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wagi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mayrraa",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhigaraa",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirii",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "aghu-tharnggalu",
+    "name": {
+      "ja": "アグ・サルングガル語"
+    },
+    "rank": 2856,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/aghu1254",
+    "samples": [
+      {
+        "text": "tharəkənh",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "athiə",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rrŋɨl",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngo",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thaynhdhə",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rom:lkyur",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thiwŋ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rrombə",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋaməluy",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "poənytyə",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "riŋgəl",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lkayəl",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "alawa",
+    "name": {
+      "ja": "アラワ語"
+    },
+    "rank": 2862,
+    "tags": ["natlang", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/alaw1244",
+    "samples": [
+      {
+        "text": "maɭɯ̞rɯ̞lɯ̞rɯ̞",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bɯ̞ɹdɯ̞lar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wɯ̞narɯ̞",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aɹdaŋarɪ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋgɯ̞ndɯ̞rɯ̞",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋajɪwɯ̞r",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋɯ̞gɯ̞",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gɪɳgɪjɪ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋgɯ̞ɹɯ̞gɯ̞ɹɯ̞",
+        "meaning": {
+          "ja": "頭"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gɯ̞bɯ̞ɹdmajɪn",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bajɪŋga",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jɯ̞le̞gɪ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "alyawarr",
+    "name": {
+      "ja": "アリャワルル語"
+    },
+    "rank": 2868,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/alya1239",
+    "samples": [
+      {
+        "text": "itwern",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "alkent",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "awely-awely",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "angkeyawarr",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "antyarr",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kwaty",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pwerlpirreyel",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ankwaynteyel",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mpwelarr",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rwa",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rnterernter",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kwenpay",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "banggarla",
+    "name": {
+      "ja": "バングガルラ語"
+    },
+    "rank": 2874,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/bang1339",
+    "samples": [
+      {
+        "text": "boordli",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurdninni",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pallanniti",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yattunyarro",
+        "meaning": {
+          "ja": "昼・日中"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paityarta",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uno",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parri",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kow",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurdla-booioo",
+        "meaning": {
+          "ja": "煙"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuranya",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mabinye",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bardi",
+    "name": {
+      "ja": "バルディ語"
+    },
+    "rank": 2880,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/bard1255",
+    "samples": [
+      {
+        "text": "noorroo",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guwidi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aalga",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yantilypara",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "idanngurru",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gubala",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uula",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garrabal",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niimunggul",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "birdbag",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jurur",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garrjarl",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bayungu",
+    "name": {
+      "ja": "バユング語"
+    },
+    "rank": 2886,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/bayu1240",
+    "samples": [
+      {
+        "text": "karlurnka-baja",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wirlarra",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jirndal",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kayulu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mayangarra",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguratharri-ma",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurndu-rla-nmayi",
+        "meaning": {
+          "ja": "乳・ミルク"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pardara",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yarti-thungkaka",
+        "meaning": {
+          "ja": "砂"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mugulyarni-ma",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kardagulha",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "walybarda",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bunaba",
+    "name": {
+      "ja": "ブナバ語"
+    },
+    "rank": 2892,
+    "tags": ["natlang", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/buna1275",
+    "samples": [
+      {
+        "text": "girlinymana",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "winthali",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wardanyi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garuwa",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngumurru",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "giriywa",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balngawuna",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maaningga",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarranyi",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "winjiy",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanamirndi",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngawungu",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "burarra",
+    "name": {
+      "ja": "ブラルラ語"
+    },
+    "rank": 2898,
+    "tags": ["natlang", "australian", "grammatical-gender", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/bura1267",
+    "samples": [
+      {
+        "text": "an-jirderda",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marnnga",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gu-rrambalk",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bugula",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mu-lamula",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barlmarrk",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gurdijarra",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "budyibudyi",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "girlngarr",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ana-bericha",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mugulumberrpa",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gulukula",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dharumbal",
+    "name": {
+      "ja": "ダルンバル語"
+    },
+    "rank": 2904,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/dhar1248",
+    "samples": [
+      {
+        "text": "barilbirang",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arhi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "anhbil",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bapa",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bandara",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balgungar",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bandaman",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bipu",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dundula",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "duguru",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalburr",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhurra",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "djapu",
+    "name": {
+      "ja": "ドジャプ方言"
+    },
+    "rank": 2910,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/djap1238",
+    "samples": [
+      {
+        "text": "ŋaḻindi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gutjark",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baṯtjurr",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gurtha",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋarkula",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "walu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maykarraṉ",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djiwarr",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyumukuṉiny",
+        "meaning": {
+          "ja": "小さい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋarambiya",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nga:rndi",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "munininy",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "djawi",
+    "name": {
+      "ja": "ドジャウィ語"
+    },
+    "rank": 2916,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/djaw1238",
+    "samples": [
+      {
+        "text": "koowedie",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "algarr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "inderee",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tooroora",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "orla",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nungalamongen",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "carabel",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "neemanyie",
+        "meaning": {
+          "ja": "口"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barlie",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "burdog",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "neelamurr",
+        "meaning": {
+          "ja": "耳"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arlie",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "djinang",
+    "name": {
+      "ja": "ドジナング語"
+    },
+    "rank": 2922,
+    "tags": ["natlang", "pama-nyungan", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/djin1253",
+    "samples": [
+      {
+        "text": "djurumuḻ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngawaḻngawaḻ",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guḻurwi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djunggi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maṉngi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirnrdirrbi-gi",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "milnytjigi",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buchinjirrku-ngi",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḏirḏuyngu",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guringguringgili",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garrarrak",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "birrmirri-ji",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "duungidjawu",
+    "name": {
+      "ja": "ドゥーンギドジャウ方言"
+    },
+    "rank": 2928,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/duun1241",
+    "samples": [
+      {
+        "text": "mirinjgim",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gooyoom",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gagare",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋuwim",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goong",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gairwah",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buginj",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "meerair",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bayel",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guyur",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djiwi",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goondog",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "dyaabugay",
+    "name": {
+      "ja": "ジャーブガイ語"
+    },
+    "rank": 2934,
+    "tags": ["natlang", "pama-nyungan", "australian", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/dyaa1242",
+    "samples": [
+      {
+        "text": "gujunggurru",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bungan",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gindan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biri",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guyurru",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "diwidiwi",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bibuuyanggan",
+        "meaning": {
+          "ja": "小さい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wuruu",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaway",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaygarra-y",
+        "meaning": {
+          "ja": "歌う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jin.gal",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jawarray",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gajirrabeng",
+    "name": {
+      "ja": "ガジルラベング語"
+    },
+    "rank": 2940,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/gadj1243",
+    "samples": [
+      {
+        "text": "marneng",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nganjoowarrng",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jileloorng",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gabeng",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bilgirri-mawoong",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mayaroong",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarnderrang",
+        "meaning": {
+          "ja": "耳"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thawaleng",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyoomboorrng",
+        "meaning": {
+          "ja": "鼻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gerdewoolng",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "theberndang",
+        "meaning": {
+          "ja": "口"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngerrgebiyab",
+        "meaning": {
+          "ja": "大きい"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "garrwa",
+    "name": {
+      "ja": "ガルルワ語"
+    },
+    "rank": 2946,
+    "tags": ["natlang", "australian", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/gara1269",
+    "samples": [
+      {
+        "text": "ŋad̪aɻa",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wabud̪a",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bun̪d̪al",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warawiɟi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d̪uŋala",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jagal",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gan̪ɟa",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɟaŋu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jun̪gur",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɟan̪ɟa",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gan̪aŋariɟba",
+        "meaning": {
+          "ja": "熱い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baɟaŋu",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gugadj",
+    "name": {
+      "ja": "グガドジ語"
+    },
+    "rank": 2952,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/guga1239",
+    "samples": [
+      {
+        "text": "kunetharrintel",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minyenginyjar",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yilken",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minyungkel",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kujen",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurremerr",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miir",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thawareny",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kirhal",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yilengameng",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mankemank",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirtipirtip",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "gurdjar",
+    "name": {
+      "ja": "グルドジャル語"
+    },
+    "rank": 2958,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/gurd1238",
+    "samples": [
+      {
+        "text": "rdaampirr",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wichirdich",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warbhinchay",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lkeen",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "weerd",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhaarr",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waal",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ghanhichargh",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ntooelgh",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɲan",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rdaachirgh",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "undaʀar",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "jingulu",
+    "name": {
+      "ja": "ジングル語"
+    },
+    "rank": 2964,
+    "tags": ["natlang", "australian", "ergative", "grammatical-gender", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/djin1251",
+    "samples": [
+      {
+        "text": "wuluwiɟiɳi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baɖaŋgara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jiɟaɖgaru",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jibilga",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bunuŋguru",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galiruŋu",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɟurguɭu",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɟiɳgiɟi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gulumara",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋurajiɟbi",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maɳdamaɳda",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guɲarba",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kalarko-mirniny",
+    "name": {
+      "ja": "カラルコ・ミルニニ語"
+    },
+    "rank": 2970,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/kala1379",
+    "samples": [
+      {
+        "text": "jirntu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warlpi",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kupalhangurnta",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pinkirl",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yakin",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuliyalkuwana",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "walbi",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "makuru",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minyakalurru",
+        "meaning": {
+          "ja": "冷たい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kangkiya",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thuthu",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngirangira",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kalkatungu",
+    "name": {
+      "ja": "カルカトゥング語"
+    },
+    "rank": 2976,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kalk1246",
+    "samples": [
+      {
+        "text": "pinytyamu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thunhthal",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thalhthungarra",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "unungkarti",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirnrtikali",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tyirrka",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rturri-rturri",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "utyan",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marapangka",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mana-mana",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "urlu:kuru",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "purlinhthi",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "karadjeri",
+    "name": {
+      "ja": "カラドジェリ語"
+    },
+    "rank": 2982,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kara1476",
+    "samples": [
+      {
+        "text": "kirrirti",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋoimbari",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanaēdi",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djirgali",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parra",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gandjiŋado",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngalyawata",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balomoro",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurrwal",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waragar",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nimara",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "putuwanin",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kitja",
+    "name": {
+      "ja": "キトジャ語"
+    },
+    "rank": 2988,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/kitj1240",
+    "samples": [
+      {
+        "text": "karnki-ny",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "njanakawun",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kernkale-ny",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kUffŋam",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngirrngiliny",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirriny-ji",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarrangkarni",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warta-l",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maməm",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurntarri",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurntukurntulji",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kunjdʒanj",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kuku-yalanji",
+    "name": {
+      "ja": "クク・ヤランジ語"
+    },
+    "rank": 2994,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kuku1273",
+    "samples": [
+      {
+        "text": "wungar",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kija",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bana",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baya",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngurrban",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jarramali",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "berongaboy",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dawar",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muyar",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "burul-burul",
+        "meaning": {
+          "ja": "飛ぶ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nganjan",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balbay",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kuungkari-of-barcoo-river",
+    "name": {
+      "ja": "クーングカリ・オフ・バルコー・流域語"
+    },
+    "rank": 3000,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/kuun1236",
+    "samples": [
+      {
+        "text": "thurntithirri",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaltyi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "murri",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yurla",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mondaŋara",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goombilla",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pitara",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kularu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "amːo",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gongongoo",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurrtha",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manimani",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "limilngan",
+    "name": {
+      "ja": "リミルンガン語"
+    },
+    "rank": 3006,
+    "tags": ["natlang", "australian", "free-order", "grammatical-gender"],
+    "source": "https://glottolog.org/resource/languoid/id/nucl1327",
+    "samples": [
+      {
+        "text": "makaɾɪccpaɳiɭ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daɳmajŋɪ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imiɾɪ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋʊkʊn",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʊwakɪ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iwiɻaɾ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mamaŋkʊɾ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʊɳʊɳɪcc",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "anpajkk",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wamʊn",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imimɪ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mimilŋan",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "linngithigh",
+    "name": {
+      "ja": "リンンギシグ語"
+    },
+    "rank": 3012,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/leni1238",
+    "samples": [
+      {
+        "text": "mburmbwinh",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "canam",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngogh",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ongarr",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "idhirrigh",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oyathigh",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aghambrong",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngambay",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mæ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "omindh",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "adhimbrong",
+        "meaning": {
+          "ja": "新しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "odhimthi-y",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "malyangapa",
+    "name": {
+      "ja": "マリャンガパ方言"
+    },
+    "rank": 3018,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/maly1234",
+    "samples": [
+      {
+        "text": "nocho",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yako",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pul:i",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngayiri",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kumbidgi",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pardi",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pulturoo",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kun:u",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirndi",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kakaminta",
+        "meaning": {
+          "ja": "頭"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yurli",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maRukatha",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "maranunggu",
+    "name": {
+      "ja": "マラヌンググ語"
+    },
+    "rank": 3024,
+    "tags": ["natlang", "australian", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/mara1386",
+    "samples": [
+      {
+        "text": "alamuɲ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kijik",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jimiɲ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "milŋin",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wuta",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wuttaɾ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waɾmala",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "picçpicç",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wujicç",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mœɾœ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miɾicçun",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cçalcçaɾa",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "margany",
+    "name": {
+      "ja": "マルガニ語"
+    },
+    "rank": 3030,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/marg1253",
+    "samples": [
+      {
+        "text": "gagarda",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhuru",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niyardu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "burdi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bandarda",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barnŋara",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oolkooroo",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunhdhi",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yurrinydya",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gatyin",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "barriny",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yadga",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mawng",
+    "name": {
+      "ja": "マウング語"
+    },
+    "rank": 3036,
+    "tags": ["natlang", "australian", "grammatical-gender", "nominative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/maun1240",
+    "samples": [
+      {
+        "text": "wiɭamuɽk",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuɽana",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muwaɳ",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wumawuɽ",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wupac",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "juŋku",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuɽampalk",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waɹjat",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuɽula",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niɲcakpiɹic",
+        "meaning": {
+          "ja": "口"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kiwaɭkpaɽan",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iŋpuɽkuɭjak",
+        "meaning": {
+          "ja": "美しい"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mayi-yapi",
+    "name": {
+      "ja": "マイ・ヤピ方言"
+    },
+    "rank": 3042,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/mayi1235",
+    "samples": [
+      {
+        "text": "kakara",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjilkVRuwapaRi",
+        "meaning": {
+          "ja": "草"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kampa",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yangu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maRamaRa",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tjinyurr",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "patjangurr",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thaRu",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cinpi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puntyili",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pathaRakuyn",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kupiyn",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mbabaram",
+    "name": {
+      "ja": "ンババラム語"
+    },
+    "rank": 3048,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/mbab1239",
+    "samples": [
+      {
+        "text": "kurry",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "burrgál",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balán",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cheekooroo",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "angi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yuwágil",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goondunga",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gug",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oorrgooloo",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thurreburra",
+        "meaning": {
+          "ja": "良い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arrnggin",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "algwar",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "miriwung",
+    "name": {
+      "ja": "ミリウング語"
+    },
+    "rank": 3054,
+    "tags": ["natlang", "australian", "classifier", "grammatical-gender", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/miri1266",
+    "samples": [
+      {
+        "text": "gajawooleng",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thamberralng",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngandongoorroong",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garngeng",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goonkirring",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngirrngeleng",
+        "meaning": {
+          "ja": "猫"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngandjuwarrng",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goondarring",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gelung",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jimilwiring",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngerregoowoong",
+        "meaning": {
+          "ja": "大きい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngoomelng",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ngandi",
+    "name": {
+      "ja": "ンガンディ語"
+    },
+    "rank": 3060,
+    "tags": ["natlang", "australian", "grammatical-gender", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/ngan1295",
+    "samples": [
+      {
+        "text": "rni-gurrnga",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma-warlirr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gu-wurk",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhaporlk",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gu-dhurkul",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirnim-dhu",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a-dharlarra",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mo-ngorro",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a-barra",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gajaguru",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a-wartu",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gurnung",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ngarinyin",
+    "name": {
+      "ja": "ンガリニン語"
+    },
+    "rank": 3066,
+    "tags": ["natlang", "australian", "case-rich", "grammatical-gender", "ovs"],
+    "source": "https://glottolog.org/resource/languoid/id/ngar1284",
+    "samples": [
+      {
+        "text": "meɾaŋi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "talampan",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maɾtlale",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pantuwantun",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "imaɾincin",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kaɳki",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋapun",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wanarijawun",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wontu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "antolan",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jata",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mancu",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ngumbarl",
+    "name": {
+      "ja": "ングンバルル語"
+    },
+    "rank": 3072,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/ngum1253",
+    "samples": [
+      {
+        "text": "bundaring",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "roomarra",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "meerijal",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "woolainbul",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "koonyool",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waljaburring",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "woola",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngoomberra",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngoombal",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lammidee",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyillowel",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyeemarr",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nhangu",
+    "name": {
+      "ja": "ンハング語"
+    },
+    "rank": 3078,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yann1237",
+    "samples": [
+      {
+        "text": "Riya-djuŋgaliwarrway",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rulŋgitj",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warlirr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baṉumbirr",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wurrkiyirri",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guluŋguluŋ",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rangu",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gunharrkuḻi",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ḏambaŋani",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋamarrkuḻi",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gapu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "biriyanaraŋu",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pitta-pitta",
+    "name": {
+      "ja": "ピッタ・ピッタ語"
+    },
+    "rank": 3084,
+    "tags": [
+      "natlang",
+      "pama-nyungan",
+      "australian",
+      "free-order",
+      "grammatical-gender",
+      "nominative"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/pitt1247",
+    "samples": [
+      {
+        "text": "warlka",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tyangi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngarrungkarrhi",
+        "meaning": {
+          "ja": "蜂蜜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thurrhupu",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngapu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "piyawarli",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rtikarrha",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parnrtara",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirtikarra",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paripi",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tyinpi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pirrhapampu",
+        "meaning": {
+          "ja": "道"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wagaya",
+    "name": {
+      "ja": "ワガヤ語"
+    },
+    "rank": 3090,
+    "tags": [
+      "natlang",
+      "pama-nyungan",
+      "australian",
+      "ergative",
+      "nominative",
+      "polysynthetic",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/waga1260",
+    "samples": [
+      {
+        "text": "ngek'al",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yeweju",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jewijawu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "menhal",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ipulyapilyi",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kujamarla",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngunnguwithu",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yuka",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nhanngunhanngu",
+        "meaning": {
+          "ja": "灰"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wijipulupal",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kunyanthi",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngulinthu",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wajarri",
+    "name": {
+      "ja": "ワジャルリ語"
+    },
+    "rank": 3096,
+    "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/waja1257",
+    "samples": [
+      {
+        "text": "birdin-birdin",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garangu",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wilarra",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaguny",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warungurru",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "warriya",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bundara",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "garla",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyubayimanha",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nganggunmanha",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "birdi-birdi",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bindanha",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wangkumara",
+    "name": {
+      "ja": "ワングクマラ方言"
+    },
+    "rank": 3102,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/wong1246",
+    "samples": [
+      {
+        "text": "mirrkarinyi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kugadharri",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tharramangga",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "milra",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaka",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pithapitha",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gudigarra",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wiyi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngayirra",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kathikathi",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marranga",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguku",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wardandi",
+    "name": {
+      "ja": "ヌーンガー語（ワルダンディ方言）"
+    },
+    "rank": 3108,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/ward1248",
+    "samples": [
+      {
+        "text": "knangine",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "koolangbulla",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jendang",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gabba",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karla",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balbanganj",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "waldjin",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wildji-munj",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galba-nuda",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bila",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "knanganuk",
+        "meaning": {
+          "ja": "昼・日中"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parrap",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wubuy",
+    "name": {
+      "ja": "ウブイ語"
+    },
+    "rank": 3114,
+    "tags": ["natlang", "australian", "case-rich", "free-order", "grammatical-gender"],
+    "source": "https://glottolog.org/resource/languoid/id/nung1290",
+    "samples": [
+      {
+        "text": "ngarlindi",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arlirr",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l̪agajag",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngal-ngalngalu-j",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhangarrang",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nguburnung",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngurrurruwa",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guugu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngura",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lhanguny",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mijiɻi",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rlanduug",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "wulguru",
+    "name": {
+      "ja": "ウルグル語"
+    },
+    "rank": 3120,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/wulg1239",
+    "samples": [
+      {
+        "text": "galbari",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rhingin",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ubanjila",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bingalingil",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uba",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galba",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dhigurru",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rhugana",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nhambanggu",
+        "meaning": {
+          "ja": "踊る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngumar",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gulambira",
+        "meaning": {
+          "ja": "チョウ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngalaragu",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yagara",
+    "name": {
+      "ja": "ヤガラ方言"
+    },
+    "rank": 3126,
+    "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yaga1262",
+    "samples": [
+      {
+        "text": "mirigin",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gilen",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dabil",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngandakul",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bigi",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paigul-paigul",
+        "meaning": {
+          "ja": "肉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dowapin",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bullae-kanyara",
+        "meaning": {
+          "ja": "3（数）"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "muttan",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buran",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jerargil",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na:mmu:l",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yagara-jandai",
+    "name": {
+      "ja": "ヤガラ・ジャンダイ語"
+    },
+    "rank": 3132,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yaga1256",
+    "samples": [
+      {
+        "text": "gabi-gabi",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mirigan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gilan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djalu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daun-bin",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djangang",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gaijur",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djuwan",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djaragil",
+        "meaning": {
+          "ja": "カエル"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gung-gung",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngumbi",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "budjang",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yangman",
+    "name": {
+      "ja": "ヤングマン語"
+    },
+    "rank": 3138,
+    "tags": ["natlang", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yang1288",
+    "samples": [
+      {
+        "text": "maɳiŋgani",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gandawag",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wuɳunbuɾa",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jiɾgulun",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "milidjuɳ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wudja",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wija",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "djigdjig",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wudjaban",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jiŋenjdjelijn",
+        "meaning": {
+          "ja": "舌"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baɾunin",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "minini",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yanyuwa",
+    "name": {
+      "ja": "ヤニュワ語"
+    },
+    "rank": 3144,
+    "tags": ["natlang", "pama-nyungan", "australian", "grammatical-gender"],
+    "source": "https://glottolog.org/resource/languoid/id/yany1243",
+    "samples": [
+      {
+        "text": "langkulangkuwarra",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wumayangka",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "julayarriyarri",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na-manangka",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "marralhawa",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngakarla",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karlurlu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na-mirrinyungu",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wulanthantha",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "yabalamantharra",
+        "meaning": {
+          "ja": "道"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nanda-malurr",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rikarrarikarra",
+        "meaning": {
+          "ja": "明日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yarli",
+    "name": {
+      "ja": "ヤルリ語"
+    },
+    "rank": 3150,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yarl1236",
+    "samples": [
+      {
+        "text": "patju",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parkarditjulu",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kurlpi",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thalaRa",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parlkarra",
+        "meaning": {
+          "ja": "道"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thulu",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palkarra",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋamana",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "patjarka",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "boompopa",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "thurru",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mitji",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yugambal",
+    "name": {
+      "ja": "ユガンバル語"
+    },
+    "rank": 3156,
+    "tags": ["natlang", "pama-nyungan", "australian"],
+    "source": "https://glottolog.org/resource/languoid/id/yuga1244",
+    "samples": [
+      {
+        "text": "waiburra",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "jalumbiralei",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "goromgunn",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nyunga",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gibumm",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gwong",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ballun",
+        "meaning": {
+          "ja": "川"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "noangbil",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "chungunn",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngorung",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "chalahn",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngumbin",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      }
+    ]
+  }
+]

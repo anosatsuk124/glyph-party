@@ -176,6 +176,11 @@ function Guide() {
             </a>
           </li>
           <li>
+            <a href="/CC-BY-4.0.txt" target="_blank" rel="noreferrer">
+              Lexibank² / IDS / Glottolog / WALS / Grambank (CC-BY-4.0)
+            </a>
+          </li>
+          <li>
             <a href="/OFL-heading.txt" target="_blank" rel="noreferrer">
               Dela Gothic One (OFL)
             </a>

@@ -37,28 +37,31 @@
 
 `ops` と `programs` では、意味を両側に半角空白を置いた全角スラッシュ `／` で区切ります。どの翻訳でも要素数と区切りをそろえます。誤答候補は同一言語・同じ形式の例から優先して選びます。足りない場合は他言語を含む同形式の意味、同一言語の他形式、残りの意味から補います。言語あての選択肢は設定した出題範囲に限ります。
 
-## 初版の内訳と読み方
+## 収録内訳と読み方（v1.1.0）
 
-| 収録単位                   |        数 |
-| -------------------------- | --------: |
-| 基本セレクト               |       162 |
-| 基本セレクト外の Brainfuck |         1 |
-| 難解言語の追加資料         |     2,213 |
-| **言語、方言、記法の合計** | **2,376** |
+| 収録単位                                       |        数 |
+| ---------------------------------------------- | --------: |
+| 基本セレクト（プログラミング・記法・人工言語） |       162 |
+| 基本セレクト（主要自然言語 200 言語）          |       200 |
+| 書き下ろし古典言語・日本／世界の方言           |       107 |
+| 語族バランス自然言語コーパス（CLDF 抽出）      |     1,393 |
+| 基本セレクト外の Brainfuck                     |         1 |
+| 難解言語の追加資料                             |     2,213 |
+| **言語、方言、記法の合計**                     | **4,076** |
 
 | カードの文面           |         数 |
 | ---------------------- | ---------: |
-| 単語・表現             |        101 |
-| 例文                   |        138 |
+| 単語・表現             |     16,838 |
+| 例文                   |      3,801 |
 | 数式・記法             |        221 |
 | コード断片             |      1,460 |
 | プログラム例           |      2,455 |
 | プログラム抜粋         |      1,065 |
 | 複数のプログラム例の組 |      2,952 |
 | 独立した命令・記号の組 |     24,944 |
-| **合計**               | **33,336** |
+| **合計**               | **53,736** |
 
-各項目に 12〜20 パターンあり、2,230 項目は 14 パターンです。16 種の会話用人工言語、19 種の数学の記法、12 種のマークアップなどのタグは重複します。数学では同じ論理を示す別表記や、ラムダ計算と単純型付きラムダ計算のように関連する体系を別々に収録しています。
+自然言語 1,700 言語には古典語・歴史言語 58 言語、方言・地域変種 218 変種を含み、約 200 の語族および孤立した言語にわたり単一語族に偏らないよう層別抽出しています。各項目に 12〜20 パターンあります。16 種の会話用人工言語、19 種の数学の記法、12 種のマークアップなどのタグは重複します。数学では同じ論理を示す別表記や、ラムダ計算と単純型付きラムダ計算のように関連する体系を別々に収録しています。
 
 - 基本セレクトは書き下ろし、公開資料の語彙や文法に沿った短文、コード例の抜粋、定型の計算式などを含みます。数学の前提や対象分野によっては他の読み方もあります。アーヴ語などは短い語彙も使います。
 - 難解言語は公開資料に言語として記載された作品・派生言語・ジョークを含み、実装の存在や仕様の完全性を必須としていません。命令表から選んだ複数の記号の組み合わせや、複数の短いプログラムの組み合わせも 1 パターンに数えます。同じ命令やプログラムの一部が異なるカードに登場します。
@@ -73,6 +76,7 @@
 
 - [Esolang wiki のデータダンプ](https://esolangs.org/wiki/Esolang:Wiki_dumps) と[利用条件](https://esolangs.org/wiki/Esolang:Copyrights)。CC0 の公開資料を抽出、選別、再構成、日本語要約して収録しました。各 `archive-*.json` に掲載時の版を参照するリンクがあります。
 - [TheRenegadeCoder / Sample Programs](https://github.com/TheRenegadeCoder/sample-programs/tree/47b8a19d614f74f1cd6c0027eac34eaddd81ca08)。一部を抜粋しています。著作権表示と MIT ライセンスを [SAMPLE-LICENSE.txt](../web/public/SAMPLE-LICENSE.txt) に収録しています。
+- 拡張自然言語コーパス（`natlang-12-*.json`〜`natlang-22-*.json`）の基本語彙・系統分類・類型論タグは、[Lexibank²](https://lexibank.clld.org)（Blum et al. 2025、Max Planck Institute for Evolutionary Anthropology）、[Intercontinental Dictionary Series (IDS)](https://ids.clld.org)、[Glottolog v5.3](https://glottolog.org)、[WALS](https://wals.info)、[Grambank](https://grambank.clld.org) の各 CC-BY 4.0 データセットから非 SA・非 NC の語彙のみを抽出し、日本語言語名には [Wikidata](https://www.wikidata.org)（CC0 1.0）および音訳を併用しています。CC-BY 4.0 ライセンス全文を [CC-BY-4.0.txt](../web/public/CC-BY-4.0.txt) に収録しています。各言語の `source` から対応する Glottolog ページを参照できます。
 - 会話用人工言語の語彙や例文の参照先は各項目の `source` に記載しています。リンク先のページ全体や画像は収録していません。
 - [Dela Gothic One](https://github.com/google/fonts/tree/main/ofl/delagothicone)、[M PLUS Rounded 1c](https://github.com/google/fonts/tree/main/ofl/mplusrounded1c)、[Zen Maru Gothic](https://github.com/google/fonts/tree/main/ofl/zenmarugothic)、[Noto Sans](https://github.com/google/fonts/tree/main/ofl/notosans) を `unicode-range` ごとに分割した WOFF2 としてローカル配信します。各フォントの OFL は [見出し用](../web/public/OFL-heading.txt)、[丸ゴシック本文用](../web/public/OFL-rounded.txt)、[拡張漢字用](../web/public/OFL-zenmaru.txt)、[拡張ラテン・発音記号用](../web/public/OFL-noto.txt) を参照してください。未収録の文字は端末のフォントにフォールバックします。
 - 第三者の資料のライセンスは各資料にのみ適用されます。プロジェクト独自の実装、イラスト、効果音、書き下ろし出題データは [GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](../LICENSE) で公開しています。

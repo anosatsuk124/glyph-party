@@ -51,7 +51,24 @@ describe("content integrity", () => {
       expect(db.entries.some((e) => e.tags.includes(tag))).toBe(true);
     }
     const natlangs = db.entries.filter((e) => e.tags.includes("natlang"));
-    expect(natlangs.length).toBe(200);
+    expect(natlangs.length).toBeGreaterThanOrEqual(1700);
+    const classical = natlangs.filter((e) => e.tags.includes("classical"));
+    expect(classical.length).toBeGreaterThanOrEqual(55);
+    const dialects = natlangs.filter((e) => e.tags.includes("dialect"));
+    expect(dialects.length).toBeGreaterThanOrEqual(200);
+    for (const familyTag of [
+      "ie",
+      "sino-tibetan",
+      "niger-congo",
+      "austronesian",
+      "afroasiatic",
+      "papuan",
+      "australian",
+    ]) {
+      const share = natlangs.filter((e) => e.tags.includes(familyTag)).length / natlangs.length;
+      expect(share).toBeGreaterThan(0.03);
+      expect(share).toBeLessThan(0.2);
+    }
     for (const key of [
       "japanese",
       "english",
@@ -64,6 +81,21 @@ describe("content integrity", () => {
       "inuktitut",
       "cherokee",
       "sumerian",
+      "ancient-egyptian",
+      "akkadian",
+      "hittite",
+      "old-english",
+      "old-norse",
+      "old-japanese",
+      "classical-maya",
+      "kansai-japanese",
+      "tsugaru-japanese",
+      "hakata-japanese",
+      "miyako",
+      "teochew",
+      "levantine-arabic",
+      "scots",
+      "sicilian",
     ]) {
       expect(db.byId.has(key)).toBe(true);
     }

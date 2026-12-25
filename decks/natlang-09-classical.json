@@ -1,0 +1,3706 @@
+[
+  {
+    "id": "ancient-egyptian",
+    "name": {
+      "ja": "古代エジプト語"
+    },
+    "rank": 2520,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "egyptian",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "ꜥnḫ wḏꜣ snb",
+        "meaning": {
+          "ja": "生命と繁栄と健康（王への祝詞）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "iw.i m pr n it.i",
+        "meaning": {
+          "ja": "私は父の家の中にいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ḥtp di nsw",
+        "meaning": {
+          "ja": "王が与える供物（葬祭定型句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nfr rn.f m tꜣ pn",
+        "meaning": {
+          "ja": "彼の名はこの地で美しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mꜣ.n.i ḥr.k nfr",
+        "meaning": {
+          "ja": "私はあなたの美しい顔を見た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "sḏm.n sš mdwt nt nsw",
+        "meaning": {
+          "ja": "書記官は王の言葉を聞いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "pr.n rꜥ m pt m ḥtp",
+        "meaning": {
+          "ja": "太陽神ラーは安らかに空へ昇った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "iw mw qbb m itrw",
+        "meaning": {
+          "ja": "ナイル川には冷たい水がある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "rdi.n.i t ḥnꜥ ḥnqt n ḥqr",
+        "meaning": {
+          "ja": "私は飢えた者にパンとビールを与えた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nfr wꜣt nt mꜣꜥt",
+        "meaning": {
+          "ja": "真理（マアト）の道は美しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "iw sꜣ.k ḥr ꜥq r ḥwt-nṯr",
+        "meaning": {
+          "ja": "あなたの息子は神殿に入ろうとしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "m ꜥꜣ ib.k ḥr rḫ.k",
+        "meaning": {
+          "ja": "あなたの知識ゆえに心を誇るな。（プタハホテプの教訓）"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "akkadian",
+    "name": {
+      "ja": "アッカド語"
+    },
+    "rank": 2521,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "sov",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "šarrum dannum šar kibrāt erbettim",
+        "meaning": {
+          "ja": "四方世界の王たる強大な王"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ina bītim ša abīya wašbāku",
+        "meaning": {
+          "ja": "私は父の家に住んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ṭupšarrum ṭuppam ina qanîm išṭur",
+        "meaning": {
+          "ja": "書記官は葦ペンで粘土板を書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "šumma awīlum bītam īpuš",
+        "meaning": {
+          "ja": "もしある人が家を建てたならば（法典の条文形式）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "šulmam ana bēlīya ašpur",
+        "meaning": {
+          "ja": "私は主君へ安否の挨拶を送った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "šamaš ina šamê ūṣiam",
+        "meaning": {
+          "ja": "太陽神シャマシュが空に昇った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mārū ālim ana nārim illikū",
+        "meaning": {
+          "ja": "町の息子たちは川へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "akalam u šikaram ana ālikim iddin",
+        "meaning": {
+          "ja": "彼は旅人にパンとビールを与えた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "šarrum dūr ālim rabîm īpuš",
+        "meaning": {
+          "ja": "王は大きな都の城壁を築いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "awāt bēlīya ešme",
+        "meaning": {
+          "ja": "私は主君の言葉を聞いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mû kaṣûtum ina nārim illakū",
+        "meaning": {
+          "ja": "冷たい水が川を流れている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ilū rabûtum šarram likrubū",
+        "meaning": {
+          "ja": "偉大な神々が王を祝福しますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "hittite",
+    "name": {
+      "ja": "ヒッタイト語"
+    },
+    "rank": 2522,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "anatolian",
+      "fusional",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "nu NINDA-an ezzatteni wātar-ma ekutteni",
+        "meaning": {
+          "ja": "さあ、あなたたちはパンを食べ、そして水を飲むだろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "umma tabarna labarna LUGAL.GAL",
+        "meaning": {
+          "ja": "大王タバルナ・ラバルナはかく語る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "kāšma=tta memiyan ḫatranun",
+        "meaning": {
+          "ja": "見よ、私はあなたに言葉を書き送った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "LUGAL-uš ḫattušaz arḫa pāit",
+        "meaning": {
+          "ja": "王はハットゥシャから出発した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nu=mu DINGIR.MEŠ piran ḫūiyer",
+        "meaning": {
+          "ja": "そして神々が私の前を導いてくださった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "attaš=miš ḫattušaš LUGAL-uš ēšta",
+        "meaning": {
+          "ja": "私の父はハットゥシャの王であった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "kuitman antuḫšaš ḫuišwanza ēšzi",
+        "meaning": {
+          "ja": "人が生きているあいだは。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nu=kan antuḫšeš URU-riya andan pāer",
+        "meaning": {
+          "ja": "そして人々は町の中へ入った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "apāš=ma=mu memiyan UL memišta",
+        "meaning": {
+          "ja": "しかし彼は私にその言葉を語らなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nepišaš Ištanuš utnē paḫšaru",
+        "meaning": {
+          "ja": "天の太陽神が国を守りたまえ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nu=mu aššul ḫatrāi",
+        "meaning": {
+          "ja": "そして私に安否の知らせを書き送ってくれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ḫūmanteš DINGIR.MEŠ tūwaz ištamaššanzi",
+        "meaning": {
+          "ja": "すべての神々は遠くから聞き届ける。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "ugaritic",
+    "name": {
+      "ja": "ウガリット語"
+    },
+    "rank": 2523,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "l mlk ʾugrt ʾadny rgm",
+        "meaning": {
+          "ja": "わが主ウガリット王へ告げよ（書簡の冒頭句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "l pʿn ʾadny šbʿd w šbʿid qlt",
+        "meaning": {
+          "ja": "わが主の御足元に七たびまた七たびひれ伏します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "yšlm lk ʾilm tġrk tšlmk",
+        "meaning": {
+          "ja": "あなたに平安あれ、神々があなたを守り平安を与えますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʾalʾiyn bʿl rkb ʿrpt",
+        "meaning": {
+          "ja": "強大なバアル、雲に乗る者"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "wyʿn kṯr w ḫss",
+        "meaning": {
+          "ja": "そして職人神コシャル・ワ・ハシスが答えて言った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "bt l bʿl km ʾilm",
+        "meaning": {
+          "ja": "神々と同じようにバアルのための宮殿"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʿly l ṣrrt ṣpn",
+        "meaning": {
+          "ja": "彼はツァポン山の頂へ登った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "šmʿ l ʾalʾiyn bʿl bn l rkb ʿrpt",
+        "meaning": {
+          "ja": "強大なバアルよ聞け、雲に乗る者よ悟れ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "yṯb l ksʾi mlkh",
+        "meaning": {
+          "ja": "彼は自らの王座に座した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "tšʾu gh w tṣḥ",
+        "meaning": {
+          "ja": "彼女は声を上げて叫んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ḥy ʾalʾiyn bʿl ʾiṯ zbl bʿl ʾarṣ",
+        "meaning": {
+          "ja": "強大なバアルは生きている、大地の君主バアルは存在する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ṣḥt l špš nrt ʾilm",
+        "meaning": {
+          "ja": "彼女は神々の灯火である太陽女神シャパシュに呼びかけた。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "phoenician",
+    "name": {
+      "ja": "フェニキア語"
+    },
+    "rank": 2524,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "𐤀𐤍𐤊 𐤀𐤔𐤌𐤍𐤏𐤆𐤓 𐤌𐤋𐤊 𐤑𐤃𐤍𐤌",
+        "meaning": {
+          "ja": "私はシドン人の王エシュムンアザルである。（エシュムンアザル2世石棺銘文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤀𐤓𐤍 𐤆 𐤐𐤏𐤋 𐤀𐤕𐤁𐤏𐤋 𐤁𐤍 𐤀𐤇𐤓𐤌 𐤌𐤋𐤊 𐤂𐤁𐤋",
+        "meaning": {
+          "ja": "これはビブロス王アヒラムの息子イトバアルが作った石棺である。（アヒラム石棺銘文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤀𐤍𐤊 𐤊𐤋𐤌𐤅 𐤁𐤓 𐤇𐤉𐤀 𐤉𐤔𐤁𐤕 𐤏𐤋 𐤊𐤎𐤀 𐤀𐤁𐤉",
+        "meaning": {
+          "ja": "私はハヤの息子キラームワ、父の王座に就いた。（キラームワ碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤀𐤍𐤊 𐤀𐤆𐤕𐤅𐤃 𐤄𐤁𐤓𐤊 𐤁𐤏𐤋 𐤏𐤁𐤃 𐤁𐤏𐤋",
+        "meaning": {
+          "ja": "私はバアルに祝福された者、バアルの僕アザティワダである。（カラテペ碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤅 𐤁𐤍 𐤀𐤍𐤊 𐤄𐤒𐤓𐤕 𐤆 𐤅 𐤔𐤕 𐤀𐤍𐤊 𐤔𐤌 𐤀𐤆𐤕𐤅𐤃𐤉",
+        "meaning": {
+          "ja": "そして私はこの都を建て、その名をアザティワディヤと名付けた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤋 𐤓𐤁𐤕 𐤋 𐤕𐤍𐤕 𐤐𐤍 𐤁𐤏𐤋 𐤅 𐤋 𐤀𐤃𐤍 𐤋 𐤁𐤏𐤋 𐤇𐤌𐤍",
+        "meaning": {
+          "ja": "淑女バアルの顔たるタニト、および主バアル・ハモンへ（カルタゴ奉納碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤊 𐤔𐤌𐤏 𐤒𐤋 𐤁𐤓𐤊",
+        "meaning": {
+          "ja": "神がその声を聞き届け、祝福したゆえに。（奉納碑文の結び）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤀𐤋 𐤕𐤐𐤒 𐤀𐤉𐤕 𐤄𐤀𐤓𐤍 𐤆",
+        "meaning": {
+          "ja": "この石棺を開いてはならない。（タブニト石棺の戒め）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤉𐤁𐤓𐤊 𐤁𐤏𐤋 𐤔𐤌𐤌 𐤀𐤉𐤕 𐤌𐤋𐤊 𐤂𐤁𐤋",
+        "meaning": {
+          "ja": "天の主バアル・シャメムがビブロスの王を祝福しますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤉𐤀𐤓𐤊 𐤁𐤏𐤋 𐤔𐤌𐤌 𐤉𐤌𐤕 𐤀𐤆𐤕𐤅𐤃 𐤅 𐤔𐤍𐤕𐤅",
+        "meaning": {
+          "ja": "天の主バアル・シャメムがアザティワダの日々と年月を長くしますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤐𐤏𐤋 𐤀𐤍𐤊 𐤁𐤕 𐤋 𐤀𐤋𐤌 𐤁 𐤑𐤃𐤍 𐤀𐤓𐤑 𐤉𐤌",
+        "meaning": {
+          "ja": "私は海の地シドンに神々のための神殿を建てた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "𐤔𐤋𐤌 𐤅 𐤇𐤉𐤌 𐤋 𐤊𐤋 𐤉𐤔𐤁 𐤄𐤒𐤓𐤕",
+        "meaning": {
+          "ja": "この都に住まうすべての者に平安と命あれ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "imperial-aramaic",
+    "name": {
+      "ja": "帝国アラム語"
+    },
+    "rank": 2525,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "שלם מראן אלה שמיא ישאל שגיא בכל עדן",
+        "meaning": {
+          "ja": "天の神が常にわが主の平安を大いに尋ね求められますように。（エレファンティネ書簡）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "אל מראן בגוהי פחת יהוד עבדיך ידניה וכנותה",
+        "meaning": {
+          "ja": "ユダ総督なるわが主バゴヒへ、あなたの僕イェダニヤと同僚たちより。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "כענת אגרתא זי שלחתן עלינא מפרש קרית קדמי",
+        "meaning": {
+          "ja": "さて、あなたがたが我々に送った書簡は、私の前で明確に朗読された。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "מלכא רבא מלך מלכיא מלך מדינתא",
+        "meaning": {
+          "ja": "大王、諸王の王、諸州の王。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ברא די יתאלף חכמתא יחיה בחדוא",
+        "meaning": {
+          "ja": "知恵を学ぶ息子は喜びのうちに生きるであろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "רך ממלל מלך חד ועזיז הו מן סכין פם תרין",
+        "meaning": {
+          "ja": "王の柔らかな言葉は両刃の剣よりも鋭く強い。（アヒカルの格言）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "מן זי יזרע באישא יחצד עמלא",
+        "meaning": {
+          "ja": "悪を蒔く者は災いを刈り取るであろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "הן על מלכא טב יתכתב אגרה למדינתא",
+        "meaning": {
+          "ja": "もし王の御心にかなうならば、諸州へ勅書が書かれますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "בנינא אגורא זך ביב בירתא קדמת כנבוזי",
+        "meaning": {
+          "ja": "我々はその神殿をカンビュセスの時代より前にエレファンティネ要塞に建てた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "כספא ודהבא זי בבית אלהא לא יחסרון",
+        "meaning": {
+          "ja": "神の宮にある銀と金が欠けることはないであろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "אלה שמיא ישים שלם וברכה על ביתך",
+        "meaning": {
+          "ja": "天の神があなたの家に平安と祝福を授けますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "לא איתי אנש על יבשתא די יוכל להחויה מלת מלכא",
+        "meaning": {
+          "ja": "王の御心を解き明かすことのできる者は地上に一人もいない。（ダニエル書）"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "geez",
+    "name": {
+      "ja": "ゲエズ語"
+    },
+    "rank": 2526,
+    "tags": [
+      "natlang",
+      "classical",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "vso",
+      "nominative",
+      "grammatical-gender",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "ሰላም ለክሙ አኃውየ።",
+        "meaning": {
+          "ja": "わが兄弟たちよ、あなた方に平安あれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ።",
+        "meaning": {
+          "ja": "父と子と聖霊、唯一の神の御名において。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ቀዳሚሁ ቃል ውእቱ ወውእቱ ቃል ኀበ እግዚአብሔር ውእቱ።",
+        "meaning": {
+          "ja": "初めに言があった。言は神と共にあった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "አቡነ ዘበሰማያት ይትቀደስ ስምከ።",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が崇められますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ቀዳሚሃ ለጥበብ ፈሪሀ እግዚአብሔር።",
+        "meaning": {
+          "ja": "主を畏れることは知恵の初めである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ጸሐፈ መጽሐፈ ሕግ በልሳነ ግእዝ።",
+        "meaning": {
+          "ja": "彼はゲエズ語で律法の書を記した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ሰምዑ ሕዝብ ቃለ ንጉሥ በዓቢይ ፍሥሐ።",
+        "meaning": {
+          "ja": "民は大いなる喜びをもって王の言葉を聞いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ወረደ ዝናም ብዙኅ እምሰማይ ዲበ ምድር።",
+        "meaning": {
+          "ja": "天から大地の上に豊かな雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ይብል መምህር ለአርዳኢሁ ሑሩ በሰላም።",
+        "meaning": {
+          "ja": "師は弟子たちに「平安のうちに行きなさい」と言う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "አንበበ ረድእ መጽሐፈ ብሉየ በቤተ መቅደስ።",
+        "meaning": {
+          "ja": "弟子は聖堂で古い書物を読んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ነገሠ ንጉሠ ነገሥት በጽድቅ ወበርትዕ።",
+        "meaning": {
+          "ja": "諸王の王は正義と公正をもって統治した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ንሰብሖ ለእግዚአብሔር እስመ ኄር ውእቱ።",
+        "meaning": {
+          "ja": "我らは主を讃える、主は善きお方であるゆえに。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "etruscan",
+    "name": {
+      "ja": "エトルリア語"
+    },
+    "rank": 2527,
+    "tags": ["natlang", "classical", "isolate", "agglutinative", "sov", "nominative", "case-rich"],
+    "samples": [
+      {
+        "text": "mi muluvanice avile vipiennas",
+        "meaning": {
+          "ja": "アヴィレ・ヴィピエンナスが私を奉納した。（ヴェイイ出土の奉納銘文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mini turuce larθ apunas",
+        "meaning": {
+          "ja": "ラルス・アプナスが私を捧げた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mi larθia",
+        "meaning": {
+          "ja": "私はラルスのものである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "laris pulenas clan larces",
+        "meaning": {
+          "ja": "ラルケの息子ラリス・プレナス"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "lupuce avils cis cealχls",
+        "meaning": {
+          "ja": "33歳で没した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "zilχ ceχaneri tenθas",
+        "meaning": {
+          "ja": "最高執政官（ジラク）の職を務めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ita tmia icac heramaśva vatieχe unialastres",
+        "meaning": {
+          "ja": "この神域とこの聖像は女神ウニ・アスタルテに捧げられた。（ピルジの黄金板）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "aiseraś śeuś",
+        "meaning": {
+          "ja": "冥界の神々の（リベル・リンテウス）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "turce ramθa matulnai",
+        "meaning": {
+          "ja": "ラムサ・マトゥルナイが奉納した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "śuθina",
+        "meaning": {
+          "ja": "墓に属するもの（副葬品銘）"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "clan",
+        "meaning": {
+          "ja": "息子"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sec",
+        "meaning": {
+          "ja": "娘"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "old-english",
+    "name": {
+      "ja": "古英語"
+    },
+    "rank": 2528,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "germanic",
+      "fusional",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Hwæt! We Gardena in geardagum þeodcyninga þrym gefrunon.",
+        "meaning": {
+          "ja": "聞け！我らは過ぎし日の槍のデーン人、諸王の栄光を聞き知っている。（『ベーオウルフ』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fæder ure þu þe eart on heofonum, si þin nama gehalgod.",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が聖とされますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wes þu hal, min freond, hu færst þu to dæg?",
+        "meaning": {
+          "ja": "達者でいるか、わが友よ、今日の調子はどうか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Seo sunne ariseð on eastdæle ælce morgene.",
+        "meaning": {
+          "ja": "太陽は毎朝、東の方角から昇る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Se cyning sende his þegnas ofer þone bradan sæ.",
+        "meaning": {
+          "ja": "王は家臣たちを広い海の向こうへ遣わした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Her for se here of Eastenglum ofer Humbre muþan to Eoforwicceastre.",
+        "meaning": {
+          "ja": "この年、軍勢はイースト・アングリアからハンバー河口を越えてヨークへ進軍した。（年代記風）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ic hæbbe þa boc geræd þe þu me sealdest.",
+        "meaning": {
+          "ja": "私はあなたが私にくれた本を読み終えた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Þær wæs micel wind and strang storm on þære nihte.",
+        "meaning": {
+          "ja": "その夜、そこには強い風と激しい嵐があった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wyrd bið ful aræd.",
+        "meaning": {
+          "ja": "運命は完全に定められている。（『放浪者』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hige sceal þe heardra, heorte þe cenre, mod sceal þe mare, þe ure mægen lytlað.",
+        "meaning": {
+          "ja": "決意はいっそう固く、心はいっそう勇敢に、気迫はさらに大きくあれ、我らの力が衰えるほどに。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Se wisa mann lufað soðfæstnesse and rihtwisnesse.",
+        "meaning": {
+          "ja": "賢い人は真理と正義を愛する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "On wintra fealleð snaw and þæt wæter bið swiðe ceald.",
+        "meaning": {
+          "ja": "冬には雪が降り、水はとても冷たくなる。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "middle-english",
+    "name": {
+      "ja": "中英語"
+    },
+    "rank": 2529,
+    "tags": ["natlang", "classical", "ie", "germanic", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Whan that Aprill with his shoures soote the droghte of March hath perced to the roote.",
+        "meaning": {
+          "ja": "四月がその甘美な通り雨で、三月の乾きを根元まで潤したとき。（『カンタベリー物語』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sumer is icumen in, lhude sing cuccu.",
+        "meaning": {
+          "ja": "夏がやって来た、高らかに歌えカッコウよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "What tydynges hastow broght fro the toun this morwe?",
+        "meaning": {
+          "ja": "今朝、町からどんな知らせを持ってきたのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "He was a verray, parfit gentil knyght.",
+        "meaning": {
+          "ja": "彼はまことに完全なる高潔な騎士であった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "And gladly wolde he lerne and gladly teche.",
+        "meaning": {
+          "ja": "そして彼は喜んで学び、喜んで教えるのであった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I shal ryde to Caunterbury with my felawes tomorwe.",
+        "meaning": {
+          "ja": "明日、私は仲間たちとカンタベリーへ馬で行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "The wynd blew loude thrugh the derke wode al nyght.",
+        "meaning": {
+          "ja": "風は一晩中、暗い森の中をごうごうと吹き抜けた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yif me a cuppe of good ale and a loof of breed, I pray thee.",
+        "meaning": {
+          "ja": "どうかうまいエールを一杯とパンを一斤くれないか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Myn herte is ful of joye whan I see the brighte sonne.",
+        "meaning": {
+          "ja": "明るい太陽を見ると、私の心は喜びで満たされる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ne nevere ne saugh I so fair a gardyn in al my lyf.",
+        "meaning": {
+          "ja": "これほど美しい庭を、私は生涯で一度も見たことがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "The olde wyf tolde a wonderly tale by the fyr.",
+        "meaning": {
+          "ja": "老女は暖炉のそばで不思議な物語を語った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Now farewel, my deere freend, God kepe thee in his grace.",
+        "meaning": {
+          "ja": "それではさらばだ、親愛なる友よ、神の御恵みがあなたを守りますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-norse",
+    "name": {
+      "ja": "古ノルド語"
+    },
+    "rank": 2530,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "germanic",
+      "fusional",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Maðr er manns gaman.",
+        "meaning": {
+          "ja": "人は人の喜びである。（『ハヴァマール』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Deyr fé, deyja frændr, deyr sjálfr it sama.",
+        "meaning": {
+          "ja": "家畜は死に、親族は死に、己自身も同じく死ぬ。（『ハヴァマール』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ek veit einn at aldri deyr: dómr um dauðan hvern.",
+        "meaning": {
+          "ja": "決して死なぬものが一つあるのを私は知っている。死せるすべての者への名声だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Þeir sigldu út ór firðinum ok hǫfðu byr góðan.",
+        "meaning": {
+          "ja": "彼らはフィヨルドから外海へ帆走し、よい追い風に恵まれた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Konungr sat at drykkju í hǫll sinni um kveldit.",
+        "meaning": {
+          "ja": "王はその晩、自らの広間で酒宴の席に着いていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hvat heitir þú ok hvaðan ertu kominn?",
+        "meaning": {
+          "ja": "そなたの名は何と言い、どこから来たのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Góðr vinr er betri en gull ok silfr.",
+        "meaning": {
+          "ja": "良き友は金や銀よりも尊い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Um vetrinn lagði ísa á vǫtn ǫll í dalnum.",
+        "meaning": {
+          "ja": "冬になると、谷のすべての湖に氷が張った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Skáldit kvað vísu fyrir konungi ok hirðmǫnnum hans.",
+        "meaning": {
+          "ja": "詩人は王とその従士たちの前で詩を詠じた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Þar stóð bær mikill við ána ok tún fagrt.",
+        "meaning": {
+          "ja": "川のほとりには大きな屋敷と美しい牧草地があった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ek hefi heyrt margar sǫgur af fornum kǫppum.",
+        "meaning": {
+          "ja": "私はいにしえの英雄たちについての多くの物語を聞いたことがある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Far vel, félagi minn, ok kom aptr at vári.",
+        "meaning": {
+          "ja": "達者で行け、わが相棒よ、そして春になったら戻って来い。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "gothic",
+    "name": {
+      "ja": "ゴート語"
+    },
+    "rank": 2531,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "germanic",
+      "fusional",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Atta unsar þu in himinam, weihnai namo þein.",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が崇められますように。（主の祈り）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hlaif unsarana þana sinteinan gif uns himma daga.",
+        "meaning": {
+          "ja": "我らの日々の糧を今日も我らに与えたまえ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In anastodeinai was waurd, jah þata waurd was at guda.",
+        "meaning": {
+          "ja": "初めに言葉があった。そして言葉は神と共にあった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gawairþi izwis, broþrjus meinai.",
+        "meaning": {
+          "ja": "わが兄弟たちよ、あなた方に平安あれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ni bi hlaib ainana libaiþ manna, ak bi all waurde gudis.",
+        "meaning": {
+          "ja": "人はパンのみで生きるのではなく、神のすべての言葉によって生きる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ik im hairdeis gods; hairdeis sa goda saiwala seina lagjiþ faur lamba.",
+        "meaning": {
+          "ja": "私は良い羊飼いである。良い羊飼いは羊のために自らの命を捨てる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qaþ þan is: ƕa wileis ei taujau þus?",
+        "meaning": {
+          "ja": "すると彼は言った、「私があなたに何をしてほしいのか？」"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jah atiddja dalaþ rign jah qemun aƕos jah waiwoun windos.",
+        "meaning": {
+          "ja": "そして雨が降り、川があふれ、風が吹いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sunno urrinniþ in maurgina ufar airþai.",
+        "meaning": {
+          "ja": "朝、太陽が大地の上に昇る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sa þiudans raihtaba stojiþ managein seina.",
+        "meaning": {
+          "ja": "王はその民を正しく裁く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saei habai ausona hausjandona, gahausjai.",
+        "meaning": {
+          "ja": "聞く耳のある者は聞くがよい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In garda attins meinis saliþwos managos sind.",
+        "meaning": {
+          "ja": "わが父の家には多くの住まいがある。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-high-german",
+    "name": {
+      "ja": "古高ドイツ語"
+    },
+    "rank": 2532,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "germanic",
+      "fusional",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ik gihorta ðat seggen, ðat sih urhettun ænon muotin, Hiltibrant enti Haðubrant untar heriun tuem.",
+        "meaning": {
+          "ja": "私はこう語られるのを聞いた、ヒルティブラントとハドゥブラントが二つの軍勢の間で一騎打ちに出会ったと。（『ヒルデブラントの歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fater unser, thu thar bist in himile, si giheilagot thin namo.",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が聖とされますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In anaginne uuas uuort, inti thaz uuort uuas mit gote.",
+        "meaning": {
+          "ja": "初めに言葉があった。そして言葉は神と共にあった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Thaz ih gihorta fon alten mannon, thaz uuillu ih nu zellen.",
+        "meaning": {
+          "ja": "古い人々から聞いたことを、今私は語ろうと思う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Thiu sunna skinit sconu ubar berga inti tala.",
+        "meaning": {
+          "ja": "太陽は山々と谷々の上に美しく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ther kuning saz in sinemo huse mit sinen theganon.",
+        "meaning": {
+          "ja": "王は家臣たちとともに自らの館に座っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Uuar feris thu hiutu, friunt min?",
+        "meaning": {
+          "ja": "わが友よ、今日はどこへ行くのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "In themo uualde singent thie fogala suozo in lenzin.",
+        "meaning": {
+          "ja": "春になると森の中で鳥たちが心地よくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Iz reganot harto hiutu inti ther uuint uueit starko.",
+        "meaning": {
+          "ja": "今日はひどく雨が降り、風が強く吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wir sculun alle mit guotemo muote leben.",
+        "meaning": {
+          "ja": "我らは皆、善き心をもって生きるべきである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Er las thaz buoh in theru kirihhun bi themo liohte.",
+        "meaning": {
+          "ja": "彼は教会で灯りのそばでその書物を読んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Got gihalte thih in fridu, liobo bruoder.",
+        "meaning": {
+          "ja": "親愛なる兄弟よ、神があなたを平和のうちに守りたまえ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-french",
+    "name": {
+      "ja": "古フランス語"
+    },
+    "rank": 2533,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "romance",
+      "fusional",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bons fu li siecles al tens ancienor.",
+        "meaning": {
+          "ja": "いにしえの時代、世は善きものであった。（『聖アレクシス伝』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Carles li reis, nostre emperere magnes, set anz tuz pleins ad estet en Espaigne.",
+        "meaning": {
+          "ja": "シャルル王、我らが偉大なる皇帝は、まる七年のあいだスペインにとどまった。（『ロランの歌』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Halt sunt li pui e li val tenebrus.",
+        "meaning": {
+          "ja": "峰は高く、谷は暗い。（『ロランの歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Rollanz est proz e Oliviers est sages.",
+        "meaning": {
+          "ja": "ロランは勇猛であり、オリヴィエは賢明である。（『ロランの歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Biaus amis, ou alez vos a ceste matinee?",
+        "meaning": {
+          "ja": "親愛なる友よ、この朝どこへ行かれるのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Li chevaliers monta sor son destrier et chevaucha vers la forest.",
+        "meaning": {
+          "ja": "騎士は軍馬に跨り、森へ向かって駆けていった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En la cort le roi Artu estoient maint vaillant baron.",
+        "meaning": {
+          "ja": "アーサー王の宮廷には多くの勇敢な諸侯がいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Li oisel chantent doucement el vergier au printens.",
+        "meaning": {
+          "ja": "春になると果樹園で鳥たちがやさしくさえずる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Molt me merveil de ceste estrange aventure.",
+        "meaning": {
+          "ja": "私はこの不思議な出来事に大いに驚いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dites moi la verité, se il vos plaist, biax sire.",
+        "meaning": {
+          "ja": "もしよろしければ、わが君よ、私に真実をお聞かせください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tote la nuit plut forment et venta par les champs.",
+        "meaning": {
+          "ja": "一晩中、野原には激しい雨が降り風が吹いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Or vos comant a Dieu, douce dame, et preng congié.",
+        "meaning": {
+          "ja": "では優しき貴婦人よ、あなたを神に委ねてお暇いたします。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-occitan",
+    "name": {
+      "ja": "古オック語（古プロヴァンス語）"
+    },
+    "rank": 2534,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "romance",
+      "fusional",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Ab la dolchor del temps novel foillo li bosc, e li aucel chanton.",
+        "meaning": {
+          "ja": "新しい季節の甘美さとともに森は葉をつけ、鳥たちは歌う。（ギヨーム9世）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Can vei la lauzeta mover de joi sas alas contra·l rai.",
+        "meaning": {
+          "ja": "陽の光に向かってヒバリが喜びに翼を羽ばたかせるのを見るとき。（ベルナルト・デ・ヴェンタドルン）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lanquan li jorn son lonc en mai m'es belhs dous chans d'auzelhs de lonh.",
+        "meaning": {
+          "ja": "五月に日が長くなるとき、遠くの鳥たちの甘美な歌が私には心地よい。（ジョフレ・リュデル）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Be·m platz lo gais temps de pascor que fai fuolhas e flors venir.",
+        "meaning": {
+          "ja": "葉と花を芽吹かせる陽気な春の季節が私には大いに心地よい。（ベルトラン・デ・ボルン）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A chantar m'er de so qu'ieu no volria.",
+        "meaning": {
+          "ja": "私は望まぬことについて歌わねばならない。（ディア伯爵夫人）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bels amics, digatz me ont anatz aquest mati.",
+        "meaning": {
+          "ja": "親愛なる友よ、今朝どこへ行かれるのか教えてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fin'amors dona joi e valor als cors gentils.",
+        "meaning": {
+          "ja": "高貴なる愛は気高い心に喜びと価値を与える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lo trobaire cantava sos vers denan la cort del comte.",
+        "meaning": {
+          "ja": "吟遊詩人は伯爵の宮廷の前で自らの詩を歌っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En aquel castel vezia hom mantas bellas donas e cavaliers.",
+        "meaning": {
+          "ja": "その城では多くの美しい貴婦人と騎士が見られた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lo vens dous bufa per la prada florida.",
+        "meaning": {
+          "ja": "柔らかな風が花の咲く草原を吹き渡っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Senhors, escotatz aquesta razo que vos vuelh dire.",
+        "meaning": {
+          "ja": "諸侯方よ、私がこれから語ろうとするこの物語をお聞きください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dieus vos sal, bona domna, e vos don longa vida.",
+        "meaning": {
+          "ja": "良き貴婦人よ、神があなたを守り、長寿を授けますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-church-slavonic",
+    "name": {
+      "ja": "古教会スラヴ語"
+    },
+    "rank": 2535,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "slavic",
+      "fusional",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Въ началѣ бѣ слово, и слово бѣ къ богоу.",
+        "meaning": {
+          "ja": "初めに言葉があった。そして言葉は神と共にあった。（ヨハネ福音書）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Отъче нашь, иже ѥси на небесьхъ, да свѧтитъ сѧ имѧ твоѥ.",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が崇められますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Хлѣбъ нашь насѫщьныи даждь намъ дьньсь.",
+        "meaning": {
+          "ja": "我らの日ごとの糧を今日も我らに与えたまえ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Миръ вамъ, братиѥ моꙗ.",
+        "meaning": {
+          "ja": "わが兄弟たちよ、あなた方に平安あれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Блажени нищии доухомь, ꙗко тѣхъ ѥстъ цѣсарьствиѥ небесьноѥ.",
+        "meaning": {
+          "ja": "心の貧しい人々は幸いである、天の国はその人たちのものだからである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Слъньце въсходитъ надъ зълыми и добрыми.",
+        "meaning": {
+          "ja": "太陽は悪しき者にも善き者にも昇る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Оученикъ чьтѣаше кънигы дьнь и нощь въ храмѣ.",
+        "meaning": {
+          "ja": "弟子は昼も夜も聖堂で書物を読んでいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Къде живеши, оучителю, и камо идеши?",
+        "meaning": {
+          "ja": "師よ、あなたはどこに住み、どこへ行かれるのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Не о хлѣбѣ ѥдиномь живъ бѫдетъ чловѣкъ.",
+        "meaning": {
+          "ja": "人はパンのみで生きるのではない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дъждь съходитъ съ небесе и напаꙗѥтъ землѭ.",
+        "meaning": {
+          "ja": "雨が天から降り、大地を潤す。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Възьрѣвъ на небо, прослави бога гласомь велиѥмь.",
+        "meaning": {
+          "ja": "天を仰ぎ見て、彼は大いなる声で神を讃えた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Добро ѥстъ слышати словеса прѣмѫдрости.",
+        "meaning": {
+          "ja": "知恵の言葉を聞くことは善きことである。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-east-slavic",
+    "name": {
+      "ja": "古東スラヴ語（古ロシア語）"
+    },
+    "rank": 2536,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "slavic",
+      "fusional",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Се повѣсти времяньныхъ лѣтъ, откуду есть пошла Руская земля.",
+        "meaning": {
+          "ja": "これぞ過ぎし歳月の物語、ルーシの地がいずこより起こりしか。（『原初年代記』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Поклонъ отъ Бориса ко Настасии.",
+        "meaning": {
+          "ja": "ボリスよりナスタシアへ挨拶を。（ノヴゴロド白樺文書）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Не лѣпо ли ны бяшетъ, братие, начяти старыми словесы трудныхъ повѣстий.",
+        "meaning": {
+          "ja": "兄弟たちよ、いにしえの言葉をもって苦難の物語を始めるのはふさわしくないだろうか。（『イーゴリ軍記』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "И приде князь къ городу Киеву со дружиною своею.",
+        "meaning": {
+          "ja": "そして公は自らの従士団とともにキエフの町へやって来た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Въ лѣто то бысть зима люта и снѣгъ великъ.",
+        "meaning": {
+          "ja": "その年、厳しい冬となり大雪が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Грамоту сию писахъ на берестѣ и послахъ въ Новъгородъ.",
+        "meaning": {
+          "ja": "この手紙を私は白樺の樹皮に書き、ノヴゴロドへ送った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Дружина княжа стоить на высокомъ березѣ Днѣпра.",
+        "meaning": {
+          "ja": "公の従士団はドニエプル川の高い岸辺に立っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Слыши, брате, приди ко мнѣ въ городъ завтра рано.",
+        "meaning": {
+          "ja": "聞いてくれ、兄弟よ、明日の朝早く私のところへ町に来てくれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Купи ми соли и меду на торгу, а серебро ти отдамъ.",
+        "meaning": {
+          "ja": "市場で私に塩と蜂蜜を買ってくれ、銀はあとで返すから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Солнце свѣтить ясно на небеси надъ широкимъ полемъ.",
+        "meaning": {
+          "ja": "太陽が広い野原の上の空に明るく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Старии мужи сѣдяху на вѣчи и думу думаху.",
+        "meaning": {
+          "ja": "長老たちは民会（ヴェーチェ）に座し、評議を重ねていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Богъ дастъ ти здравие и многа лѣта, друже мои.",
+        "meaning": {
+          "ja": "わが友よ、神があなたに健康と長寿を授けますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-irish",
+    "name": {
+      "ja": "古アイルランド語"
+    },
+    "rank": 2537,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "celtic",
+      "fusional",
+      "vso",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Messe ocus Pangur Bán, cechtar nathar fria saindan.",
+        "meaning": {
+          "ja": "私とパングル・バーン、我ら二人はそれぞれ己の技に励む。（『パングル・バーン』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Is maith in lá in-diu ocus is glan in t-áer.",
+        "meaning": {
+          "ja": "今日はよい日であり、空は澄み渡っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dom-farcai fidbaidae fál, fom-chain loíd luin, lúad nad cél.",
+        "meaning": {
+          "ja": "森の垣が私を覆い、ツグミの歌が私に響く、隠すことのない喜びよ。（写本余白詩）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "As·beir in rí fria muintir a n-imthecht co moch.",
+        "meaning": {
+          "ja": "王は家臣たちに朝早く出発するよう語る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ro·chúala scél n-amra di gnímaib inna laech.",
+        "meaning": {
+          "ja": "私は英雄たちの武勲についての驚くべき物語を聞いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Do·beir in t-athair claideb n-álaind dia mac.",
+        "meaning": {
+          "ja": "父は息子に美しい剣を与える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Téit in gilla cosin dún ria n-aidchi.",
+        "meaning": {
+          "ja": "少年は夜になる前に砦へと行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "At·chí in ben in muir mór ón tsléib.",
+        "meaning": {
+          "ja": "女は山から大きな海を見る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ní·fetar cia tír asa·tánac, a chomaltai.",
+        "meaning": {
+          "ja": "乳兄弟よ、あなたがどの国から来たのか私は知らない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bói rí amrae for Érinn i n-aimsir chéin.",
+        "meaning": {
+          "ja": "遠い昔、アイルランドに優れた王がいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Suidid in file isin taig ocus canaid dúain.",
+        "meaning": {
+          "ja": "詩人は家の中に座り、賛歌を詠じる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bendacht Dé fort, a chara dil, i cach conair.",
+        "meaning": {
+          "ja": "親愛なる友よ、あらゆる道において神の祝福があなたの上にありますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-prussian",
+    "name": {
+      "ja": "古プロイセン語"
+    },
+    "rank": 2538,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "baltic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Kayle rekyse! Thoneaw labonache thewelyse.",
+        "meaning": {
+          "ja": "健やかであれ、旦那様！あなたは良いお方ではないですね。（バーゼル・エピグラム）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaīls poskūls, mīls brāti!",
+        "meaning": {
+          "ja": "ご機嫌いかが、親愛なる兄弟よ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tāwa nūson, kas tu assei en dangon, swintints wīrst twais emmens.",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が聖とされますように。（古プロイセン語教理問答）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nūson deininan geitin dais nūmans schindeinan.",
+        "meaning": {
+          "ja": "我らの日々のパンを今日も我らに与えたまえ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "As druwē en Deiwan tāwan wissemūsingin.",
+        "meaning": {
+          "ja": "私は全能の父なる神を信じる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saule dāst swāigstan no semmien.",
+        "meaning": {
+          "ja": "太陽は大地に光を与える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Perēis twais rīks, twais quāits audāsin.",
+        "meaning": {
+          "ja": "御国が来ますように、御心が成りますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wīrs bhe genna ēit prei median.",
+        "meaning": {
+          "ja": "男と女が森へ向かって行く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mūti dāst nūmans geitin bhe saltan wundan.",
+        "meaning": {
+          "ja": "母は我々にパンと冷たい水を与える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stai malnīkai kirdī billīsnan stessei tāwas.",
+        "meaning": {
+          "ja": "子どもたちは父の言葉を聞く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Schindeinan ast labba deina bhe ni ast aglo.",
+        "meaning": {
+          "ja": "今日はよい日であり、雨は降っていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mes madlimai Deiwan prei labban deinan.",
+        "meaning": {
+          "ja": "我々はよい一日を神に祈る。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "vedic-sanskrit",
+    "name": {
+      "ja": "ヴェーダ語"
+    },
+    "rank": 2539,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "indo-aryan",
+      "fusional",
+      "sov",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्।",
+        "meaning": {
+          "ja": "私は祭祀の司祭、神なる祭官アグニを讃える。（『リグ・ヴェーダ』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि।",
+        "meaning": {
+          "ja": "我らは太陽神サヴィトリの尊き輝きを瞑想する。（ガーヤトリー・マントラ）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "इन्द्रस्य नु वीर्याणि प्र वोचं यानि चकार प्रथमानि वज्री।",
+        "meaning": {
+          "ja": "金剛杵を持つインドラが初めになした武勲を、今こそ私は語ろう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्।",
+        "meaning": {
+          "ja": "そのとき非有もなく有もなく、空界もその彼方の天もなかった。（『創造の讃歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः।",
+        "meaning": {
+          "ja": "あらゆる方角から、我らのもとへ吉兆の思いが訪れますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "एकं सद्विप्रा बहुधा वदन्ति।",
+        "meaning": {
+          "ja": "真実在は一つであるが、賢者たちはそれをさまざまに呼ぶ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।",
+        "meaning": {
+          "ja": "原人プルシャは千の頭、千の目、千の足を持つ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "उषा उच्छन्ती समिधाने अग्नौ ज्योतिः कृणोति भुवनाय विश्वस्मै।",
+        "meaning": {
+          "ja": "アグニが燃え上がるとき、明けゆく暁の女神ウシャスは全世界に光をもたらす。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "अपाम सोमममृता अभूमागन्म ज्योतिरविदाम देवान्।",
+        "meaning": {
+          "ja": "我らはソーマを飲み、不死となり、光に到達し、神々を見出した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "सत्येनोत्तभिता भूमिः सूर्येणोत्तभिता द्यौः।",
+        "meaning": {
+          "ja": "大地は真実によって支えられ、天は太陽によって支えられている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "मधु वाता ऋतायते मधु क्षरन्ति सिन्धवः।",
+        "meaning": {
+          "ja": "宇宙の理（リタ）に従う者のために、風は蜜を運び、川は蜜を注ぐ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्।",
+        "meaning": {
+          "ja": "共に歩み、共に語り、あなた方の心が一つに理解し合いますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "pali",
+    "name": {
+      "ja": "パーリ語"
+    },
+    "rank": 2540,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "indo-aryan",
+      "fusional",
+      "sov",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Sabbe sattā bhavantu sukhitattā.",
+        "meaning": {
+          "ja": "生きとし生けるものが幸せでありますように。（『慈経』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Manopubbaṅgamā dhammā, manoseṭṭhā manomayā.",
+        "meaning": {
+          "ja": "すべての現象は心を先とし、心を主とし、心から作られる。（『法句経』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na hi verena verāni sammantīdha kudācanaṃ.",
+        "meaning": {
+          "ja": "実にこの世において、怨みは怨みによって静まることは決してない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Appamādo amatapadaṃ, pamādo maccuno padaṃ.",
+        "meaning": {
+          "ja": "怠らないことは不死への道であり、怠ることは死への道である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati.",
+        "meaning": {
+          "ja": "このように私は聞いた。あるとき世尊は舎衛城に滞在しておられた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Attā hi attano nātho, ko hi nātho paro siyā?",
+        "meaning": {
+          "ja": "実に自己こそが自己の主である。他に誰が主となりえようか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sabbe saṅkhārā aniccā ti, yadā paññāya passati.",
+        "meaning": {
+          "ja": "すべての作られたものは無常であると、智慧をもって見るとき。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buddhaṃ saraṇaṃ gacchāmi, dhammaṃ saraṇaṃ gacchāmi.",
+        "meaning": {
+          "ja": "私は仏に帰依し、法に帰依いたします。（三帰依）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nibbānaṃ paramaṃ sukhaṃ.",
+        "meaning": {
+          "ja": "涅槃は最高の安楽である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yo dhammaṃ passati so maṃ passati.",
+        "meaning": {
+          "ja": "法を見る者は私を見るのである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sabbadānaṃ dhammadānaṃ jināti.",
+        "meaning": {
+          "ja": "法の施しはあらゆる施しに勝る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pabhāte sūriyo uggacchati, andhakāro antaradhāyati.",
+        "meaning": {
+          "ja": "夜明けに太陽が昇り、闇は消え去る。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "avestan",
+    "name": {
+      "ja": "アヴェスター語"
+    },
+    "rank": 2541,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "iranian",
+      "fusional",
+      "sov",
+      "free-order",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "ašəm vohū vahištəm astī, uštā astī uštā ahmāi.",
+        "meaning": {
+          "ja": "真理（アシャ）は最善の善であり、至福である。至福は彼にあれ。（アシェム・ヴォフー）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ahurəm mazdąm ašavanəm ašahe ratūm yazamaide.",
+        "meaning": {
+          "ja": "我らは真理の主たる義しきアフラ・マズダーを礼拝する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "humata hūxta hvaršta.",
+        "meaning": {
+          "ja": "善思・善語・善行。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "tat θwā pərəsā ərəš mōi vaocā ahurā.",
+        "meaning": {
+          "ja": "アフラよ、私はこのことをあなたに問います、私に正しく答えてください。（『ガーサー』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "huuarə xšaētəm aməšəm raēm auruuat-aspəm yazamaide.",
+        "meaning": {
+          "ja": "我らは不死にして輝き、駿馬を持つ太陽を礼拝する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "at tā vaxšyā išəntō yā mazdāθā.",
+        "meaning": {
+          "ja": "今こそ私は、聞き願う者たちに心に留めるべき事柄を語ろう。（ヤスナ30.1）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "yāiš ā aŋhuš pouruyō bauuat.",
+        "meaning": {
+          "ja": "これらによって最初の世が生じた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "fravarāne mazdayasnō zaraθuštriš vīdaēvō ahura-tkaēšō.",
+        "meaning": {
+          "ja": "私はゾロアスターに従い、悪神を退け、アフラの教えを奉ずるマズダー教徒であると告白する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ātrəm ahurahe mazdå puθrəm yazamaide.",
+        "meaning": {
+          "ja": "我らはアフラ・マズダーの御子なる聖火（アータル）を礼拝する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "vohū manō ašā hacimnəm.",
+        "meaning": {
+          "ja": "真理（アシャ）に伴う善き思考（ウォフ・マナフ）。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "spəntəm ārmaitīm vaŋuhīm yazamaide.",
+        "meaning": {
+          "ja": "我らは善き聖なる献身（スプンタ・アールマティ）を礼拝する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ašaonąm vaŋuhīš sūrā spəntā fravašayō yazamaide.",
+        "meaning": {
+          "ja": "我らは義しき者たちの善く強く聖なる守護霊（フラワシ）を礼拝する。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-persian",
+    "name": {
+      "ja": "古代ペルシア語"
+    },
+    "rank": 2542,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "iranian",
+      "fusional",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "adam Dārayavauš xšāyaθiya vazraka xšāyaθiya xšāyaθiyānām.",
+        "meaning": {
+          "ja": "我はダレイオス、大王、諸王の王である。（ベヒストゥン碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "baga vazraka Auramazdā, hya imām būmim adā, hya avam asmānam adā.",
+        "meaning": {
+          "ja": "アフラ・マズダーは偉大な神、この大地を創り、かの天を創りたまうた方である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "θātiy Dārayavauš xšāyaθiya: vašnā Auramazdāhā adam xšāyaθiya amiy.",
+        "meaning": {
+          "ja": "ダレイオス王はかく語る：アフラ・マズダーの御心により、我は王である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "hya martiyam adā, hya šiyātim adā martiyahyā.",
+        "meaning": {
+          "ja": "人間を創り、人間のために幸福を創りたまうた方。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "manā pitā Vištāspa, Vištāspahyā pitā Aršāma.",
+        "meaning": {
+          "ja": "我が父はウィシュタースパ、ウィシュタースパの父はアルシャーマである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "imā dahyāva tyā manā patiyāiša vašnā Auramazdāhā.",
+        "meaning": {
+          "ja": "これらがアフラ・マズダーの御心により我に服属した諸国である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mām Auramazdā pātuv utāmai viθam utā imām dahyāum.",
+        "meaning": {
+          "ja": "アフラ・マズダーが我と我が王家、そしてこの国を守りたまえ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ima tačaram Dārayavauš xšāyaθiya akunauš.",
+        "meaning": {
+          "ja": "この宮殿をダレイオス王が建造した。（ペルセポリス碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "adam Xšayāršā xšāyaθiya vazraka, Dārayavahauš xšāyaθiyahyā puça.",
+        "meaning": {
+          "ja": "我はクセルクセス大王、ダレイオス王の息子である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "martiya hya draujana ahatiy, avam ufraštam parsā.",
+        "meaning": {
+          "ja": "偽りを語る者があれば、その者を厳しく罰せよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "naiy adam draujana āham, naiy zūrakara āham.",
+        "meaning": {
+          "ja": "我は偽り人ではなく、不正を行う者でもなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Auramazdāmai upastām abara utā aniyāha bagāha tyaiy hantiy.",
+        "meaning": {
+          "ja": "アフラ・マズダーおよび存在する他の神々が我に助けをもたらした。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "middle-persian",
+    "name": {
+      "ja": "パフラヴィー語（中期ペルシア語）"
+    },
+    "rank": 2543,
+    "tags": ["natlang", "classical", "ie", "iranian", "analytic", "sov", "ergative", "nominative"],
+    "samples": [
+      {
+        "text": "pad nām ī yazdān.",
+        "meaning": {
+          "ja": "神々の御名において。（パフラヴィー語文献の冒頭定型句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ohrmazd xwadāy ī hamāg dāmān ast.",
+        "meaning": {
+          "ja": "オフルマズドはすべての被造物の主である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "man ān nāmag pad dast ī xwēš nibišt.",
+        "meaning": {
+          "ja": "私はその書物を自らの手で書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Šābuhr šāhān šāh ī Ērān ud Anērān.",
+        "meaning": {
+          "ja": "イランおよび非イランの諸王の王シャープール。（サーサーン朝碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "xrad weh az hamāg xwāstag ī gētīg.",
+        "meaning": {
+          "ja": "知恵はこの世のあらゆる財宝よりも優れている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ka xwaršēd bar āyēd, tārīgīh abāz šawēd.",
+        "meaning": {
+          "ja": "太陽が昇るとき、闇は退き去る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "pad rāstīh ud dādwarīh šahr abādān bawēd.",
+        "meaning": {
+          "ja": "真実と公正によって国は栄える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mard ī dānāg saxwan ī rāst gōwēd.",
+        "meaning": {
+          "ja": "賢い人は真実の言葉を語る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "pēš az har tis pahrēz az drōg kun.",
+        "meaning": {
+          "ja": "何よりもまず偽りを避けよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ōy pad dēn ī mazdēsnān ōstīgān būd.",
+        "meaning": {
+          "ja": "彼はマズダー教の信仰において堅固であった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "bārān az āsmān wārēd ud zamīg sabz bawēd.",
+        "meaning": {
+          "ja": "天から雨が降り、大地は緑になる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "drōd ud rāmišn abar tō bād, brād ī man.",
+        "meaning": {
+          "ja": "わが兄弟よ、あなたの上に平安と喜びがありますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sogdian",
+    "name": {
+      "ja": "ソグド語"
+    },
+    "rank": 2544,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "iranian",
+      "fusional",
+      "sov",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "βγy",
+        "meaning": {
+          "ja": "神、主君"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mrtʾy",
+        "meaning": {
+          "ja": "人、人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sʾrtpʾw",
+        "meaning": {
+          "ja": "隊商長（キャラバンの長、薩宝）"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "γrβʾkyʾ",
+        "meaning": {
+          "ja": "知恵、知識"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʾt βγy xwtʾw nmʾčw",
+        "meaning": {
+          "ja": "主君へ敬礼を（ソグド古書簡の定型挨拶）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "smʾrkndč xwtʾw δywʾštyč",
+        "meaning": {
+          "ja": "サマルカンドの支配者デーワースティーチ（ムグ文書）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʾxw βγy xwtʾw δrwʾk ʾskwʾt",
+        "meaning": {
+          "ja": "主君が健やかでおられますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʾty zʾy ʾty ʾsmʾn",
+        "meaning": {
+          "ja": "大地と天"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "xwr βγy ʾty mʾx βγy",
+        "meaning": {
+          "ja": "太陽神と月神"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ʾpw rʾδh ny šwʾt",
+        "meaning": {
+          "ja": "道なくして彼は進まない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "pwty βγy δrm",
+        "meaning": {
+          "ja": "仏陀の教え（ダルマ）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "nʾmk npʾyštw δʾrm",
+        "meaning": {
+          "ja": "私は手紙を書き終えた。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tocharian-a",
+    "name": {
+      "ja": "トカラ語A"
+    },
+    "rank": 2545,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "tocharian",
+      "agglutinative",
+      "fusional",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "käṣṣi",
+        "meaning": {
+          "ja": "師、教師"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ñkät",
+        "meaning": {
+          "ja": "神"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pācar",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mācar",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pracar",
+        "meaning": {
+          "ja": "兄弟"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wär",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "por",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pättāñkät käṣṣi",
+        "meaning": {
+          "ja": "仏陀なる師"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "kāsu märkampal",
+        "meaning": {
+          "ja": "善き法（ダルマ）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "wäl riyam ṣäṣ",
+        "meaning": {
+          "ja": "王は都にいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "se märkampal klyoṣäṣ",
+        "meaning": {
+          "ja": "息子は教え（法）を聞く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "pācar seyac kāsu weñā",
+        "meaning": {
+          "ja": "父は息子に善く語った。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tocharian-b",
+    "name": {
+      "ja": "トカラ語B"
+    },
+    "rank": 2546,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "tocharian",
+      "agglutinative",
+      "fusional",
+      "sov",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "ñakte",
+        "meaning": {
+          "ja": "神"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pācer",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mācer",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "procer",
+        "meaning": {
+          "ja": "兄弟"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "śaumo",
+        "meaning": {
+          "ja": "人、人間"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puwar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pūdñäkte",
+        "meaning": {
+          "ja": "仏陀"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kartse pelaikne",
+        "meaning": {
+          "ja": "善き法（ダルマ）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "walo rīne ṣai",
+        "meaning": {
+          "ja": "王は都にいた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ñäś pelaikne klyauṣau",
+        "meaning": {
+          "ja": "私は教え（法）を聞く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "tu yakne po śaiṣṣene",
+        "meaning": {
+          "ja": "このように全世界において"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "mā ñi cisa noṣ śomo ñem wnolme lāre tāka",
+        "meaning": {
+          "ja": "これまであなたより私に愛しい者はいなかった。（クチャの恋歌）"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-armenian",
+    "name": {
+      "ja": "古典アルメニア語（グラバル）"
+    },
+    "rank": 2547,
+    "tags": [
+      "natlang",
+      "classical",
+      "ie",
+      "armenian",
+      "fusional",
+      "svo",
+      "vso",
+      "free-order",
+      "nominative",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Ի սկզբանէ էր Բանն, և Բանն էր առ Աստուած։",
+        "meaning": {
+          "ja": "初めに言葉があった。そして言葉は神と共にあった。（ヨハネ福音書）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ճանաչել զիմաստութիւն և զխրատ, իմանալ զբանս հանճարոյ։",
+        "meaning": {
+          "ja": "知恵と訓戒を知り、悟りの言葉を弁えるため。（アルメニア文字最初の聖句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Հայր մեր որ յերկինս ես, սուրբ եղիցի անուն քո։",
+        "meaning": {
+          "ja": "天におられる我らの父よ、御名が聖とされますように。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Խաղաղութիւն ընդ ձեզ, եղբարք իմ։",
+        "meaning": {
+          "ja": "わが兄弟たちよ、あなた方に平安あれ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Եւ եղև յաւուրս այնոսիկ զի ել հրաման ի թագաւորէն։",
+        "meaning": {
+          "ja": "そしてそのころ、王から勅令が発せられた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ոչ միայն հացիւ կեցցէ մարդ, այլ ամենայն բանիւ Աստուծոյ։",
+        "meaning": {
+          "ja": "人はパンのみで生きるのではなく、神のすべての言葉によって生きる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Արեգակն ծագէ ի վերայ չարաց և բարեաց։",
+        "meaning": {
+          "ja": "太陽は悪しき者にも善き者にも昇る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Մահ ոչ իմացեալ՝ մահ է, մահ իմացեալ՝ անմահութիւն է։",
+        "meaning": {
+          "ja": "悟らざる死は死であり、悟られた死は不死である。（イェギシェの名言）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ուր երթաս, բարեկամ իմ, յայսմ առաւօտու։",
+        "meaning": {
+          "ja": "わが友よ、この朝あなたはどこへ行くのか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Եւ առաքեաց թագաւորն պատգամաւորս առ աշխարհն հեռաւոր։",
+        "meaning": {
+          "ja": "そして王は遠い国へ使者たちを遣わした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Գրեաց վարդապետն գիրս իմաստութեան ի մագաղաթի։",
+        "meaning": {
+          "ja": "師は羊皮紙に知恵の書物を記した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Օրհնեալ եղիցի տուն քո և զաւակ քո յաւիտեան։",
+        "meaning": {
+          "ja": "あなたの家とあなたの子孫が永遠に祝福されますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-japanese",
+    "name": {
+      "ja": "上代日本語"
+    },
+    "rank": 2548,
+    "tags": [
+      "natlang",
+      "classical",
+      "japonic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "topic-prominent",
+      "syllabary",
+      "logographic"
+    ],
+    "samples": [
+      {
+        "text": "あをによし奈良の都は咲く花のにほふがごとく今盛りなり",
+        "meaning": {
+          "ja": "奈良の都は、咲く花が美しく色づき薫るように、いま全盛である。（万葉集・小野老）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "東の野に炎の立つ見えてかへりみすれば月傾きぬ",
+        "meaning": {
+          "ja": "東の野に明け方の光が立ち昇るのが見えて、振り返ると月が西に傾いている。（柿本人麻呂）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "しろたへの衣干したり天の香具山",
+        "meaning": {
+          "ja": "まっ白な衣が干してあるよ、天の香具山に。（持統天皇）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "いざ子ども早く日本へ大伴の御津の浜松待ち恋ひぬらむ",
+        "meaning": {
+          "ja": "さあ仲間たちよ、早く大和へ帰ろう。大伴の御津の浜松が待ち恋い慕っているだろう。（山上憶良）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "銀も金も玉も何せむにまされる宝子にしかめやも",
+        "meaning": {
+          "ja": "銀も金も宝石も何になろうか、どんな優れた宝も子どもに及ぶだろうか、いや及ばない。（山上憶良）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "熟田津に船乗りせむと月待てば潮もかなひぬ今は漕ぎ出でな",
+        "meaning": {
+          "ja": "熟田津で船出をしようと月を待っていると、潮もほどよくなった。さあ今こそ漕ぎ出そう。（額田王）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "田子の浦ゆうち出でて見れば真白にそ富士の高嶺に雪は降りける",
+        "meaning": {
+          "ja": "田子の浦を通って広い所へ出て見ると、まっ白に富士の高嶺に雪が降っているのだなあ。（山部赤人）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "君待つとわが恋ひをればわが屋戸のすだれ動かし秋の風吹く",
+        "meaning": {
+          "ja": "あなたを待って恋い焦がれていると、わが家のすだれを動かして秋の風が吹く。（額田王）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "瓜食めば子ども思ほゆ栗食めばまして偲はゆ",
+        "meaning": {
+          "ja": "瓜を食べると子どもたちのことが自然と心に浮かび、栗を食べるとさらに懐かしく思われる。（山上憶良）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "八雲立つ出雲八重垣妻籠みに八重垣作るその八重垣を",
+        "meaning": {
+          "ja": "幾重にも雲が湧き立つ出雲の八重垣よ、妻を籠らせるために幾重もの垣を作る、その八重垣よ。（古事記）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "春の苑紅にほふ桃の花下照る道に出で立つ少女",
+        "meaning": {
+          "ja": "春の庭園に紅色に美しく映える桃の花、その下まで明るく照らす道に佇む乙女よ。（大伴家持）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "現つ御神と大八洲国知ろしめす天皇が詔らまと宣る",
+        "meaning": {
+          "ja": "現人神として大八洲国を統治される天皇のお言葉としてお告げになる。（続日本紀・宣命）"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "middle-korean",
+    "name": {
+      "ja": "中期朝鮮語"
+    },
+    "rank": 2549,
+    "tags": [
+      "natlang",
+      "classical",
+      "koreanic",
+      "cjk",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "tonal",
+      "topic-prominent"
+    ],
+    "samples": [
+      {
+        "text": "나랏말ᄊᆞ미 듕귁에 달아 문자와로 서르 사ᄆᆞᆺ디 아니ᄒᆞᆯᄊᆡ",
+        "meaning": {
+          "ja": "国の言葉が中国と異なり、漢字とは互いに通じないので（『訓民正音諺解』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "불휘 기픈 남ᄀᆞᆫ ᄇᆞᄅᆞ매 아니 뮐ᄊᆡ 곶 됴코 여름 하ᄂᆞ니",
+        "meaning": {
+          "ja": "根の深い木は風に揺るがないので、花がよく咲き実が多くなる。（『龍飛御天歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᄉᆡ미 기픈 므른 ᄀᆞᄆᆞ래 아니 그츨ᄊᆡ 내히 이러 바ᄅᆞ래 가ᄂᆞ니",
+        "meaning": {
+          "ja": "泉の深い水は干ばつにも涸れないので、川となって海へ流れていく。（『龍飛御天歌』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "내 이ᄅᆞᆯ 위ᄒᆞ야 어엿비 너겨 새로 스믈여듧 자ᄅᆞᆯ ᄆᆡᆼᄀᆞ노니",
+        "meaning": {
+          "ja": "私はこれを哀れに思い、新たに二十八文字を作ったので（『訓民正音諺解』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "사ᄅᆞᆷ마다 ᄒᆡᅇᅧ 수ᄫᅵ 니겨 날로 ᄡᅮ메 편안킈 ᄒᆞ고져 ᄒᆞᆯ ᄯᆞᄅᆞ미니라",
+        "meaning": {
+          "ja": "人ごとに容易く学んで日々の使用に便ならしめようとするのみである。（『訓民正音諺解』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᄒᆞᄂᆞᆯ히 ᄆᆞᆯᄀᆞ며 ᄇᆞᄅᆞ미 서늘ᄒᆞ니 ᄀᆞᅀᆞᆯ히 깁도다",
+        "meaning": {
+          "ja": "空が澄み渡り風が涼しいので、秋が深まっているのだなあ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᄆᆞᆯᄀᆞᆫ 므리 뫼ᄒᆞᆯ 둘어 흐르ᄂᆞ다",
+        "meaning": {
+          "ja": "澄んだ水が山を巡って流れている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "나ᄅᆞᆯ 돕ᄂᆞᆫ 버디 먼 ᄯᅡᄒᆡ셔 오ᄂᆞ다",
+        "meaning": {
+          "ja": "私を助ける友が遠い地からやって来る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "아바님ᄭᅴ셔 아ᄃᆞᆯᄃᆞ려 어진 마ᄅᆞᆯ 니ᄅᆞ시니라",
+        "meaning": {
+          "ja": "父上が息子に善き言葉をお語りになった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "봄비 ᄂᆞ리니 ᄯᅳᆯ헤 플과 고지 다 픠ᄂᆞ다",
+        "meaning": {
+          "ja": "春雨が降るので、庭に草と花がみな咲いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "어린 ᄇᆡᆨ셩이 니르고져 ᄒᆞᆯ 배 이셔도 ᄆᆞᄎᆞᆷ내 제 ᄠᅳ들 시러 펴디 몯ᄒᆞᆯ 노미 하니라",
+        "meaning": {
+          "ja": "愚かな民が言いたいことがあっても、ついには自分の思いを述べきれない者が多い。（『訓民正音諺解』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ᄃᆞ리 ᄇᆞᆰᄀᆞ니 밤길히 낮ᄀᆞᆺ도다",
+        "meaning": {
+          "ja": "月が明るいので、夜道が昼のようである。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-turkic",
+    "name": {
+      "ja": "古テュルク語"
+    },
+    "rank": 2550,
+    "tags": [
+      "natlang",
+      "classical",
+      "turkic",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Üze kök teŋri asra yaɣïz yer qïlïntuqda ekin ara kisi oɣlï qïlïnmïš.",
+        "meaning": {
+          "ja": "上に蒼き天、下に褐色の大地が造られたとき、その間に人の子が造られた。（キュル・テギン碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Teŋri teg teŋride bolmïš türk bilge qaɣan bu ödke olurtum.",
+        "meaning": {
+          "ja": "天のごとく天より生まれしテュルクのビルゲ・カガンたる我はこの時に即位した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sabïmïn tüketi ešidgil, ulayu ini yigünim, oɣlanïm.",
+        "meaning": {
+          "ja": "わが言葉を最後まで聞け、弟たち、甥たち、わが息子たちよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Türk bodun, ilin törün kim artatï udačï erti?",
+        "meaning": {
+          "ja": "テュルクの民よ、お前の国と法を誰が滅ぼすことができようか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kün toɣsuqda bökli čölüg ilke tegi süledim.",
+        "meaning": {
+          "ja": "日の出づる方では高句麗の平原の国に至るまで出征した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Čïɣañ bodunïɣ bay qïltïm, az bodunïɣ üküš qïltïm.",
+        "meaning": {
+          "ja": "貧しい民を豊かにし、少ない民を多くした。（ビルゲ・カガン碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tün udïmadïm, küntüz olurmadïm, qïzïl qanïm töküti.",
+        "meaning": {
+          "ja": "夜は眠らず、昼は座らず、赤い血を流しながら。（トニュクク碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ötüken yïšda yeg idi yoq ermiš.",
+        "meaning": {
+          "ja": "オテュケン山林より良い場所は決してないそうだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yuyqa erikli topulɣalï učuz ermiš, yinčge erikli üzgeli učuz.",
+        "meaning": {
+          "ja": "薄いものは突き破りやすく、細いものは引きちぎりやすい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kül tigin yiti yašda qaŋïm qaɣan uča bardï.",
+        "meaning": {
+          "ja": "キュル・テギンが七歳のとき、わが父カガンは崩御した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Teŋri yarlïqaduq üčün, özüm qutum bar üčün qaɣan olurtum.",
+        "meaning": {
+          "ja": "天の御心により、我に天命があるゆえに、我はカガンとして即位した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bu bitigig bitigme atïsï Yollïɣ tigin.",
+        "meaning": {
+          "ja": "この碑文を記した者はその甥ヨルルグ・テギンである。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "chagatai",
+    "name": {
+      "ja": "チャガタイ語"
+    },
+    "rank": 2551,
+    "tags": [
+      "natlang",
+      "classical",
+      "turkic",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Sözümni tiŋlaŋlar, ey azīz dostlar.",
+        "meaning": {
+          "ja": "親愛なる友らよ、私の言葉を聞きなさい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tilge ixtiyār yoq, elge iʿtibār yoq.",
+        "meaning": {
+          "ja": "言葉に慎みがなければ、人々の信頼もない。（アリシェール・ナヴォイー）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Färġānä vilāyatï bešinči iqlīmdindür.",
+        "meaning": {
+          "ja": "フェルガナ地方は第五気候帯に属する。（『バーブル・ナーマ』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Köŋlüm bahār gülidek ačïldï.",
+        "meaning": {
+          "ja": "私の心は春の薔薇のように開いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pādšāh ädālat bilä mämläkätni ābād qïlur.",
+        "meaning": {
+          "ja": "王は公正さをもって国を繁栄させる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ilm ürgänmäk här kišigä farz turur.",
+        "meaning": {
+          "ja": "知識を学ぶことはすべての人にとって義務である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bu kitābnï türkiy tili bilä yāzdïm.",
+        "meaning": {
+          "ja": "私はこの書物をテュルク語（チャガタイ語）で書いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Säfärdä yaxšï hämrāh jāndïn azīzräk turur.",
+        "meaning": {
+          "ja": "旅における良き道連れは命よりも尊い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Taŋ atïb quyaš taġ üstidin čïqtï.",
+        "meaning": {
+          "ja": "夜が明け、太陽が山の上から昇った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sämärqänd šähri jahānda misli yoq gözel erür.",
+        "meaning": {
+          "ja": "サマルカンドの都は世界中に類を見ないほど美しい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dōstluq qädrini āqïl kiši bilür.",
+        "meaning": {
+          "ja": "友情の尊さを賢明な人は知っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Xudāyā, bu elgä tinčliq vä bäräkät bergil.",
+        "meaning": {
+          "ja": "神よ、この民に平安と祝福を与えたまえ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-mongolian",
+    "name": {
+      "ja": "古典モンゴル語"
+    },
+    "rank": 2552,
+    "tags": [
+      "natlang",
+      "classical",
+      "mongolic",
+      "agglutinative",
+      "sov",
+      "nominative",
+      "vowel-harmony",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Tenggeri-yin ǰayaɣan-iyar törögsen Činggis qaɣan.",
+        "meaning": {
+          "ja": "天の命により生まれたチンギス・ハーン。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mönke tenggeri-yin küčün-dür qaɣan-u suu-dur.",
+        "meaning": {
+          "ja": "永遠なる蒼天の力により、ハーンの威光により。（モンゴル帝国勅書の冒頭句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Erten-ü merged-ün surɣal-i sayitur sonosuɣtun.",
+        "meaning": {
+          "ja": "いにしえの賢者たちの教えをよく聞きなさい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Örlüge-yin naran öndür aɣula-yin deger-e-eče mandumui.",
+        "meaning": {
+          "ja": "朝の太陽が高い山の上から昇る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bi ene bičig-i qola oron-ača ilgebe.",
+        "meaning": {
+          "ja": "私はこの手紙を遠い国から送った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sayin nökör bolbasu ǰobalang-un čaɣ-tur tanigdamui.",
+        "meaning": {
+          "ja": "良き友というものは苦難の時にこそ知れるものである。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Namur-un salkin-dur modun-u sira nabči unamui.",
+        "meaning": {
+          "ja": "秋の風に木の黄色い葉が落ちる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qan kümün ulus irgen-iyen engke amuɣulang-iyar tedkümüi.",
+        "meaning": {
+          "ja": "王たる者は自らの民を平和と安寧のうちに養う。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mori unuǰu örgen tal-a-bar ayalan odba.",
+        "meaning": {
+          "ja": "馬に乗って広大な草原を旅して行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nom bičig üǰekü inu oyun-i geyigülümüi.",
+        "meaning": {
+          "ja": "書物を読むことは知性を明るく照らす。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Qura boruɣan orobasu ɣaǰar delekei köke bolumui.",
+        "meaning": {
+          "ja": "雨が降れば大地は緑になる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ta bügüde-dür ölǰei qutuɣ orositugai.",
+        "meaning": {
+          "ja": "あなた方すべてに吉祥と幸福が宿りますように。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-tibetan",
+    "name": {
+      "ja": "古典チベット語"
+    },
+    "rank": 2553,
+    "tags": [
+      "natlang",
+      "classical",
+      "sino-tibetan",
+      "tibeto-burman",
+      "agglutinative",
+      "sov",
+      "ergative",
+      "abugida"
+    ],
+    "samples": [
+      {
+        "text": "འདི་སྐད་བདག་གིས་ཐོས་པ་དུས་གཅིག་ན།",
+        "meaning": {
+          "ja": "このように私はある時聞いた。（仏典の冒頭定型句）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "སེམས་ཅན་ཐམས་ཅད་བདེ་བ་དང་བདེ་བའི་རྒྱུ་དང་ལྡན་པར་གྱུར་ཅིག",
+        "meaning": {
+          "ja": "すべての生きとし生けるものが幸福と幸福の因に恵まれますように。（四無量心）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "བླ་མ་དང་དཀོན་མཆོག་གསུམ་ལ་ཕྱག་འཚལ་ལོ།",
+        "meaning": {
+          "ja": "師と三宝に礼拝したてまつる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "རིག་པ་ནང་པར་འཆི་ཡང་བསླབ།",
+        "meaning": {
+          "ja": "たとえ明日死ぬとしても、学問を学ぶべし。（サキャ・パンディタ『格言宝蔵』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "མཁས་པ་ཡོན་ཏན་མཛོད་འཛིན་པ། དེ་དག་ལེགས་བཤད་རིན་ཆེན་སྡུད།",
+        "meaning": {
+          "ja": "徳の宝庫を保つ賢者たちは、善き教えの宝を集める。（『格言宝蔵』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཆོས་ཐམས་ཅད་སྟོང་པ་ཉིད་དོ།",
+        "meaning": {
+          "ja": "すべての存在（法）は空性である。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "རྒྱལ་པོས་ཆོས་བཞིན་དུ་རྒྱལ་སྲིད་བསྐྱངས་སོ།",
+        "meaning": {
+          "ja": "王は法に従って国政を守り治めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "དགེ་སློང་རྣམས་དགོན་པར་བཞུགས་ནས་མདོ་སྡེ་བཀླགས་སོ།",
+        "meaning": {
+          "ja": "比丘たちは僧院に滞在し、経典を読誦した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཤར་ཕྱོགས་ཀྱི་རི་བོ་ནས་ཉི་མ་ཤར་བར་གྱུར་ཏོ།",
+        "meaning": {
+          "ja": "東の方の大きな山から太陽が昇った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་། དགེ་བ་ཕུན་སུམ་ཚོགས་པར་སྤྱད།",
+        "meaning": {
+          "ja": "いかなる悪もなさず、あらゆる善を奉行せよ。（七仏通戒偈）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ཆུ་བོ་ཆེན་པོ་ཐམས་ཅད་རྒྱ་མཚོར་འབབ་བོ།",
+        "meaning": {
+          "ja": "すべての大河は大海へと流れ込む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "སློབ་མས་བླ་མའི་གསུང་རབ་གུས་པས་མཉན་ཏོ།",
+        "meaning": {
+          "ja": "弟子は師の聖典の教えを敬意をもって拝聴した。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "old-javanese",
+    "name": {
+      "ja": "古ジャワ語（カウィ語）"
+    },
+    "rank": 2554,
+    "tags": [
+      "natlang",
+      "classical",
+      "austronesian",
+      "malayo-polynesian",
+      "agglutinative",
+      "vso",
+      "austronesian-align"
+    ],
+    "samples": [
+      {
+        "text": "Bhinneka tunggal ika, tan hana dharma maṅrwa.",
+        "meaning": {
+          "ja": "異なっていても一つである、真理に二つはない。（『スタソマ物語』）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hana sira ratu dibya rĕṅön, praśāsta riṅ rāt.",
+        "meaning": {
+          "ja": "名声高き優れた王がおられた、世に広く聞こえ渡る。（『カカウィン・ラーマーヤナ』冒頭）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Saṅ hyaṅ āditya umijil saṅkeṅ pūrwadeśa.",
+        "meaning": {
+          "ja": "聖なる太陽が東の方角から昇り現れる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Datĕṅ ta saṅ rṣi riṅ kaḍatwanira śrī mahārāja.",
+        "meaning": {
+          "ja": "すると聖仙は大王の宮殿に到着した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Atyanta tuṣṭa manah saṅ nātha rumĕṅö wuwus saṅ paṇḍita.",
+        "meaning": {
+          "ja": "賢者の言葉を聞いて、王の心はたいそう喜んだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ikang wwaṅ sādhubuddhi satata gumaway ikang hayu.",
+        "meaning": {
+          "ja": "善き心を持つ人は常に善い行いをなす。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Riṅ rātri sumĕnö saṅ hyaṅ śaśāṅka riṅ ākāśa.",
+        "meaning": {
+          "ja": "夜には聖なる月が空に明るく輝く。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Udan adrĕs tumibā riṅ pṛthiwī maweh tṛpti riṅ sarwajanma.",
+        "meaning": {
+          "ja": "激しい雨が大地に降り注ぎ、すべての生き物に潤いを与える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mājar ta saṅ guru riṅ śiṣyanira makabehan.",
+        "meaning": {
+          "ja": "すると師はすべての弟子たちに教えを説いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lumaṅkwa ta sira mara riṅ wanāśrama riṅ himawān.",
+        "meaning": {
+          "ja": "すると彼はヒマラヤの森の庵へ向かって歩を進めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Swasti śakawarṣātīta, śrī mahārāja tumurun riṅ sabhā.",
+        "meaning": {
+          "ja": "吉祥あれ、シャカ暦の年、大王は評定の場に臨まれた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sĕmbah niṅ anātha tiṅhalana de tri-loka-śaraṇa.",
+        "meaning": {
+          "ja": "三界の依り所たる神よ、寄る辺なき者の礼拝をみそなわしたまえ。（『アルジュナウィワーハ』）"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "classical-maya",
+    "name": {
+      "ja": "古典マヤ語"
+    },
+    "rank": 2555,
+    "tags": ["natlang", "classical", "mayan", "agglutinative", "vso", "ergative", "polypersonal"],
+    "samples": [
+      {
+        "text": "K'uhul ajaw",
+        "meaning": {
+          "ja": "神聖なる王（古典期マヤ王朝の称号）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "U-tz'ib'-aj u-yuk'ib' ta kakaw",
+        "meaning": {
+          "ja": "カカオのための彼の飲器に書き記された。（彩色土器の定型銘文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chum-laj ti ajaw-lel",
+        "meaning": {
+          "ja": "彼は王位に就いた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Och-ha' k'uhul B'aakal ajaw",
+        "meaning": {
+          "ja": "バアカル（パレンケ）の神聖なる王は水に入った（崩御した）。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "U-kab'-jiiy k'uhul Mutul ajaw",
+        "meaning": {
+          "ja": "ムトゥル（ティカル）の神聖なる王の監督のもとに。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tzak-aj u-k'awiil",
+        "meaning": {
+          "ja": "彼は神カウィールを召喚した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "U-tzutz-uw u-lajun-tuun",
+        "meaning": {
+          "ja": "彼は十トゥン（周期の節目）を完了した。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pul-uyi u-kab' u-ch'een",
+        "meaning": {
+          "ja": "彼の地と彼の都が焼き払われた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chuhk-aj ajaw ta to'k' pakal",
+        "meaning": {
+          "ja": "王は燧石と盾の戦いで捕らえられた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pat-laj u-wayib' k'uh",
+        "meaning": {
+          "ja": "神の聖なる眠り処（神殿）が造られた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Siy-aj K'inich Janaab' Pakal",
+        "meaning": {
+          "ja": "キニチ・ハナーブ・パカルが誕生した。（パレンケ碑文）"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "U-tz'ap-aw u-lakam-tuun",
+        "meaning": {
+          "ja": "彼はその大石碑（ステラ）を打ち立てた。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

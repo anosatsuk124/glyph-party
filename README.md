@@ -2,7 +2,7 @@
 
 コード、文、数式、記号から、言語や意味を当てる日本語のカードゲームです。1 人の練習と、友人を招くオンライン対戦に同じ画面を使えます。アカウント登録もマッチメイキングもありません。
 
-初版には **2,376 種類、33,336 パターン、65 タグ** を収録しました。言語、方言、数学や記述のための記法をそれぞれ出題単位として数えています。通常のプログラミング言語に加え、ロジバン、ログラン、アルカ、リパライン語、クリンゴン語、アーヴ語、エスペラント、ラムダ計算、ヒルベルト流証明体系、ニュートンのドット記法などがあります。
+現行版（v1.1.0）には **4,076 種類、53,736 パターン、183 タグ** を収録しました（うち自然言語は古典語 58 言語・方言 218 変種を含む **1,700 言語**、約 200 の語族・孤立した言語にバランスよく分布）。言語、方言、数学や記述のための記法をそれぞれ出題単位として数えています。プログラミング言語、人工言語（ロジバン、ログラン、アルカ、リパライン語、クリンゴン語、アーヴ語、エスペラントなど）、数学・論理の記法に加え、世界各地の自然言語・古典言語・地域方言を遊べます。
 
 難解プログラミング言語の比率が高いため、初回は「基本セレクト」を選ぶと遊びやすくなります。全体にはジョーク言語や刺激の強い語も含まれます。例文の作り方、資料、誤りが残りうる箇所は [問題データの手引き](docs/DATA.md) にまとめました。
 
@@ -99,4 +99,5 @@ mise run deploy
 
 - [Esolang wiki](https://esolangs.org/wiki/Esolang:Copyrights)（CC0 1.0）
 - [TheRenegadeCoder / Sample Programs](web/public/SAMPLE-LICENSE.txt)（MIT）
+- [Lexibank²](https://lexibank.clld.org) / [IDS](https://ids.clld.org) / [Glottolog v5.3](https://glottolog.org) / [WALS](https://wals.info) / [Grambank](https://grambank.clld.org)（[CC-BY 4.0](web/public/CC-BY-4.0.txt)）・[Wikidata](https://www.wikidata.org) 日本語ラベル（CC0 1.0）
 - [Dela Gothic One](web/public/OFL-heading.txt) / [M PLUS Rounded 1c](web/public/OFL-rounded.txt) / [Zen Maru Gothic](web/public/OFL-zenmaru.txt) / [Noto Sans](web/public/OFL-noto.txt)（SIL OFL 1.1）

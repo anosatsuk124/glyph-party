@@ -1,0 +1,3655 @@
+[
+  {
+    "id": "levantine-arabic",
+    "name": {
+      "ja": "レバント・アラビア語"
+    },
+    "rank": 2600,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "كيفك اليوم؟ شو أخبارك؟",
+        "meaning": {
+          "ja": "今日は元気？調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الحمد لله، أنا منيح كتير، يسلمو.",
+        "meaning": {
+          "ja": "おかげさまでとても元気だよ、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بدي أشرب فنجان قهوة سادة هلق.",
+        "meaning": {
+          "ja": "今すぐ砂糖なしのコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "وين رايح بكرة الصبح مع رفقاتك؟",
+        "meaning": {
+          "ja": "明日の朝、友達とどこへ行くの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الجو اليوم حلو كتير وما في غيم بالسما.",
+        "meaning": {
+          "ja": "今日は天気がとても良くて、空に雲がない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "عم أقرأ كتاب جديد عن تاريخ الشام.",
+        "meaning": {
+          "ja": "今、ダマスカスの歴史についての新しい本を読んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أديش حق هيدا الكيلو من التفاح؟",
+        "meaning": {
+          "ja": "このリンゴ1キロはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "يعطيك العافية، تعبت كتير بالشغل اليوم.",
+        "meaning": {
+          "ja": "お疲れさま、今日は仕事でとても疲れたね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "مبارح رحنا على المطعم وأكلنا تبولة وحمص.",
+        "meaning": {
+          "ja": "昨日レストランへ行って、タブーレとフムスを食べた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما بعرف وين حطيت مفاتيح البيت.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "فيك تحكي شوي شوي، لأنو ما فهمت منيح؟",
+        "meaning": {
+          "ja": "よく聞き取れなかったので、もう少しゆっくり話してくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تصبح على خير، بشوفك بكرة إن شاء الله.",
+        "meaning": {
+          "ja": "おやすみなさい、また明日会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "moroccan-arabic",
+    "name": {
+      "ja": "モロッコ・アラビア語（ダリジャ）"
+    },
+    "rank": 2601,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "السلام، كيداير؟ لاباس عليك؟",
+        "meaning": {
+          "ja": "やあ、元気？調子はいい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "لاباس الحمد لله، كلشي مزيان بزاف.",
+        "meaning": {
+          "ja": "おかげさまで元気だよ、すべてとても順調だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "فين غادي دابا ف هاد الصباح بكري؟",
+        "meaning": {
+          "ja": "こんなに朝早く、今どこへ行くの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بغيت نشرب واحد الكاس ديال أتاي بالنعناع.",
+        "meaning": {
+          "ja": "ミントティーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "البارح مشينا للسوق وشرينا الخضرة الطرية.",
+        "meaning": {
+          "ja": "昨日市場へ行って、新鮮な野菜を買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بشحال هاد الكيلو ديال الليمون عافاك؟",
+        "meaning": {
+          "ja": "すみません、このオレンジ1キロはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ماشي مشكل، غدا نتلاقاو ف المدينة القديمة.",
+        "meaning": {
+          "ja": "大丈夫、明日旧市街で会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الجو اليوم زوين بزاف والشمس طالعة.",
+        "meaning": {
+          "ja": "今日は天気がとても良くて、太陽が出ている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما فهمتش مزيان، واش تقدر تهضر شوية بشوية؟",
+        "meaning": {
+          "ja": "よくわからなかったのですが、もう少しゆっくり話せますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "كنبغي نطيب الطاجين بالخضرة نهار الأحد.",
+        "meaning": {
+          "ja": "日曜日に野菜のタジンを作るのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما كاينش الزحام ف الطريق هاد العشية.",
+        "meaning": {
+          "ja": "今日の夕方は道が混んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بسلامة، تهلا فراسك حتى لغدا!",
+        "meaning": {
+          "ja": "じゃあね、また明日まで体に気をつけて！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "iraqi-arabic",
+    "name": {
+      "ja": "イラク・アラビア語"
+    },
+    "rank": 2602,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "شلونك عيني؟ شكو ماكو اليوم؟",
+        "meaning": {
+          "ja": "元気かい？今日は何か変わったことある？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الحمد لله زين، كلش فرحان بشوفتك.",
+        "meaning": {
+          "ja": "おかげさまで元気だよ、会えてすごくうれしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أريد أروح للسوك هسة أشتري فواكه طازة.",
+        "meaning": {
+          "ja": "今すぐ市場へ行って新鮮な果物を買いたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "اليوم الجو حار هواية ببغداد، تعال نشرب چاي.",
+        "meaning": {
+          "ja": "今日はバグダッドがすごく暑いね、お茶を飲みにおいでよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "البارحة بالليل رحت وية أهلي على دجلة.",
+        "meaning": {
+          "ja": "昨夜、家族と一緒にチグリス川へ行った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "باچر الصبح عندي شغل هواية بالمكتب.",
+        "meaning": {
+          "ja": "明日の朝、オフィスで仕事がたくさんある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "شگد سعر هذا الخبز الحار، أخوية؟",
+        "meaning": {
+          "ja": "お兄さん、この焼きたてのパンはいくら？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ماكو مشكلة يابة، كلشي يصير خوش.",
+        "meaning": {
+          "ja": "問題ないよ、きっと全部うまくいくから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "لعد وين خليت مفاتيح السيارة مالتي؟",
+        "meaning": {
+          "ja": "じゃあ、自分の車の鍵をどこに置いたんだろう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "گلت لك قبل شوية إن القطار راح يتأخر.",
+        "meaning": {
+          "ja": "電車が遅れるってさっき言ったじゃないか。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الأكل العراقي طيب كلش، خصوصاً المسگوف.",
+        "meaning": {
+          "ja": "イラク料理はとてもおいしいよ、特にマスグーフ（焼き魚）がね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تصبحون على خير، نشوفكم باچر بالسلامة.",
+        "meaning": {
+          "ja": "おやすみなさい、また明日元気で会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "gulf-arabic",
+    "name": {
+      "ja": "湾岸・アラビア語"
+    },
+    "rank": 2603,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "هلا والله، شخبارك؟ عساك بخير؟",
+        "meaning": {
+          "ja": "やあ、調子はどう？元気にしてる？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بخير الله يسلمك، مشكور وايد على السؤال.",
+        "meaning": {
+          "ja": "元気だよありがとう、気にかけてくれて本当に感謝するよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الحين أبي أشرب قهوة عربية مع تمر.",
+        "meaning": {
+          "ja": "今、デーツと一緒にアラビアコーヒーが飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "شرايك نروح الكورنيش العصر نشم هوا؟",
+        "meaning": {
+          "ja": "夕方、海辺の遊歩道へ涼みに行かない？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "اليوم الجو رطب وايد بس بالليل يبرد شوي.",
+        "meaning": {
+          "ja": "今日はすごく蒸し暑いけど、夜になると少し涼しくなる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أمس رحت السوق وشريت دشداشة جديدة.",
+        "meaning": {
+          "ja": "昨日市場へ行って、新しいディシュダーシャを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما تقصر يا خوي، والله إنك ما قصرت معاي.",
+        "meaning": {
+          "ja": "本当にありがとう兄弟、すごく助かったよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "المكان هذا مب بعيد وايد عن البيت.",
+        "meaning": {
+          "ja": "この場所は家からそれほど遠くない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "عيل متى بنسافر حق الدوحة باجر؟",
+        "meaning": {
+          "ja": "じゃあ明日、ドーハへは何時に出発するの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "مستانس وايد إني شفت الربع كلهم اليوم.",
+        "meaning": {
+          "ja": "今日みんなに会えて本当にうれしいよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "لو سمحت، كم سعر هذا العطر الزين؟",
+        "meaning": {
+          "ja": "すみません、この良い香りの香水はいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "في أمان الله، أشوفك على خير باجر.",
+        "meaning": {
+          "ja": "それではお元気で、また明日会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tunisian-arabic",
+    "name": {
+      "ja": "チュニジア・アラビア語"
+    },
+    "rank": 2604,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "عسلامة، شنوة أحوالك اليوم؟",
+        "meaning": {
+          "ja": "こんにちは、今日の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "لاباس، الحمد لله، يعيشك برشا.",
+        "meaning": {
+          "ja": "元気だよ、おかげさまで、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "توا نحب نشرب قهوة عربي في القهوة متاع الحومة.",
+        "meaning": {
+          "ja": "今、近所のカフェでアラビアコーヒーを飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "وين ماشي غدوة الصباح مع صحابك؟",
+        "meaning": {
+          "ja": "明日の朝、友達とどこへ行くの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الطقس اليوم باهي برشا والبحر هادي.",
+        "meaning": {
+          "ja": "今日は天気がとても良くて、海が穏やかだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "البارح طيبت أمي كسكسي بالحوت، بنين برشا.",
+        "meaning": {
+          "ja": "昨日母が魚のクスクスを作ってくれて、すごくおいしかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "قداش سوم الكيلو متاع التمر هذا، يعيشك؟",
+        "meaning": {
+          "ja": "すみません、このデーツ1キロはいくらですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "موش مشكل، نجمو نتقابلو العشية في وسط البلاد.",
+        "meaning": {
+          "ja": "問題ないよ、夕方に街の中心で会えるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "فما برشا عباد في السوق اليوم خاطر النهار أحد.",
+        "meaning": {
+          "ja": "今日は日曜日なので市場に人がたくさんいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "علاش ما جيتش معانا لسيدي بوسعيد البارح؟",
+        "meaning": {
+          "ja": "昨日どうして一緒にシディ・ブ・サイドへ来なかったの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما نعرفش وين حطيت المفاتيح متاع الدار.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تصبح على خير، بسلامة ونتلاقاو غدوة.",
+        "meaning": {
+          "ja": "おやすみ、じゃあね、また明日会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sudanese-arabic",
+    "name": {
+      "ja": "スーダン・アラビア語"
+    },
+    "rank": 2605,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "كيف حالك يا زول؟ أخبارك شنو؟",
+        "meaning": {
+          "ja": "元気かい相棒？調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الحمد لله كويس شديد، مشتاقين والله.",
+        "meaning": {
+          "ja": "おかげさまですごく元気だよ、本当に会いたかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "داير أشرب جبنة سخنة هسي مع الجماعة.",
+        "meaning": {
+          "ja": "今みんなと一緒に熱いスーダンコーヒーを飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أبشر ياخ، مافي مشكلة أبداً، كلو بيكون تمام.",
+        "meaning": {
+          "ja": "任せてくれよ、全然問題ない、全部うまくいくさ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الليلة الجو لطيف شديد على شارع النيل بالخرطوم.",
+        "meaning": {
+          "ja": "今夜はハルツームのナイル通りがとても心地よい気候だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أمس مشيت السوق واشتريت مانجو حلوة شديد.",
+        "meaning": {
+          "ja": "昨日市場へ行って、すごく甘いマンゴーを買った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أديني كباية موية باردة لو سمحت.",
+        "meaning": {
+          "ja": "すみません、冷たいお水を一杯ください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بكرة الصباح ماشي أزور أهلي في أم درمان.",
+        "meaning": {
+          "ja": "明日の朝、オムドゥルマンの家族を訪ねに行くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "شنو رأيك نطلع نتعشى برا الليلة؟",
+        "meaning": {
+          "ja": "今夜外に夕食を食べに行かない？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما عارف وين خطيت مفاتيح البيت هسي.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたか今はわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تسلم شديد يا زول على المساعدة الحلوة دي.",
+        "meaning": {
+          "ja": "こんなに親切に手伝ってくれて本当にありがとうな。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تصبح على خير يا زول، نتلاقى بكرة بالسلامة.",
+        "meaning": {
+          "ja": "おやすみ、また明日元気で会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "yemeni-arabic",
+    "name": {
+      "ja": "イエメン・アラビア語"
+    },
+    "rank": 2606,
+    "tags": [
+      "natlang",
+      "dialect",
+      "afroasiatic",
+      "semitic",
+      "fusional",
+      "nonconcatenative",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "abjad",
+      "rtl"
+    ],
+    "samples": [
+      {
+        "text": "حياك الله، كيف أنت يا خي؟ أيش الخبر؟",
+        "meaning": {
+          "ja": "ようこそ、元気かい兄弟？調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الحمد لله مليح قوي، الله يحفظك.",
+        "meaning": {
+          "ja": "おかげさまでとても元気だよ、神のご加護を。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أشتي أشرب قشر وبن يمني حار ذلحين.",
+        "meaning": {
+          "ja": "今すぐ熱いイエメンのキシュルとコーヒーが飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "فين سرت أمس العصر يا صاحبي؟",
+        "meaning": {
+          "ja": "昨日の夕方、どこへ行っていたんだい相棒？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما بش زحمة في السوق اليوم الصبح.",
+        "meaning": {
+          "ja": "今日の朝は市場が混んでいない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "الجو في صنعاء بارد ومليح قوي هذا الوقت.",
+        "meaning": {
+          "ja": "この時期のサナアの気候は涼しくてとても心地よい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تشتي نتغدى سلتة وخبز ملوح اليوم؟",
+        "meaning": {
+          "ja": "今日、昼食にサルタとマルーフパンを食べたい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "أدي لي كيلو عسل سدر أصلي لو سمحت.",
+        "meaning": {
+          "ja": "すみません、本物のシドル蜂蜜を1キロください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "لماهو تأخرت كثير؟ كنا منتظرين لك من بدري.",
+        "meaning": {
+          "ja": "どうしてこんなに遅れたの？早くから待っていたんだよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "بكرة بسير القرية أشوف جدي وجدتي.",
+        "meaning": {
+          "ja": "明日、祖父と祖母に会いに村へ行くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "ما أدري فين حطيت المفتاح حق الباب.",
+        "meaning": {
+          "ja": "ドアの鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "تمسي على خير يا خي، نلتقي بكرة إن شاء الله.",
+        "meaning": {
+          "ja": "おやすみなさい兄弟、また明日会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "scots",
+    "name": {
+      "ja": "スコットランド語"
+    },
+    "rank": 2607,
+    "tags": ["natlang", "dialect", "ie", "germanic", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Hoo are ye daein the day, pal?",
+        "meaning": {
+          "ja": "今日は調子どうだい、相棒？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ah'm daein braw, thanks fur askin.",
+        "meaning": {
+          "ja": "絶好調だよ、聞いてくれてありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "It's awfy dreich ootside, so tak yer jaiket wi ye.",
+        "meaning": {
+          "ja": "外はひどく陰気な天気だから、上着を持っていきなよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dinnae fash yersel aboot it, everything will turn oot fine.",
+        "meaning": {
+          "ja": "そんなことでくよくよするなよ、きっと全部うまくいくから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "The wee bairns are playin doon by the burn.",
+        "meaning": {
+          "ja": "小さな子どもたちが小川のそばで遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ah cannae mind whaur Ah left ma hoose keys.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたか思い出せない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "We're gaun for a walk up the brae afore it gets dark.",
+        "meaning": {
+          "ja": "暗くなる前に丘の上まで散歩に行くところだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hae ye ever been tae a ceilidh in Edinburgh?",
+        "meaning": {
+          "ja": "エディンバラでケーリーに行ったことはある？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Lang may yer lum reek!",
+        "meaning": {
+          "ja": "あなたの煙突から末永く煙が上がりますように！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quit yer haverin and tell me whit really happened.",
+        "meaning": {
+          "ja": "たわごとはやめて、本当に何があったのか教えてくれよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A hot bowl o Cullen skink is grand on a cauld nicht.",
+        "meaning": {
+          "ja": "寒い夜には温かいカレンスキンクが最高だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Guid nicht tae ye, see ye the morn.",
+        "meaning": {
+          "ja": "おやすみ、また明日会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "bavarian",
+    "name": {
+      "ja": "バイエルン語"
+    },
+    "rank": 2608,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Griaß di, wia geht's da heit?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mia geht's guad, vergelt's Gott der Nachfrage!",
+        "meaning": {
+          "ja": "元気だよ、聞いてくれてありがとう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I mog heit am Namiddog a gscheide Brotzeit macha.",
+        "meaning": {
+          "ja": "今日の午後はしっかりした軽食を食べたいな。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Im Biergartn trink ma gern a frische Mass Bier.",
+        "meaning": {
+          "ja": "ビアガーデンでは新鮮な1リットルのビールを飲むのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Des is ja a weng frisch draußn, ziag da wos Warms o!",
+        "meaning": {
+          "ja": "外はちょっと肌寒いね、暖かいものを着なよ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Woast du vielleicht, wo i meine Hausschlüssl higlegt hob?",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたか知っているかい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Morgn foahr ma mit'm Zug auffi in d'Berg zum Wandern.",
+        "meaning": {
+          "ja": "明日、ハイキングのために電車で山へ登るんだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Geh weida, des glaab i da ned!",
+        "meaning": {
+          "ja": "まさか、そんなの信じられないよ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dahoam is dahoam, do fühlt ma si einfach am wohlsten.",
+        "meaning": {
+          "ja": "やっぱり我が家が一番、ここが一番落ち着くんだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "D'Kinder spuin im Gartn bis auf d'Nacht eini.",
+        "meaning": {
+          "ja": "子どもたちは夜になるまで庭で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I hob a riesn Hunger, gibt's heit Schweinsbraten mit Knödl?",
+        "meaning": {
+          "ja": "すごくお腹が空いた、今日は豚のローストとクネーデルかな？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pfiat di und mach's guad, bis morgn!",
+        "meaning": {
+          "ja": "さようなら、元気でね、また明日！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "swiss-german",
+    "name": {
+      "ja": "スイスドイツ語"
+    },
+    "rank": 2609,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Grüezi mitenand, wie gaht's Eu hüt?",
+        "meaning": {
+          "ja": "皆さんこんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mir gaht's guet, merci vilmal!",
+        "meaning": {
+          "ja": "元気です、本当にありがとう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Zum Zmorge iss ich am liebste es Gipfeli und trink en Kafi.",
+        "meaning": {
+          "ja": "朝食にはクロワッサンを食べてコーヒーを飲むのが一番好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ich muess no schnell go poschte, bevor de Lade zuemacht.",
+        "meaning": {
+          "ja": "店が閉まる前に急いで買い物に行かなきゃ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Am Sunntig gönd mir mit em Velo em See entlang.",
+        "meaning": {
+          "ja": "日曜日に自転車で湖沿いを走る予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En Guete zäme, das Fondue schmöckt würkli fein!",
+        "meaning": {
+          "ja": "皆さん召し上がれ、このフォンデュは本当においしいね！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hesch du Zyt für es chlis Znüni im Kafi um d'Egge?",
+        "meaning": {
+          "ja": "角のカフェでちょっとした午前のお茶をする時間はある？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Es rägnet hüt scho de ganz Morge i de Stadt.",
+        "meaning": {
+          "ja": "今日は朝からずっと街で雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chasch mer bitte säge, wo de nächst Bahnhof isch?",
+        "meaning": {
+          "ja": "一番近い駅がどこにあるか教えていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ich han kei Ahnig, won ich mini Schlüssel verlore han.",
+        "meaning": {
+          "ja": "鍵をどこでなくしたのかさっぱりわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "S'Chuchichäschtli isch s'bekanntischte Wort uf Schwiizerdütsch.",
+        "meaning": {
+          "ja": "「台所の小戸棚」はスイスドイツ語で一番有名な言葉だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Uf Wiederluege und e schöni Wuche no!",
+        "meaning": {
+          "ja": "さようなら、良い一週間を！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "low-german",
+    "name": {
+      "ja": "低地ドイツ語（プラートドイツ語）"
+    },
+    "rank": 2610,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Moin, wo geiht di dat hüüt?",
+        "meaning": {
+          "ja": "やあ、今日は調子どう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi geiht dat good, väl Dank ok!",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wat mutt, dat mutt, dor kann man nix an maken.",
+        "meaning": {
+          "ja": "やらなきゃならないことはやるしかない、どうしようもないさ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Snackst du Plattdüütsch mit dien Öllern to Huus?",
+        "meaning": {
+          "ja": "家で両親と低地ドイツ語を話すの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kumm rin, wi drinkt erst mal een Tass heten Kaffee.",
+        "meaning": {
+          "ja": "中に入って、まずは熱いコーヒーを一杯飲もう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "An de Küst weiht hüüt een stevige Wind ut West.",
+        "meaning": {
+          "ja": "海岸では今日、西から強い風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De Kinner speelt den ganzen Namiddag achter't Huus.",
+        "meaning": {
+          "ja": "子どもたちは午後じゅう家の裏で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ik bün morgen fröh mit'n Schipp ünnerwegens op de Elv.",
+        "meaning": {
+          "ja": "明日の朝早く、エルベ川を船で移動する予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dat maakt nix, wi hebbt ja noch noog Tied för en Klöönschnack.",
+        "meaning": {
+          "ja": "構わないよ、おしゃべりする時間はまだ十分あるからね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ik weet nich mehr, wo ik mien Slötel henleggt heff.",
+        "meaning": {
+          "ja": "鍵をどこに置いたかもう覚えていない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Güstern hett dat den ganzen Dag in eens weg regent.",
+        "meaning": {
+          "ja": "昨日は一日中ずっと雨が降り続いていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gode Nacht un slaap good, bet morgen!",
+        "meaning": {
+          "ja": "おやすみ、よく眠ってね、また明日！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "west-frisian",
+    "name": {
+      "ja": "西フリジア語"
+    },
+    "rank": 2611,
+    "tags": [
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Goeie, hoe giet it mei dy hjoed?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "It giet goed mei my, tankewol.",
+        "meaning": {
+          "ja": "元気だよ、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bûter, brea en griene tsiis, wa't dat net sizze kin is gjin oprjochte Fries.",
+        "meaning": {
+          "ja": "バター、パン、緑のチーズ、これが言えない者は本物のフリジア人ではない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Praatsto Frysk mei dyn pake en beppe?",
+        "meaning": {
+          "ja": "祖父や祖母とフリジア語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "It waait hjoed hurd by de marren yn Fryslân.",
+        "meaning": {
+          "ja": "今日、フリースラントの湖のあたりでは風が強く吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wy geane moarn te fytsen nei Ljouwert.",
+        "meaning": {
+          "ja": "明日、自転車でレーワルデンへ行く予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mei ik in kopke waarme kofje mei in stik sûkerbôle?",
+        "meaning": {
+          "ja": "温かいコーヒーを一杯と砂糖パンを一切れいただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De bern boartsje bûten yn it gers wylst de sinne skynt.",
+        "meaning": {
+          "ja": "太陽が輝く中、子どもたちは外の芝生で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ik wit net wêr't ik myn kaaien lizze litten haw.",
+        "meaning": {
+          "ja": "鍵をどこに置き忘れたのかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Juster hat it de hiele middei reind.",
+        "meaning": {
+          "ja": "昨日は午後ずっと雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kinsto my fertelle wêr't it stasjon is?",
+        "meaning": {
+          "ja": "駅がどこにあるか教えてくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Oant sjen en in noflike jûn fierder!",
+        "meaning": {
+          "ja": "またね、良い夜を！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "faroese",
+    "name": {
+      "ja": "フェロー語"
+    },
+    "rank": 2612,
+    "tags": [
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "svo",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Góðan dag, hvussu hevur tú tað í dag?",
+        "meaning": {
+          "ja": "こんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eg havi tað gott, takk fyri.",
+        "meaning": {
+          "ja": "元気です、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Veðrið í Føroyum skiftir ofta fleiri ferðir um dagin.",
+        "meaning": {
+          "ja": "フェロー諸島の天気は一日に何度も変わることがよくある。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tosar tú føroyskt heima við familjuna?",
+        "meaning": {
+          "ja": "家で家族とフェロー語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vit búgva í einari lítlari bygd við sjógvin.",
+        "meaning": {
+          "ja": "私たちは海辺の小さな村に住んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Um morgunin drekki eg altíð ein heitan kopp av kaffi.",
+        "meaning": {
+          "ja": "朝にはいつも熱いコーヒーを一杯飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mær dámar væl at ganga niðan í fjøllini um summarið.",
+        "meaning": {
+          "ja": "夏に山へ登るのがとても好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Í morgin fara vit við ferjuni út í oyggjarnar.",
+        "meaning": {
+          "ja": "明日、フェリーで島々へ出かける予定だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Børnini spæla úti á túninum í sólskininum.",
+        "meaning": {
+          "ja": "子どもたちは日差しの中で庭に出て遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eg veit ikki, hvar eg legði lyklarnar til húsið.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kanst tú tosa eitt sindur spakuligari, vinarliga?",
+        "meaning": {
+          "ja": "すみませんが、もう少しゆっくり話していただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Góða nátt, vit síggjast aftur í morgin.",
+        "meaning": {
+          "ja": "おやすみなさい、また明日会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "luxembourgish",
+    "name": {
+      "ja": "ルクセンブルク語"
+    },
+    "rank": 2613,
+    "tags": [
+      "natlang",
+      "ie",
+      "germanic",
+      "fusional",
+      "sov",
+      "v2",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Moien, wéi geet et dir haut?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Et geet mir gutt, villmools merci.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Schwätz du Lëtzebuergesch doheem mat denger Famill?",
+        "meaning": {
+          "ja": "家で家族とルクセンブルク語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ech drénken all Moien eng Taass waarme Kaffi.",
+        "meaning": {
+          "ja": "毎朝、熱いコーヒーを一杯飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Haut reent et de ganzen Dag zu Lëtzebuerg.",
+        "meaning": {
+          "ja": "今日はルクセンブルクで一日中雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Muer fuere mir mam Zuch an d'Stad.",
+        "meaning": {
+          "ja": "明日、電車で市内へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "D'Kanner spillen am Park ënnert de grousse Beem.",
+        "meaning": {
+          "ja": "子どもたちは公園の大きな木の下で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kanns du mir wann ech gelift de Wee op d'Gare weisen?",
+        "meaning": {
+          "ja": "すみませんが、駅までの道を教えていただけますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gudden Appetit, d'Iesse schmaacht wierklech fantastesch!",
+        "meaning": {
+          "ja": "召し上がれ、この料理は本当においしいね！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ech verstinn net alles, wat s du grad gesot hues.",
+        "meaning": {
+          "ja": "さっきあなたが言ったことが全部はわからなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gëschter war d'Wieder vill méi waarm wéi haut.",
+        "meaning": {
+          "ja": "昨日は今日よりずっと暖かかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Äddi a bis geschwënn!",
+        "meaning": {
+          "ja": "さようなら、また近いうちに！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "occitan",
+    "name": {
+      "ja": "オック語"
+    },
+    "rank": 2614,
+    "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Bonjorn, cossí anatz uèi?",
+        "meaning": {
+          "ja": "こんにちは、今日はお元気ですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vau plan, mercé plan fòrça.",
+        "meaning": {
+          "ja": "とても元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Adieu-siatz, a lèu dins lo vilatge!",
+        "meaning": {
+          "ja": "さようなら、また近いうちに村で！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ont demòras dins lo país d'Òc?",
+        "meaning": {
+          "ja": "オック地方のどこに住んでいますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Parlatz occitan amb vòstra familha a l'ostal?",
+        "meaning": {
+          "ja": "家で家族とオック語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aqueste matin lo solelh brilha sus las montanhas.",
+        "meaning": {
+          "ja": "今朝は山々の上に太陽が輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vòli beure un cafè caud abans de partir.",
+        "meaning": {
+          "ja": "出発する前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Los enfants jògan sus la plaça del vilatge.",
+        "meaning": {
+          "ja": "子どもたちが村の広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Deman anarem caminar al bòrd del riu.",
+        "meaning": {
+          "ja": "明日、川辺を歩きに行くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ai pas comprés çò que m'avètz dich.",
+        "meaning": {
+          "ja": "私に言ったことがわかりませんでした。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fa un pauc freg aqueste ser de novembre.",
+        "meaning": {
+          "ja": "この11月の夜は少し肌寒い。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona nuèch e dormissètz plan.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "galician",
+    "name": {
+      "ja": "ガリシア語"
+    },
+    "rank": 2615,
+    "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Bo día, como estás hoxe?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Estou moi ben, moitas grazas por preguntar.",
+        "meaning": {
+          "ja": "とても元気です、聞いてくれて本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ata logo, vémonos mañá pola mañá.",
+        "meaning": {
+          "ja": "またね、明日の朝に会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En Galicia chove a miúdo durante o outono.",
+        "meaning": {
+          "ja": "ガリシアでは秋の間よく雨が降る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eu falo galego cos meus avós desde pequeno.",
+        "meaning": {
+          "ja": "私は小さい頃から祖父母とガリシア語を話している。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Queres tomar un café quente cun anaco de bica?",
+        "meaning": {
+          "ja": "温かいコーヒーとビカ（焼き菓子）を一切れいかが？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Os barcos volven ao porto co peixe fresco do mar.",
+        "meaning": {
+          "ja": "船が海から新鮮な魚を積んで港に戻ってくる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Onde queda a praza maior desta vila?",
+        "meaning": {
+          "ja": "この町の中央広場はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoxe á tarde imos dar un paseo pola praia.",
+        "meaning": {
+          "ja": "今日の午後、海岸を散歩するつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sempre sinto moita morriña cando estou lonxe da casa.",
+        "meaning": {
+          "ja": "故郷から離れているといつも強い郷愁を感じる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Non atopei as chaves antes de saír pola porta.",
+        "meaning": {
+          "ja": "玄関を出る前に鍵が見つからなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Boas noites, que descanses moi ben.",
+        "meaning": {
+          "ja": "おやすみなさい、ゆっくり休んでね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "asturian",
+    "name": {
+      "ja": "アストゥリアス語"
+    },
+    "rank": 2616,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bonos díes, ¿cómo tas güei?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Toi perbién, munches gracies.",
+        "meaning": {
+          "ja": "とても元気だよ、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¿Fales asturianu cola to familia?",
+        "meaning": {
+          "ja": "家族とアストゥリアス語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Güei pela tarde vamos tomar unes botelles de sidra.",
+        "meaning": {
+          "ja": "今日の午後、シードルを何本か飲みに行こう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nos montes d'Asturies hai muncha borrina pela mañana.",
+        "meaning": {
+          "ja": "アストゥリアスの山々では朝に深い霧が出る。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Los neños xueguen na plaza del pueblu tola tarde.",
+        "meaning": {
+          "ja": "子どもたちは午後ずっと村の広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nun atopo les llaves de la casa per nengún llau.",
+        "meaning": {
+          "ja": "家の鍵がどこにも見つからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¿Ónde queda la estación del tren más cercana?",
+        "meaning": {
+          "ja": "一番近い鉄道駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mañana vamos caminar pela sienda xunto al ríu.",
+        "meaning": {
+          "ja": "明日、川沿いの小道を歩くつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ayeri llovió abondo, pero güei salió'l sol.",
+        "meaning": {
+          "ja": "昨日はずいぶん雨が降ったが、今日は太陽が出た。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Presta muncho comer un platu de fabada caliente.",
+        "meaning": {
+          "ja": "温かいファバーダ（豆の煮込み）を一皿食べるのは最高にうれしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bones nueches, hasta mañana pela mañana.",
+        "meaning": {
+          "ja": "おやすみなさい、また明日の朝に。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "aragonese",
+    "name": {
+      "ja": "アラゴン語"
+    },
+    "rank": 2617,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Buen día, cómo yes hue?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Soi mui bien, muitas gracias.",
+        "meaning": {
+          "ja": "とても元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dica luego, nos veyemos manyana en a plaza.",
+        "meaning": {
+          "ja": "また後で、明日広場で会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Charras aragonés con os tuyos amigos?",
+        "meaning": {
+          "ja": "友達とアラゴン語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Os Pireneus son plenos de nieu tot l'hibierno.",
+        "meaning": {
+          "ja": "ピレネー山脈は冬じゅう雪で覆われている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hue ha ploviu muito por as montanyas d'o norte.",
+        "meaning": {
+          "ja": "今日、北の山々ではたくさん雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "O mío pai trabaja cada día en o huerto.",
+        "meaning": {
+          "ja": "私の父は毎日畑で働いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A on ye o camín pa puyar enta lo ibón?",
+        "meaning": {
+          "ja": "氷河湖へ登る道はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Os ninos chugan en a carrera dica que se fa de nuei.",
+        "meaning": {
+          "ja": "子どもたちは夜になるまで通りで遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Quiero prener un café calient antes de marchar.",
+        "meaning": {
+          "ja": "出かける前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ahier baixemos enta o lugar pa mercar pan fresco.",
+        "meaning": {
+          "ja": "昨日、新鮮なパンを買うために村へ下りた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Buenas nueis, que duermas bien.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sicilian",
+    "name": {
+      "ja": "シチリア語"
+    },
+    "rank": 2618,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bon jornu, comu stai stamattina?",
+        "meaning": {
+          "ja": "おはよう、今朝の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Staju bonu, grazzi assai pi la dumanna.",
+        "meaning": {
+          "ja": "元気だよ、聞いてくれて本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chi beddu suli ca c'è oggi supra lu mari!",
+        "meaning": {
+          "ja": "今日は海の上に何て美しい太陽が出ているんだろう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Parri lu sicilianu cu li to nanni?",
+        "meaning": {
+          "ja": "祖父母とシチリア語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Li picciriddi jòcanu sempri nnâ chiazza dû paisi.",
+        "meaning": {
+          "ja": "子どもたちはいつも村の広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasira manciamu pasta câ sarsa e mulinciani fritti.",
+        "meaning": {
+          "ja": "今夜はトマトソースのパスタと揚げナスを食べるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nun sacciu unni misi li chiavi dâ casa.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dumani matina jemu a fari na passiata ô munti.",
+        "meaning": {
+          "ja": "明日の朝、山へ散歩に出かけるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi duni un cafè càudu e un cannolu friscu?",
+        "meaning": {
+          "ja": "温かいコーヒーと作りたてのカンノーロを一つくれますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Aieri chiuvìu tuttu lu jornu senza mai firmàrisi.",
+        "meaning": {
+          "ja": "昨日は一日中ずっと止むことなく雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unni s'attrova la strata pi jiri ô portu?",
+        "meaning": {
+          "ja": "港へ行く道はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona notti, ci videmu dumani matina.",
+        "meaning": {
+          "ja": "おやすみなさい、また明日の朝に会いましょう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "neapolitan",
+    "name": {
+      "ja": "ナポリ語"
+    },
+    "rank": 2619,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Uè, comm'e staje stammatina?",
+        "meaning": {
+          "ja": "やあ、今朝の調子はどうだい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stongo bbuono, grazie assaje.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jammo a piglià nu cafè càvero ô bar.",
+        "meaning": {
+          "ja": "バールへ熱いコーヒーを飲みに行こうよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "'O sole d'a matina luce ncopp'ô mare 'e Napule.",
+        "meaning": {
+          "ja": "朝の太陽がナポリの海の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Li guagliune pazziano dint'ô vico fino a sera.",
+        "meaning": {
+          "ja": "子どもたちは夕方まで路地の中で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dimane matina aggio 'a jì a accattà 'o pane frisco.",
+        "meaning": {
+          "ja": "明日の朝、焼きたてのパンを買いに行かなければならない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nun tengo tiempo pe' parlà mo, ci vedimmo doppo.",
+        "meaning": {
+          "ja": "今は話す時間がないんだ、あとで会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Addò staje jenn'a chest'ora d'a jurnata?",
+        "meaning": {
+          "ja": "こんな時間帯にどこへ行くところなの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasera magnammo na bella pizza cu 'a muzzarella.",
+        "meaning": {
+          "ja": "今夜はモッツァレラのおいしいピザを食べよう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ajere ha chiuvuto forte pe' tutt'a nuttata.",
+        "meaning": {
+          "ja": "昨日は一晩中激しく雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Te piace ancora chistu posto vicino ô portu?",
+        "meaning": {
+          "ja": "港のそばのこの場所は今でも好きかい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona notte e statte bbuono, ci sentimmo dimane.",
+        "meaning": {
+          "ja": "おやすみ、元気でね、また明日連絡しよう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "venetian",
+    "name": {
+      "ja": "ヴェネト語"
+    },
+    "rank": 2620,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bon dì, come stètu stamatin?",
+        "meaning": {
+          "ja": "おはよう、今朝の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stago ben, grasie mille.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cossa xe che te fè de bèlo deso?",
+        "meaning": {
+          "ja": "今、何をして過ごしているの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Doman matina ndemo a far un giro in barca par la laguna.",
+        "meaning": {
+          "ja": "明日の朝、船で潟湖を一周しに行こう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasera se catemo in piasa par bèvar un spritz insieme.",
+        "meaning": {
+          "ja": "今夜、一緒にスプリッツを飲みに広場で会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "El sol el tramonta pian pianin drio i canałi.",
+        "meaning": {
+          "ja": "太陽が運河の向こうにゆっくりと沈んでいく。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I toxi i zuga tuto el dopodisnar rente a la cesa.",
+        "meaning": {
+          "ja": "子どもたちは午後ずっと教会のそばで遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "No so mìa indove che go meso le ciave de casa.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたか全然わからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Parlitu vèneto co i to noni co te và a trovarli?",
+        "meaning": {
+          "ja": "祖父母に会いに行くとき、ヴェネト語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jeri ga piovesto massa forte e el vento gera fredo.",
+        "meaning": {
+          "ja": "昨日は雨が激しすぎて、風も冷たかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me piasaria magnar un piato de risi e bisi caldi.",
+        "meaning": {
+          "ja": "温かいリージ・エ・ビージ（えんどう豆のリゾット）を一皿食べたいな。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona note, se vedemo doman matina.",
+        "meaning": {
+          "ja": "おやすみ、また明日の朝に会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "lombard",
+    "name": {
+      "ja": "ロンバルド語"
+    },
+    "rank": 2621,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bon dì, come te stee stamatina?",
+        "meaning": {
+          "ja": "おはよう、今朝の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sto ben, grassie tant.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cossa te fee adess che l'ha smess de piöv?",
+        "meaning": {
+          "ja": "雨が止んだ今、何をするの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Doman matin andemm a fà ona spasegiada in montagna.",
+        "meaning": {
+          "ja": "明日の朝、山へ散歩に出かけるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasira mangemm on bon risott a la milanesa.",
+        "meaning": {
+          "ja": "今夜はおいしいミラノ風リゾットを食べよう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gh'è minga de pressa, podèmm parlà con calma.",
+        "meaning": {
+          "ja": "急ぐことはないよ、落ち着いて話せるさ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I bagaj giöghen in del cortil fin a sira.",
+        "meaning": {
+          "ja": "子どもたちは夕方まで中庭で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Indoe l'è la stazion di treni püsè visina?",
+        "meaning": {
+          "ja": "一番近い鉄道駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Parlet lombard cont i tö amis al paes?",
+        "meaning": {
+          "ja": "村の友達とロンバルド語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ier l'ha faa tant frecc e gh'era ona gran nebia.",
+        "meaning": {
+          "ja": "昨日はとても寒くて、深い霧が出ていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vöri bèv on cafè cald prima de andà a lavorà.",
+        "meaning": {
+          "ja": "仕事に行く前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona nocc, se vedemm doman.",
+        "meaning": {
+          "ja": "おやすみ、また明日会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "piedmontese",
+    "name": {
+      "ja": "ピエモンテ語"
+    },
+    "rank": 2622,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Cerea, com'it stas stamatin?",
+        "meaning": {
+          "ja": "おはよう、今朝の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I stago bin, mersì tant.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Coza it fase adess che a pieuv pì nen?",
+        "meaning": {
+          "ja": "もう雨が降っていない今、何をしているの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Doman matin i andoma a fé na spassegiada an montagna.",
+        "meaning": {
+          "ja": "明日の朝、山へ散歩に行こう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le masnà a gieugo ant la piassa dël pais tut ël di.",
+        "meaning": {
+          "ja": "子どもたちは一日中、村の広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I sai nen anté ch'i l'hai lassà le ciav ëd ca.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "It parle piemontèis con ij tò pare e mare?",
+        "meaning": {
+          "ja": "両親とピエモンテ語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasèira i mangioma dj'agnòlot con ël bròd càud.",
+        "meaning": {
+          "ja": "今夜は温かいスープのアニュロッティを食べるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jer a l'ha fàit tant frèid e a-i era la nebia.",
+        "meaning": {
+          "ja": "昨日はとても寒くて、霧が出ていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I veuj bèive un cafè càud prima d'andé al travaj.",
+        "meaning": {
+          "ja": "仕事に行く前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Le Alp as vëddo bin da Turin quand che ël cel a l'é ciàir.",
+        "meaning": {
+          "ja": "空が澄んでいるとトリノからアルプスがよく見える。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona neuit, as vëddoma doman.",
+        "meaning": {
+          "ja": "おやすみ、また明日会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "sardinian",
+    "name": {
+      "ja": "サルデーニャ語"
+    },
+    "rank": 2623,
+    "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Bonas dies, comente istas oe?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Isto bene, gràtzias meda.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A si bìdere cras a mangianu in pratza.",
+        "meaning": {
+          "ja": "また明日の朝、広場で会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Chistionas su sardu cun sa famìlia tua?",
+        "meaning": {
+          "ja": "家族とサルデーニャ語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Su sole isplendet in su chelu limpiu de sa Sardigna.",
+        "meaning": {
+          "ja": "サルデーニャの澄んだ空に太陽が輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Sos pitzinnos giogant in sa carrela finas a sero.",
+        "meaning": {
+          "ja": "子どもたちは夕方まで通りで遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "No isco in ue apo lassadu sas craes de domo.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cras andamus a su mare cun sos amigos nostros.",
+        "meaning": {
+          "ja": "明日、友達と一緒に海へ行くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eris at pròidu meda in sas montagnas de s'internu.",
+        "meaning": {
+          "ja": "昨日は内陸の山々でたくさん雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bolo bìbere unu cafè calente in antis de essire.",
+        "meaning": {
+          "ja": "出かける前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Su pane carasau est bonu meda cun su casu friscu.",
+        "meaning": {
+          "ja": "パーネ・カラサウは新鮮なチーズと一緒だととてもおいしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona note, dormi bene.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "corsican",
+    "name": {
+      "ja": "コルシカ語"
+    },
+    "rank": 2624,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Bonghjornu, cumu stai oghje?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stò bè, à ringraziatti assai.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "À bèdeci dumane in piazza di u paese.",
+        "meaning": {
+          "ja": "また明日、村の広場で会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Parli u corsu incù a to famiglia in casa?",
+        "meaning": {
+          "ja": "家で家族とコルシカ語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "U sole luce sopra à e muntagne è u mare di Corsica.",
+        "meaning": {
+          "ja": "太陽がコルシカの山々と海の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "I zitelli ghjocanu in paese sin'à a sera.",
+        "meaning": {
+          "ja": "子どもたちは夕方まで村で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ùn sò micca induve aghju lasciatu e chjave di casa.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dumane matina andemu à fà una spassighjata in furesta.",
+        "meaning": {
+          "ja": "明日の朝、森へ散歩に出かけるよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Eri hà piuvutu assai, ma oghje face un bellu tempu.",
+        "meaning": {
+          "ja": "昨日はたくさん雨が降ったが、今日は良い天気だ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vogliu beie un caffè caldu nanzu di parte à travaglià.",
+        "meaning": {
+          "ja": "仕事に出かける前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Stasera manghjemu un bonu casgiu corsu incù pane frescu.",
+        "meaning": {
+          "ja": "今夜は焼きたてのパンとおいしいコルシカ産チーズを食べよう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bona notte, dormi bè.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "quebec-french",
+    "name": {
+      "ja": "ケベック・フランス語"
+    },
+    "rank": 2625,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Allô, comment ça va à c't'heure ?",
+        "meaning": {
+          "ja": "やあ、今調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "T'as-tu pris ta tuque pis tes mitaines ? Y fait frette dehors !",
+        "meaning": {
+          "ja": "ニット帽とミトン持った？外は凍えるほど寒いよ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Je m'en vas au dépanneur acheter du lait pis du pain.",
+        "meaning": {
+          "ja": "コンビニに牛乳とパンを買いに行くところだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Faque on se rejoint-tu pour souper ensemble ce soir ?",
+        "meaning": {
+          "ja": "それで、今夜一緒に晩ごはんを食べに集まる？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "J'ai garé mon char juste devant la cabane à sucre.",
+        "meaning": {
+          "ja": "メープルシロップ小屋のすぐ前に車を停めた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "C'est pas plate pantoute, on a eu ben du fun hier !",
+        "meaning": {
+          "ja": "全然つまらなくなんかないよ、昨日はすごく楽しかった！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Y'a ben de la neige icitte, la poudrerie bouche toute la route.",
+        "meaning": {
+          "ja": "ここは雪がすごいね、吹雪で道が全部ふさがっている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mon chum pis ma blonde s'en vont magasiner au centre d'achats.",
+        "meaning": {
+          "ja": "友達と彼女がショッピングモールへ買い物に行くところだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ça te tente-tu de manger une bonne poutine chaude à midi ?",
+        "meaning": {
+          "ja": "お昼に熱々のおいしいプーティンを食べたい気分？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "T'inquiète pas avec ça, tout est tiguidou.",
+        "meaning": {
+          "ja": "それは心配しなくていいよ、全部バッチリだから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "En été, on mange toujours du blé d'Inde frais au chalet.",
+        "meaning": {
+          "ja": "夏にはいつも別荘で新鮮なトウモロコシを食べる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "À la prochaine, fais attention sur la glace en rentrant !",
+        "meaning": {
+          "ja": "また今度、帰るとき氷で滑らないように気をつけて！"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "rioplatense-spanish",
+    "name": {
+      "ja": "リオプラテンセ・スペイン語"
+    },
+    "rank": 2626,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Che, ¿cómo andás? Hace banda que no nos vemos.",
+        "meaning": {
+          "ja": "ねえ、調子どう？ずいぶん長いこと会ってないね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¿Querés que prepare unos mates con facturas para la tarde?",
+        "meaning": {
+          "ja": "午後のおやつにマテ茶と菓子パンを用意しようか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mirá, si te tomás el bondi en la esquina llegás al toque.",
+        "meaning": {
+          "ja": "ほら、あの角からバスに乗ればすぐ着くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vos sabés que hoy salgo tarde del laburo por el quilombo del tránsito.",
+        "meaning": {
+          "ja": "渋滞が大混乱だから今日仕事を出るのが遅くなるって知ってるでしょ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Decime la posta, ¿te copó la película que vimos anoche?",
+        "meaning": {
+          "ja": "本当のことを言ってよ、昨夜観た映画は気に入った？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "El domingo hacemos un buen asado en el patio con todos los pibes.",
+        "meaning": {
+          "ja": "日曜日に仲間みんなで中庭でおいしいアサード（焼肉）をやるんだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Acá en Buenos Aires el subte se llena mal a la hora pico.",
+        "meaning": {
+          "ja": "ここブエノスアイレスではラッシュ時に地下鉄がひどく混む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Venite para casa cuando termines, que ya puse la pava al fuego.",
+        "meaning": {
+          "ja": "終わったら家においでよ、もうやかんを火にかけたからね。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me quedé sin plata en la billetera y tuve que volver caminando.",
+        "meaning": {
+          "ja": "財布のお金がなくなって歩いて帰る羽目になった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "¡Qué bárbaro estuvo el partido ayer en la cancha!",
+        "meaning": {
+          "ja": "昨日のスタジアムでの試合は本当に最高だったね！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Esperame un cachito en la vereda que ya bajo con las llaves.",
+        "meaning": {
+          "ja": "歩道でちょっとだけ待ってて、今鍵を持って降りるから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nos vemos mañana, che, que descanses re bien.",
+        "meaning": {
+          "ja": "また明日ね、しっかり休みなよ。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "brazilian-portuguese",
+    "name": {
+      "ja": "ブラジル・ポルトガル語"
+    },
+    "rank": 2627,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "romance",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "E aí, tudo beleza? Como é que você tá hoje?",
+        "meaning": {
+          "ja": "やあ、調子はどう？今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A gente vai pegar o ônibus cedo pra chegar na praia antes do sol forte.",
+        "meaning": {
+          "ja": "日差しが強くなる前に海に着くよう、早めにバスに乗るよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cadê o meu celular? Juro que deixei ele em cima da mesa.",
+        "meaning": {
+          "ja": "私のスマホどこ？テーブルの上に置いたはずなんだけど。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Me dá um café bem quentinho e dois pães de queijo, por favor.",
+        "meaning": {
+          "ja": "熱々のコーヒーとポン・デ・ケイジョを2つください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tô morrendo de saudade de fazer um churrasco com a galera no domingo.",
+        "meaning": {
+          "ja": "日曜日にみんなでシュラスコをするのが恋しくてたまらない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Hoje tá fazendo um calor danado, né? Vamos tomar um suco gelado.",
+        "meaning": {
+          "ja": "今日はものすごく暑いね？冷たいジュースを飲もうよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Valeu demais pela ajuda, cara, você mandou muito bem!",
+        "meaning": {
+          "ja": "手伝ってくれて本当にありがとう、すごく助かったよ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Você tá fazendo o quê agora de tarde? Bora dar uma volta no parque.",
+        "meaning": {
+          "ja": "今日の午後、今何してるの？公園をぶらっと散歩しようよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A comida da minha avó é sempre muito gostosa, não tem igual.",
+        "meaning": {
+          "ja": "祖母の手料理はいつも本当においしくて、並ぶものがない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Esqueci a minha mochila dentro do metrô quando desci na estação.",
+        "meaning": {
+          "ja": "駅で降りたとき地下鉄の中にリュックを忘れてしまった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Fala sério, esse filme brasileiro que assistimos ontem foi muito legal!",
+        "meaning": {
+          "ja": "本当にさ、昨日観たあのブラジル映画すごく面白かったよね！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Até amanhã, então! Vai com calma no trânsito na volta pra casa.",
+        "meaning": {
+          "ja": "じゃあまた明日！帰り道は渋滞に気をつけてゆっくり帰ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "breton",
+    "name": {
+      "ja": "ブルトン語"
+    },
+    "rank": 2628,
+    "tags": ["natlang", "ie", "celtic", "fusional", "v2", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Demat, penaos emañ ar bed ganeoc'h hiziv?",
+        "meaning": {
+          "ja": "こんにちは、今日の調子はいかがですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mat-tre ez an, trugarez vras deoc'h.",
+        "meaning": {
+          "ja": "とても元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kenavo ar wech all, ha beaj vat!",
+        "meaning": {
+          "ja": "また今度、良い旅を！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Brezhoneg a gomzan gant ma familh er gêr.",
+        "meaning": {
+          "ja": "家では家族とブルトン語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "War ar mor e c'hwezh an avel greñv hiziv.",
+        "meaning": {
+          "ja": "今日、海上では強い風が吹いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ur banne kafe tomm a evan bemdez diouzh ar mintin.",
+        "meaning": {
+          "ja": "毎朝、温かいコーヒーを一杯飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ar vugale a c'hoari war an draezhenn tost d'ar porzh.",
+        "meaning": {
+          "ja": "子どもたちは港の近くの砂浜で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pelec'h emañ an ti-gar koshañ er gêr-mañ?",
+        "meaning": {
+          "ja": "この町で一番古い駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Warc'hoazh ez aimp da vale a-hed ar stêr.",
+        "meaning": {
+          "ja": "明日、川沿いを歩きに行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dec'h en deus graet glav a-hed an devezh.",
+        "meaning": {
+          "ja": "昨日は一日中ずっと雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Krampouezh ed-du a zebromp fenoz gant chistr.",
+        "meaning": {
+          "ja": "今夜はシードルと一緒にそば粉のクレープを食べます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Noz vat deoc'h, kouskit mat.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってください。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "cornish",
+    "name": {
+      "ja": "コーンウォール語"
+    },
+    "rank": 2629,
+    "tags": ["natlang", "ie", "celtic", "fusional", "vso", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Dydh da, fatla genes hedhyw?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yn poynt da ov vy, meur ras dhis.",
+        "meaning": {
+          "ja": "とても元気だよ、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Duw genes, dha weles a-vorow y'n dre!",
+        "meaning": {
+          "ja": "さようなら、また明日町で会おう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A wredh ta kewsel Kernewek gans dha deylu?",
+        "meaning": {
+          "ja": "家族とコーンウォール語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yma'n howl ow splanna a-ugh an mor hedhyw.",
+        "meaning": {
+          "ja": "今日、太陽が海の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yma'n fleghes ow kwari war an treth ogas dhe'n porth.",
+        "meaning": {
+          "ja": "子どもたちが港の近くの砂浜で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ple'ma an gorsav tren nessa omma?",
+        "meaning": {
+          "ja": "ここから一番近い鉄道駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A-vorow yth een dhe gerdhes war an alsow.",
+        "meaning": {
+          "ja": "明日、崖の上を歩きに行こう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "De yth esa glaw bras dres an jydh oll.",
+        "meaning": {
+          "ja": "昨日は一日中ずっと大雨が降っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "My a vynn eva hanaf a goffi tomm kyns mos yn-mes.",
+        "meaning": {
+          "ja": "外に出る前に温かいコーヒーを一杯飲みたい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pur dha yw pasti Kernewek tomm rag kinya.",
+        "meaning": {
+          "ja": "昼食に温かいコーニッシュ・パスティは実においしい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nos dha dhis, kusk yn ta.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "manx",
+    "name": {
+      "ja": "マン島語"
+    },
+    "rank": 2630,
+    "tags": ["natlang", "ie", "celtic", "fusional", "vso", "nominative", "grammatical-gender"],
+    "samples": [
+      {
+        "text": "Moghrey mie, kys t'ou jiu?",
+        "meaning": {
+          "ja": "おはよう、今日の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ta mee braew, gura mie mooar ayd.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Slane lhiat, hee'm oo mairagh.",
+        "meaning": {
+          "ja": "さようなら、また明日会おう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Vel oo loayrt Gaelg marish dty vooinjer?",
+        "meaning": {
+          "ja": "家族と一緒にマン島語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ta'n ghrian soilshean dy gial harrish y cheayn jiu.",
+        "meaning": {
+          "ja": "今日、海の上に太陽が明るく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ta ny paitçhyn cloie er y traie faggys da'n phurt.",
+        "meaning": {
+          "ja": "子どもたちが港の近くの浜辺で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "C'raad ta'n stashoon traen s'niessey ayns shoh?",
+        "meaning": {
+          "ja": "ここで一番近い鉄道駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mairagh hemayd er shooyl seose ny sleityn.",
+        "meaning": {
+          "ja": "明日、山々へ歩いて登るつもりだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Jea va fliaghey trome ayn feie'n laa.",
+        "meaning": {
+          "ja": "昨日は一日中激しい雨が降っていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "S'mie lhiam cappan dy hey çheh ayns y voghrey.",
+        "meaning": {
+          "ja": "朝に熱いお茶を一杯飲むのが好きだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Cha nel mee toiggal dy chooilley nhee t'ou gra.",
+        "meaning": {
+          "ja": "あなたが言っていることのすべては理解できない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Oie vie dhyt, cadley mie.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "kashubian",
+    "name": {
+      "ja": "カシューブ語"
+    },
+    "rank": 2631,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Dzéń dobri, jak sã môsz dzysô?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Móm sã dobrze, wiôldżé dzãkùjã.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Do ùzdrzeniô witro na rënkù!",
+        "meaning": {
+          "ja": "また明日、広場で会いましょう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gôdôsz pò kaszëbskù ze swòją rodzëzną?",
+        "meaning": {
+          "ja": "家族とカシューブ語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dzysô rëno słuńce swiécy nad Bôłtã.",
+        "meaning": {
+          "ja": "今朝、バルト海の上に太陽が輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dzecë bawiã sã na plôżë kòl mòrza.",
+        "meaning": {
+          "ja": "子どもたちが海辺の砂浜で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gdze je nôblëższô banowô stacëjô w tim miesce?",
+        "meaning": {
+          "ja": "この町で一番近い鉄道駅はどこにありますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Witro pùdzemë na szpacer w las kòl jezora.",
+        "meaning": {
+          "ja": "明日、湖のそばの森へ散歩に行くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wczora padôł mocny deszcz przez całi dzéń.",
+        "meaning": {
+          "ja": "昨日は一日中強い雨が降った。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kòżdi dzéń rëno pijã gòrącą kawã z mlékã.",
+        "meaning": {
+          "ja": "毎朝、ミルク入りの熱いコーヒーを飲みます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nie wiém, gdze jem pòłożił klucze òd chëczë.",
+        "meaning": {
+          "ja": "家の鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dobrô noc, spi dobrze.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "silesian",
+    "name": {
+      "ja": "シレジア語"
+    },
+    "rank": 2632,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "slavic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender",
+      "case-rich"
+    ],
+    "samples": [
+      {
+        "text": "Witej, jak sie mosz dzisioj?",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mōm sie dobrze, wielge dziynki.",
+        "meaning": {
+          "ja": "元気だよ、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Pyrsk, widzimy sie jutro na placu!",
+        "meaning": {
+          "ja": "じゃあね、明日広場で会おう！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Godŏsz po ślōnsku ze swojōm familijōm w dōma?",
+        "meaning": {
+          "ja": "家で家族とシレジア語を話しますか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dzisioj rano słońce gryfnie świyci na niebie.",
+        "meaning": {
+          "ja": "今朝は太陽が空に美しく輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Bajtle grajōm na placu kole chałpy aż do wieczora.",
+        "meaning": {
+          "ja": "子どもたちは夕方まで家のそばの広場で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kaj je nojbliższo bana do Katowic?",
+        "meaning": {
+          "ja": "カトヴィツェ行きの路面電車は一番近くてどこですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Na niedziela matka warzi rolada z kluskami i modrōm kapustōm.",
+        "meaning": {
+          "ja": "日曜日に母は肉巻きと団子と赤キャベツを料理する。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Wczora cały dziyń loło i wioł zimny wiater.",
+        "meaning": {
+          "ja": "昨日は一日中雨が降り、冷たい風が吹いていた。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dycko rano pija gorōnco kawa przed robotōm.",
+        "meaning": {
+          "ja": "いつも朝、仕事の前に熱いコーヒーを飲む。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Niy wiym, kaj żech położył klucze ôd mieszkanio.",
+        "meaning": {
+          "ja": "アパートの鍵をどこに置いたかわからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Dobro noc, śpij dobrze.",
+        "meaning": {
+          "ja": "おやすみなさい、よく眠ってね。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "tsakonian",
+    "name": {
+      "ja": "ツァコニア語"
+    },
+    "rank": 2633,
+    "tags": [
+      "natlang",
+      "dialect",
+      "ie",
+      "hellenic",
+      "fusional",
+      "svo",
+      "nominative",
+      "grammatical-gender"
+    ],
+    "samples": [
+      {
+        "text": "Καούρ εκάνετε σταν χούρα νάμου!",
+        "meaning": {
+          "ja": "私たちの村へようこそ！"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Καλά αμέρα, πούρ έσι σάμερε;",
+        "meaning": {
+          "ja": "こんにちは、今日は元気？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Καλά έμι, πολλά ευχαριστού.",
+        "meaning": {
+          "ja": "元気です、本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Απόι έσι τσαι πούι πάεις σάμερε;",
+        "meaning": {
+          "ja": "どこの出身で、今日はどこへ行くのですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Εζού αού τα τσακωνικά με το πάππου μι.",
+        "meaning": {
+          "ja": "私は祖父とツァコニア語を話します。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ο ήλιε σάμερε λάμπει πάνω από το βουνέ.",
+        "meaning": {
+          "ja": "今日、太陽が山の上に輝いている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Τα παιδιά παίζουνε έξω από τα κία.",
+        "meaning": {
+          "ja": "子どもたちが家の外で遊んでいる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Τσί θέλεις να φάεις απόψε το βράδυ;",
+        "meaning": {
+          "ja": "今晩は何を食べたいですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Φέρε μι λίγο κρύο νερέ τσαι ζεστέ ψωμί.",
+        "meaning": {
+          "ja": "冷たい水と温かいパンを少し持ってきてください。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Αύρι θα πάμε σταν θάλασσα στο Λεωνίδι.",
+        "meaning": {
+          "ja": "明日、レオニディオの海へ行きます。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Τη νύχτα φυσάει δροσερέ αέρα από τον Πάρνωνα.",
+        "meaning": {
+          "ja": "夜になるとパルノン山から涼しい風が吹いてくる。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Καλά νύχτα, καλέ ύπνε να έχεις.",
+        "meaning": {
+          "ja": "おやすみなさい、良い眠りを。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "jamaican-patois",
+    "name": {
+      "ja": "ジャマイカ・パトワ"
+    },
+    "rank": 2634,
+    "tags": ["natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Wah gwaan mi fren? How yuh deh today?",
+        "meaning": {
+          "ja": "元気かい相棒？今日の調子はどう？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi deh yah, man, everything irie and criss.",
+        "meaning": {
+          "ja": "元気だよ、すべて順調で最高さ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi a go dung a di market fi buy some mango and yam.",
+        "meaning": {
+          "ja": "マンゴーとヤムイモを買いに市場へ行くところだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Unu ready fi nyam some ackee and saltfish dis mawnin?",
+        "meaning": {
+          "ja": "みんな、今朝アキー＆ソルトフィッシュを食べる準備はいい？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Di rain a fall heavy today, so carry yuh umbrella wid yuh.",
+        "meaning": {
+          "ja": "今日は大雨が降っているから、傘を持っていきなよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Mi cyaan find mi house key noweh inna di yard.",
+        "meaning": {
+          "ja": "家の鍵が家の中のどこにも見つからない。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Di likkle pickney dem a play ball outa di street.",
+        "meaning": {
+          "ja": "小さな子どもたちが通りに出てボール遊びをしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Weh yuh a go so early before di sun even rise?",
+        "meaning": {
+          "ja": "太陽も昇らないうちからこんなに早くどこへ行くの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Nuh worry yuhself bout dat, wi wi sort it out tomorrow.",
+        "meaning": {
+          "ja": "そのことは心配しないで、明日解決するから。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Di breeze from di sea feel so nice and cool dis evening.",
+        "meaning": {
+          "ja": "今晩は海からの風がとても涼しくて気持ちいい。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tank yuh nuff fi di help yuh gi mi yesterday.",
+        "meaning": {
+          "ja": "昨日手伝ってくれて本当にありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Walk good, mi fren, wi link up back likkle more.",
+        "meaning": {
+          "ja": "気をつけて帰ってね相棒、また近いうちに会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  },
+  {
+    "id": "krio",
+    "name": {
+      "ja": "クリオ語（シエラレオネ）"
+    },
+    "rank": 2635,
+    "tags": ["natlang", "creole", "isolating", "analytic", "svo", "nominative"],
+    "samples": [
+      {
+        "text": "Kushɛ! Aw di bɔdi tide?",
+        "meaning": {
+          "ja": "こんにちは！今日の調子はどうですか？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Di bɔdi fayn, tɛnki ya.",
+        "meaning": {
+          "ja": "調子いいよ、ありがとう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Usay yu de go so ali dis mɔnin?",
+        "meaning": {
+          "ja": "今朝こんなに早くどこへ行くの？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A de go na makit fɔ bay rɛs ɛn fish.",
+        "meaning": {
+          "ja": "市場にお米と魚を買いに行くところだ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Di pikin dɛm de ple bɔl na di strit.",
+        "meaning": {
+          "ja": "子どもたちが通りでボール遊びをしている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Yu sabi tɔk Krio wit yu fambul dɛm?",
+        "meaning": {
+          "ja": "家族と一緒にクリオ語を話せる？"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Ren de kam ɛvi tide na Fritɔŋ.",
+        "meaning": {
+          "ja": "今日フリータウンでは大雨が降っている。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A dɔn fɔgɛt usay a put mi ki dɛm.",
+        "meaning": {
+          "ja": "鍵をどこに置いたか忘れてしまった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Kam lɛ wi chɔp swit plasas wit rɛs.",
+        "meaning": {
+          "ja": "おいで、おいしいプラサスとご飯を食べよう。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "A nɔ ɔndastand ɔl wetin yu jɛs tɔk.",
+        "meaning": {
+          "ja": "今あなたが言ったことが全部はわからなかった。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Tumara mɔnin wi go waka go na di bich.",
+        "meaning": {
+          "ja": "明日の朝、歩いて海辺へ行くよ。"
+        },
+        "kind": "phrase"
+      },
+      {
+        "text": "Gud nɛt, wi go si bak tumara.",
+        "meaning": {
+          "ja": "おやすみ、また明日会おう。"
+        },
+        "kind": "phrase"
+      }
+    ]
+  }
+]

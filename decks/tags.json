@@ -437,6 +437,102 @@
   "classical": {
     "ja": "古典語・歴史言語"
   },
+  "dialect": {
+    "ja": "方言・地域変種"
+  },
+  "mande": {
+    "ja": "マンデ語族"
+  },
+  "dogon": {
+    "ja": "ドゴン語族"
+  },
+  "chadic": {
+    "ja": "チャド語派"
+  },
+  "omotic": {
+    "ja": "オモ語派"
+  },
+  "egyptian": {
+    "ja": "エジプト語派"
+  },
+  "hellenic": {
+    "ja": "ギリシャ語派"
+  },
+  "armenian": {
+    "ja": "アルメニア語派"
+  },
+  "anatolian": {
+    "ja": "アナトリア語派"
+  },
+  "tocharian": {
+    "ja": "トカラ語派"
+  },
+  "samoyedic": {
+    "ja": "サモエード語派"
+  },
+  "munda": {
+    "ja": "ムンダ語派"
+  },
+  "mon-khmer": {
+    "ja": "モン・クメール語派"
+  },
+  "formosan": {
+    "ja": "台湾諸語"
+  },
+  "philippine": {
+    "ja": "フィリピン語群"
+  },
+  "oceanic": {
+    "ja": "オセアニア語群"
+  },
+  "trans-new-guinea": {
+    "ja": "トランス・ニューギニア語族"
+  },
+  "australian": {
+    "ja": "オーストラリア先住民諸語"
+  },
+  "salishan": {
+    "ja": "セイリッシュ語族"
+  },
+  "mixe-zoquean": {
+    "ja": "ミヘ・ソケ語族"
+  },
+  "chibchan": {
+    "ja": "チブチャ語族"
+  },
+  "pano-tacanan": {
+    "ja": "パノ・タカナ語族"
+  },
+  "tucanoan": {
+    "ja": "トゥカノ語族"
+  },
+  "macro-je": {
+    "ja": "マクロ・ジェ語族"
+  },
+  "mataco-guaicuru": {
+    "ja": "マタコ・グアイクル諸語"
+  },
+  "barbacoan": {
+    "ja": "バルバコア語族"
+  },
+  "jivaroan": {
+    "ja": "ヒバロ語族"
+  },
+  "naduhup": {
+    "ja": "ナドゥフップ語族"
+  },
+  "yuman": {
+    "ja": "ユマ語族"
+  },
+  "chocoan": {
+    "ja": "チョコ語族"
+  },
+  "yanomamic": {
+    "ja": "ヤノマミ語族"
+  },
+  "witotoan": {
+    "ja": "ウィトト語族"
+  },
   "abjad": {
     "ja": "アブジャド"
   },

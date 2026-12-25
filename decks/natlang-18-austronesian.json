@@ -1,0 +1,4982 @@
+[
+  {
+    "id": "alorese",
+    "name": {
+      "ja": "アロール語"
+    },
+    "rank": 2673,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/alor1247",
+    "samples": [
+      {
+        "text": "l'arrα",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w'ulaŋ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tam'alα",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w'ɔtɔ",
+        "meaning": {
+          "ja": "山"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wey",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "αpɛ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k'ɔlɔŋ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m'arrɛŋ",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k'αdžɔ",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔah'ɔ",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w'ɛwɛll''ɛŋ",
+        "meaning": {
+          "ja": "舌"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k'ɔfα",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "atayal",
+    "name": {
+      "ja": "タイヤル語"
+    },
+    "rank": 2703,
+    "tags": ["natlang", "austronesian", "formosan", "ergative", "nominative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/atay1247",
+    "samples": [
+      {
+        "text": "vuyatsin",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qusiyaʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hapuniq",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mintoyan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wacíluŋ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "takaliwak",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kwārahu",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔaßaɣ na tunux",
+        "meaning": {
+          "ja": "髪・毛"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kabahniʔ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ẓaẓúluŋ",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vaihui",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mahantan",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ati",
+    "name": {
+      "ja": "アティ語"
+    },
+    "rank": 2709,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/atii1237",
+    "samples": [
+      {
+        "text": "kadagátan",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "himpon",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bitoʔon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bolan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sapaʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pangánod",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dagɨ́ʔob",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hángin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lángit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kolor dáhon",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daʔit",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pispis",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "babuza",
+    "name": {
+      "ja": "バブサ語"
+    },
+    "rank": 2727,
+    "tags": ["natlang", "austronesian"],
+    "source": "https://glottolog.org/resource/languoid/id/babu1240",
+    "samples": [
+      {
+        "text": "munun geirai",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ai-sat-na-sek",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nipki maxe ya utat",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tuagan-tu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tatimukusha",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buzom no laugu",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tulu hau",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "avankiavoaila",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "huran u geyarin",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balun o bixax",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "montmhatu",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "valak tsu valai",
+        "meaning": {
+          "ja": "良い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bantik",
+    "name": {
+      "ja": "バンティック語"
+    },
+    "rank": 2733,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/bant1286",
+    "samples": [
+      {
+        "text": "malampitey",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulaŋ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "putuŋ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bidu nu Lrangi",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pípihiʔ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tasiʔ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kínasaʔ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kakayuaŋ",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "binaba",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balrei",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "Lrumampang",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laŋiʔ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "basay",
+    "name": {
+      "ja": "バサイ語"
+    },
+    "rank": 2745,
+    "tags": ["natlang", "austronesian", "formosan", "nominative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/basa1287",
+    "samples": [
+      {
+        "text": "baneŋneŋ baki",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "butsan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na:maD",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "c-um-aka-cakay",
+        "meaning": {
+          "ja": "歩く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lanum",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "palabuŋ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kinjijan",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "liuse",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maulan",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sjiupe",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "munaŋin",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vautta",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bolinao",
+    "name": {
+      "ja": "ボリナオ語"
+    },
+    "rank": 2769,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/boli1256",
+    "samples": [
+      {
+        "text": "manokmanok",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bitoʔɨn",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apoy",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rapɨg",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laŋit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gonɨm",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "konaʔ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kimat",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "totolyan",
+        "meaning": {
+          "ja": "耳"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kodor",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋaran",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bali",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "buhi",
+    "name": {
+      "ja": "ブヒノン・ビコール語"
+    },
+    "rank": 2775,
+    "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian", "philippine"],
+    "source": "https://glottolog.org/resource/languoid/id/buhi1243",
+    "samples": [
+      {
+        "text": "kalaˈjo",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bitoˈʔon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "boˈlan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "toˈbiɡ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paŋanoˈron",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "daˈɡat",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔoˈran",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paˈrəs",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔisˈraʔ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔaˈjam",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laˈŋit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baˈjoŋ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bunun",
+    "name": {
+      "ja": "ブヌン語"
+    },
+    "rank": 2781,
+    "tags": ["natlang", "austronesian", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/bunu1267",
+    "samples": [
+      {
+        "text": "b̂intóhan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d̂anom",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tasto hanian",
+        "meaning": {
+          "ja": "昼・日中"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b̂oan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sapos",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "masaŋlav lisav",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kaununkaunun",
+        "meaning": {
+          "ja": "果実"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "niŋʔav",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d̂ehánin",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "koranan",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balivuṣ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bilvaʔan",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "butuanon",
+    "name": {
+      "ja": "ブトゥアノン語"
+    },
+    "rank": 2787,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine"],
+    "source": "https://glottolog.org/resource/languoid/id/butu1244",
+    "samples": [
+      {
+        "text": "buwan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tubig",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bituon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kayo",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "panganod",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dagat",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dawogdog",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hangin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "langgam",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "guwangan",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "langit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gadya",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "hanunoo",
+    "name": {
+      "ja": "ハヌノオ語"
+    },
+    "rank": 2847,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine"],
+    "source": "https://glottolog.org/resource/languoid/id/hanu1241",
+    "samples": [
+      {
+        "text": "p.a.m.g.a.s.a.n",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.a.ŋ.a.n.u.d",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.r.a.h.a.j",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.a.g.a.t",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.g.i.n.ʔ.u.p",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.i.n.t.i.ʔ",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "danúm",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.l.a.g.t.i",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.t.u.r.u.g",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.r.i.k.u.t",
+        "meaning": {
+          "ja": "草"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.u.m.a.ʔ.u.n",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "i.s.d.a.ʔ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "iban",
+    "name": {
+      "ja": "イバン語"
+    },
+    "rank": 2865,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/iban1264",
+    "samples": [
+      {
+        "text": "b.i.n.t.a.ŋ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.l.a.n",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.s.i.k",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "g.u.n.t.u.r",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "r.i.b.u.t",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.a.m.p.o.ŋ",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.i.ʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.j.e.m.e.r.a.i",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.p.i",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.a.ŋ.i.t",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.e.t.a.w.a.ʔ",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "r.e.m.a.ŋ",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ilongot",
+    "name": {
+      "ja": "イロンゴット語"
+    },
+    "rank": 2871,
+    "tags": [
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "philippine",
+      "classifier",
+      "ergative",
+      "nominative",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/ilon1239",
+    "samples": [
+      {
+        "text": "dɨ:num",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gapuy",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pandɨk",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔɨgnay",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔudɨn",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gudung",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngadɨ:n",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔabung",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tawɨn",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bɨ:dɨk",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manuk",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "isinai",
+    "name": {
+      "ja": "イシナイ語"
+    },
+    "rank": 2877,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "ergative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/isin1239",
+    "samples": [
+      {
+        "text": "mantetteyav",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bittuwon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buwen",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "danum",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pangayuwan",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apuy",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "na-in-inop",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dahom",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mantatawa",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dongngeyon",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "savung",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mandiritô",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "itbayat",
+    "name": {
+      "ja": "イヴァタン語"
+    },
+    "rank": 2883,
+    "tags": [
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "philippine",
+      "grammatical-gender",
+      "nominative",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/ivat1242",
+    "samples": [
+      {
+        "text": "mata no hanyit",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miyasasalap",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "karɨmdɨman",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vehan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ranom",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "matabeh",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hapoy",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "savosavong",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "salawsaw",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "masohaw a manyohama",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "misarisari",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pamamahadan",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kanakanavu",
+    "name": {
+      "ja": "カナカナブ語"
+    },
+    "rank": 2901,
+    "tags": ["natlang", "austronesian", "formosan", "polysynthetic", "sov"],
+    "source": "https://glottolog.org/resource/languoid/id/kana1286",
+    "samples": [
+      {
+        "text": "cakəranə tatia",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tamtasai",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "canumu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paraipara",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tapianaŋai",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vuanə",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apulu",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔaapalatə",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vutukulu",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pusu-ʔəcəpə",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taanaasa",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buŋabuŋa",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "kavalan",
+    "name": {
+      "ja": "クバラン語"
+    },
+    "rank": 2913,
+    "tags": ["natlang", "austronesian", "formosan", "classifier", "nominative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/kava1241",
+    "samples": [
+      {
+        "text": "tuban tituhabiʔ",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "burtellan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bu:lán",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "disana pəru:rúʔ",
+        "meaning": {
+          "ja": "果実"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ẓa:núm",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɣa:mál",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rzizing",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "zŭng-zŭng",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "papaʀitan",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔu:ẓán",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "la:nə́m",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ba:riʔ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "muna",
+    "name": {
+      "ja": "ムナ語"
+    },
+    "rank": 2967,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "nominative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/muna1247",
+    "samples": [
+      {
+        "text": "k.a.l.i.p.o.p.o",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.n.u.m.a.n.u",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.o.r.o.n.d.o.h.a",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w.u.l.a",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gʰ.u.n.t.e.l.i",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.i.b.i.t.o",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.a.v.e.a",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.o.gʰ.i.gʰ.i.t.o",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.o.b.u.gʰ.o.u",
+        "meaning": {
+          "ja": "新しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.e.h.i",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "i.f.i",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.o.d.e.d.i.a",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "nias",
+    "name": {
+      "ja": "ニアス語"
+    },
+    "rank": 2973,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "vos"],
+    "source": "https://glottolog.org/resource/languoid/id/nias1242",
+    "samples": [
+      {
+        "text": "i.d.a.n.õ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.l.i.t.õ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.a.w̃.a",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.õ.f.i",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.a.n.u.a",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.a.w.u.o",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.u.h.o.m.b.o",
+        "meaning": {
+          "ja": "飛ぶ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.s.i",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.l.i.ŋ.a",
+        "meaning": {
+          "ja": "耳"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.o.f.o",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.o.l.a.ŋ.i",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.ŋ.a",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "northern-amis",
+    "name": {
+      "ja": "ナタオラン語"
+    },
+    "rank": 2979,
+    "tags": ["natlang", "dialect", "austronesian", "formosan"],
+    "source": "https://glottolog.org/resource/languoid/id/nata1254",
+    "samples": [
+      {
+        "text": "kalipyakpyak",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kələkələŋan",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulað",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nanum",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lamal",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buʡis",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bayuʔ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tapukuʔ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʡuðað",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baliʔ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wacuʔ",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "laðəm",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "paiwan",
+    "name": {
+      "ja": "パイワン語"
+    },
+    "rank": 3009,
+    "tags": ["natlang", "austronesian", "classifier", "evidentiality", "free-order"],
+    "source": "https://glottolog.org/resource/languoid/id/paiw1248",
+    "samples": [
+      {
+        "text": "kaLəvəLəvan",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vitjuqan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qaya-qayam",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qazəməzəmət",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qiɬas",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "zalum",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sapui",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lavək",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vutəqitəqiɬ",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qudjaɬ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qerepes",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tselalaq",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "palauan",
+    "name": {
+      "ja": "パラオ語"
+    },
+    "rank": 3015,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "nominative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/pala1344",
+    "samples": [
+      {
+        "text": "b.i.s.e.b.u.s.e.cʰ",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.l.e.b.e.s.é.i",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.e.r.s.o.e.cʰ",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.i.l",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "o.r.e.o.m.e.l",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.a.o.b",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.t.u.cʰ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.e.cʰ.e.l.e.l.é.u",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "o.cʰ.e.r.cʰ.u.r",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.e.k.e.r.k.a.r.d",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.e.r.u.m.k",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cʰ.e.d.e.l.e.k.é.l.e.k",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pampanga",
+    "name": {
+      "ja": "パンパンガ語"
+    },
+    "rank": 3021,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "ergative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/pamp1243",
+    "samples": [
+      {
+        "text": "danum tabang",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tiup ning angin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dayat malat",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "asan danum",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "búlan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "batuin",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apíq",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sampaga",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maa-ninap",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kildáp",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "banua",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "makiramdam",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pangasinan",
+    "name": {
+      "ja": "パンガシナン語"
+    },
+    "rank": 3027,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/pang1290",
+    "samples": [
+      {
+        "text": "biteuen",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "danom",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "po-ol",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mancocoguep",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dayat",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulaklak",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cakyewan",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lansangan",
+        "meaning": {
+          "ja": "道"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dagem",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kirmat",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tawen",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "papora-hoanya",
+    "name": {
+      "ja": "パポラ・ホアンヤ語"
+    },
+    "rank": 3033,
+    "tags": ["natlang", "austronesian"],
+    "source": "https://glottolog.org/resource/languoid/id/papo1239",
+    "samples": [
+      {
+        "text": "o-tun-chia-li-ma-na",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bun-tap-kan",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lat-pa-lat-pa",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mabisu matul",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lat-lim",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "iah-kan-niⁿ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "matitši a dah",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bu-lan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lat-po",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hamaluⁿgung",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tupak idzak",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "to-lat-lat",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pazeh-kahabu",
+    "name": {
+      "ja": "パゼッヘ語"
+    },
+    "rank": 3039,
+    "tags": ["natlang", "austronesian", "formosan", "nominative"],
+    "source": "https://glottolog.org/resource/languoid/id/kulo1237",
+    "samples": [
+      {
+        "text": "babáu kawás",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ilass",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalom",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hapoi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bintul",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ruzurut",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "awass",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "malapend",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mahatahatan",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rikirik",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tutu:mán",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tulaláʔ",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "puyuma",
+    "name": {
+      "ja": "プユマ語"
+    },
+    "rank": 3051,
+    "tags": ["natlang", "austronesian", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/puyu1239",
+    "samples": [
+      {
+        "text": "vituq̂ə́n",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "aburan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a-tuei",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "raliaban",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taynaynayan",
+        "meaning": {
+          "ja": "母"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apoi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "məlkilkip",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "parkaðuaʔ",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kawikawiʔ",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "təmamayan",
+        "meaning": {
+          "ja": "父"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mandal",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "arangit",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "rapanui",
+    "name": {
+      "ja": "ラパ・ヌイ語"
+    },
+    "rank": 3069,
+    "tags": [
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "oceanic",
+      "polynesian",
+      "nominative",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/rapa1244",
+    "samples": [
+      {
+        "text": "hanua-nua mea",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mahina",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vai-kava",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vaka poe-poe",
+        "meaning": {
+          "ja": "カヌー"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pararaha vaʔe",
+        "meaning": {
+          "ja": "足"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "raʔā",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hetuʔu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tokerau",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vai",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ahi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "paiheŋa",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔaŋataiahi",
+        "meaning": {
+          "ja": "昨日"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "rotuman",
+    "name": {
+      "ja": "ロツマ語"
+    },
+    "rank": 3081,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "oceanic", "polysynthetic", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/rotu1241",
+    "samples": [
+      {
+        "text": "kau-maneʔaŋa",
+        "meaning": {
+          "ja": "友人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔasesekæe",
+        "meaning": {
+          "ja": "虹"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hanua noho",
+        "meaning": {
+          "ja": "村"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tɔnu",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "rɔhi",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fat-manava",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "keleaŋlelei",
+        "meaning": {
+          "ja": "美しい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɔnmɔnu",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hefu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miča-rɔni",
+        "meaning": {
+          "ja": "朝"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sɔsi",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kɔmia",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "saaroa",
+    "name": {
+      "ja": "サアロア語"
+    },
+    "rank": 3087,
+    "tags": ["natlang", "austronesian", "formosan", "classifier", "ergative", "nominative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/saar1237",
+    "samples": [
+      {
+        "text": "ʔacaŋəəraɬa",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "satloum",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulaɬə",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "apouth",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pausasasariri",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔaapalataa",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tənəmə",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "butukuɬo",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vər̃əŋanə",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ki:kiuʔua",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ma:tatusoro",
+        "meaning": {
+          "ja": "眠る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tabaɬiɬa",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "saisiyat",
+    "name": {
+      "ja": "サイシャット語"
+    },
+    "rank": 3099,
+    "tags": ["natlang", "austronesian", "formosan", "classifier", "polysynthetic", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/sais1237",
+    "samples": [
+      {
+        "text": "bintöʔän",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pinalomikas",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kaβkaβæhæL",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔilaŝ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ralom",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔäʔöral",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kominsiʔäl",
+        "meaning": {
+          "ja": "昼・日中"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "wasal",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taLœʔæn",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ralokamaʔ",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "LəmLəm",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ba'iʔ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "sangir",
+    "name": {
+      "ja": "サンギル語"
+    },
+    "rank": 3111,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/sang1336",
+    "samples": [
+      {
+        "text": "buḷang",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "putung",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bituing",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "akeʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sasiʔ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tahiti",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "anging",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "langiʔ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bungang",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "binawa",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "baḷioβang",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "takiahɨʔ",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "seediq",
+    "name": {
+      "ja": "セデック語"
+    },
+    "rank": 3123,
+    "tags": ["natlang", "austronesian", "formosan", "vos"],
+    "source": "https://glottolog.org/resource/languoid/id/taro1264",
+    "samples": [
+      {
+        "text": "chilung timu",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hapunek",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pəŋə́rah",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qsi'aʔ",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qəbəxə́niʔ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "idass",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taqalíwaq",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ceka rabi",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kuzuch",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bgihur",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manakamakan",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "qəcúrux",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "south-marquesan",
+    "name": {
+      "ja": "南マルキーズ語"
+    },
+    "rank": 3153,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "oceanic", "polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/sout2866",
+    "samples": [
+      {
+        "text": "e mata fetu",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e tikaué tai manini",
+        "meaning": {
+          "ja": "ハチ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taha teita nui",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manini taí a e te tikaué",
+        "meaning": {
+          "ja": "蜂蜜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "puaka pií énata",
+        "meaning": {
+          "ja": "馬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "metaki oko",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "oumati",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "úa ú te houpo",
+        "meaning": {
+          "ja": "心臓"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e tumu kaáu",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "maita hateóteó",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "utu moe áki",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tai pi",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "thao",
+    "name": {
+      "ja": "サオ語"
+    },
+    "rank": 3189,
+    "tags": ["natlang", "austronesian", "ergative"],
+    "source": "https://glottolog.org/resource/languoid/id/thao1240",
+    "samples": [
+      {
+        "text": "k.i.l.h.p.u.z",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w.a.z.a.k.a.n",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.u.r.a.z",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.a.z.u.m",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.a.r.u.m.b.u.n",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.n.l.h.u.a.n",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.i.l.h.n.a.c",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.p.u.j",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "q.l.h.u.r.a.n",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "r.u.m.f.a.z",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "pinalhalhuyza wa kakanin",
+        "meaning": {
+          "ja": "果実"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.c.a.c.a.w.a",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tonsea",
+    "name": {
+      "ja": "トンセア語"
+    },
+    "rank": 3204,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/tons1240",
+    "samples": [
+      {
+        "text": "lelo'on",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "layas",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dano",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kila'pong",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "reghes",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "toti",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dangit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "seputna",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tangker",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dadi'na",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "udan",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "engur",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tsou",
+    "name": {
+      "ja": "ツォウ語"
+    },
+    "rank": 3214,
+    "tags": [
+      "natlang",
+      "austronesian",
+      "formosan",
+      "active-stative",
+      "classifier",
+      "polysynthetic",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/tsou1248",
+    "samples": [
+      {
+        "text": "c.o.ŋ.é.o.h.a",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.e.o.h.ʉ",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.k.ʔ.e.ŋ.ʉ.c.a",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cʰ.u.m.u",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.o.i.h.o.c.u",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "c.m.ʉ́.c.m.ʉ",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e.a.z.o.l.i.n",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.u.z.u",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.o.i.n.a.n.a",
+        "meaning": {
+          "ja": "子ども"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.u.e.c.ʉ.ʔ.i.a",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.n.ʉ.e.ʉ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.o.é.p.e",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "yami",
+    "name": {
+      "ja": "タオ語"
+    },
+    "rank": 3244,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "ergative"],
+    "source": "https://glottolog.org/resource/languoid/id/yami1254",
+    "samples": [
+      {
+        "text": "mata no angit",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "asiasi no kayo",
+        "meaning": {
+          "ja": "果実"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "miaṣaṣaláp",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "vu'án",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ranúm",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "riyar",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔacicil wanə́n",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sazowsaw",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "akumi pugapuga",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mabazángbang",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "attaw",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cinalab",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "alangan",
+    "name": {
+      "ja": "アランガン語"
+    },
+    "rank": 3284,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/alan1249",
+    "samples": [
+      {
+        "text": "magiróm",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalugdók",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "buruasan",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "angin",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "agkamangán",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "agpakokok",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kinambaya",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "udán",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "punay",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaran",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "balay",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalukap",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "ampana-togian",
+    "name": {
+      "ja": "アンパナ・トギアン方言"
+    },
+    "rank": 3309,
+    "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/ampa1240",
+    "samples": [
+      {
+        "text": "gɛ̀wⁿɛ́",
+        "meaning": {
+          "ja": "太陽"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gɛ̀nɛ́",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kɔ́gúrɛ́",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kɔ̀jì-dùmbè",
+        "meaning": {
+          "ja": "根"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bìrâwⁿ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nɔ̌:ŋgɔ̀",
+        "meaning": {
+          "ja": "蛇"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tìŋgɔ́",
+        "meaning": {
+          "ja": "木"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɔ̀rɔ̀",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ìnì-gé",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dó:ndó",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ìjɛ́",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ɛ̌:ⁿ-tìyɛ̀",
+        "meaning": {
+          "ja": "舌"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "babuyan",
+    "name": {
+      "ja": "イバタン語（バブヤン方言）"
+    },
+    "rank": 3389,
+    "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian", "philippine"],
+    "source": "https://glottolog.org/resource/languoid/id/babu1242",
+    "samples": [
+      {
+        "text": "bitohen",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bohan",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kanayan",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manomanok",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "asi no kayo",
+        "meaning": {
+          "ja": "果実"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "panorowan",
+        "meaning": {
+          "ja": "手"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kamansasanga",
+        "meaning": {
+          "ja": "歯"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "hanyit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "cimoy",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "demdem",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gorowod",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kahasan",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bau-jagoi-bidayuh",
+    "name": {
+      "ja": "バウ・ジャゴイ・ビダユフ語"
+    },
+    "rank": 3419,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/baub1235",
+    "samples": [
+      {
+        "text": "b.u.r.a.n",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.i.t.a.ŋ",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "o.p.u.i",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.iː.n",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.o.b.a.k",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "r.a.u.t",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.o.s.o.ŋ",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "r.o.ŋ.i.t",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.n.u.k",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.i.j.a.t",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.i.d.i.ŋ.a.h",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.i.k.a.b.u.r",
+        "meaning": {
+          "ja": "飛ぶ"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "bonggi",
+    "name": {
+      "ja": "ボングギ語"
+    },
+    "rank": 3489,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "nominative", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/bong1289",
+    "samples": [
+      {
+        "text": "b.u.a.i.t.n",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.e.i.g",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e.ŋ.aː.r.d.n",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e.ŋ.g.e.n.i.f.i",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.o.l.o.k",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.o.d.o.s",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.o.u.d",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.f.i",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e.m.p.u.t.i.h",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "e.n.s.e.g.a.k",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.a.d.a.k",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.o.h.e.d",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "embaloh",
+    "name": {
+      "ja": "エンバロフ語"
+    },
+    "rank": 3609,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/emba1238",
+    "samples": [
+      {
+        "text": "d.a.n.u.m",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.o.u.r.a.n",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.o.a.ŋ.i.n",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.n.t.u.a.r.i",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "i.n.t.a.r.o.r",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.r.a.n.a.n.a.ŋ",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.a.d.a.r.a.ʔ",
+        "meaning": {
+          "ja": "赤い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.r.o.ŋ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.n.t.a.m.u.a.n",
+        "meaning": {
+          "ja": "黄色い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "i.n.t.a.r.u.m",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.i.l.a.t",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.a.l.a.k",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "irarutu",
+    "name": {
+      "ja": "イラルトゥ語"
+    },
+    "rank": 3696,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/irar1238",
+    "samples": [
+      {
+        "text": "werfun",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fina",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tur",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kararu",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ragt",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sem",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "taje",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nof",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gisie",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "fun",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "errie-fu",
+        "meaning": {
+          "ja": "砂"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nffe",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "mag-anchi-ayta",
+    "name": {
+      "ja": "マグ・アンチ・アイタ語"
+    },
+    "rank": 3813,
+    "tags": [
+      "natlang",
+      "austronesian",
+      "malayo-polynesian",
+      "ergative",
+      "grammatical-gender",
+      "vso"
+    ],
+    "source": "https://glottolog.org/resource/languoid/id/maga1263",
+    "samples": [
+      {
+        "text": "bêtêwên",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lanêm",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nahulilang",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "uran",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ginêm",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kɨnaʔ",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "manok",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "nangitsit",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "langan",
+        "meaning": {
+          "ja": "名前"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bagbag",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulong",
+        "meaning": {
+          "ja": "葉"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kilat",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "pamona",
+    "name": {
+      "ja": "パモナ語"
+    },
+    "rank": 3924,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "polysynthetic", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/pamo1252",
+    "samples": [
+      {
+        "text": "b.e.t.u.ʔ.u",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "w.u.j.a",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.p.u",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.l.a.u.m.b.e",
+        "meaning": {
+          "ja": "緑色"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.ŋ.k.o.n.i",
+        "meaning": {
+          "ja": "食べる"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.o.n.c.i",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.r.a.n.i.n.d.i",
+        "meaning": {
+          "ja": "冷たい"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.ŋ.k.i.t.a",
+        "meaning": {
+          "ja": "見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "g.u.n.d.u",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋ.o.j.u",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.ŋ.i.p.i",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.b.u.j.a",
+        "meaning": {
+          "ja": "白い"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tadyawan",
+    "name": {
+      "ja": "タジャワン語"
+    },
+    "rank": 3976,
+    "tags": ["natlang", "austronesian", "malayo-polynesian"],
+    "source": "https://glottolog.org/resource/languoid/id/tady1237",
+    "samples": [
+      {
+        "text": "bakîkadulumún",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "galaymáy",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lubóng",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulán",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bayâ",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "tagmalâ",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dagát",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dalugdóg",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "makarungyan",
+        "meaning": {
+          "ja": "聞く"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "butakan",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kasngungún",
+        "meaning": {
+          "ja": "黒い"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sagubát",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tboli",
+    "name": {
+      "ja": "トボリ語"
+    },
+    "rank": 3988,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/tbol1240",
+    "samples": [
+      {
+        "text": "ʔɔnuk kɔyuh",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "bulon",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔɔfih",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔuton ʔel",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "blɔtik",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔel",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "mɔhin",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ngaʔ ʔɔnuk",
+        "meaning": {
+          "ja": "卵"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lɔngit",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kulon",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "lɨnos",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔɔhuh",
+        "meaning": {
+          "ja": "犬"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tetun-dili",
+    "name": {
+      "ja": "テトゥン・ディリ語"
+    },
+    "rank": 3994,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/tetu1246",
+    "samples": [
+      {
+        "text": "f.u.l.a.n",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.m.e.r.a.n",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "f.i.t.u.n",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "h.a.ʔ.i",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.a.l.e.a.n",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.a.l.o.a.n",
+        "meaning": {
+          "ja": "雲"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "t.a.s.i",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "n.a.ʔ.a.n",
+        "meaning": {
+          "ja": "魚"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "h.a.n.a.sː.a",
+        "meaning": {
+          "ja": "笑う"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "u.d.a.n",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "k.u.k.u.r",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.n.i.n",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "tiruray",
+    "name": {
+      "ja": "ティルライ語"
+    },
+    "rank": 3996,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "nominative", "vso"],
+    "source": "https://glottolog.org/resource/languoid/id/tiru1241",
+    "samples": [
+      {
+        "text": "reguwas",
+        "meaning": {
+          "ja": "水"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "gitoʔon",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ʔafey",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "labaŋen",
+        "meaning": {
+          "ja": "風"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "keluŋonon",
+        "meaning": {
+          "ja": "夜"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "sekeluŋon",
+        "meaning": {
+          "ja": "森"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "dogot",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "beléyén",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ranaʔ",
+        "meaning": {
+          "ja": "雨"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "kereguŋ",
+        "meaning": {
+          "ja": "雷"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "keʔilawan",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "belintuwaʔ",
+        "meaning": {
+          "ja": "年"
+        },
+        "kind": "word"
+      }
+    ]
+  },
+  {
+    "id": "west-berawan",
+    "name": {
+      "ja": "西ベラワン語"
+    },
+    "rank": 4020,
+    "tags": ["natlang", "austronesian", "malayo-polynesian", "svo"],
+    "source": "https://glottolog.org/resource/languoid/id/west2564",
+    "samples": [
+      {
+        "text": "t.ə.k.ə.b.i.n",
+        "meaning": {
+          "ja": "星"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.l.i.n",
+        "meaning": {
+          "ja": "月"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "d.i.l.i.ʔ",
+        "meaning": {
+          "ja": "海"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "a.p.o.j",
+        "meaning": {
+          "ja": "火"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.i.l.a.i.ʔ",
+        "meaning": {
+          "ja": "空"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "s.a.l.ə.i.ʔ",
+        "meaning": {
+          "ja": "稲妻"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.ə.m.u.l.o.n",
+        "meaning": {
+          "ja": "人"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "ŋ.ə.n.u.p.e.h",
+        "meaning": {
+          "ja": "夢を見る"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "m.a.n.o.ʔ",
+        "meaning": {
+          "ja": "鳥"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "l.a.m.i.n",
+        "meaning": {
+          "ja": "家"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "p.ə.l.o.ŋ.o.j",
+        "meaning": {
+          "ja": "泳ぐ"
+        },
+        "kind": "word"
+      },
+      {
+        "text": "b.u.s.a.ʔ",
+        "meaning": {
+          "ja": "花"
+        },
+        "kind": "word"
+      }
+    ]
+  }
+]
