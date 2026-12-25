@@ -4,7 +4,6 @@
     "name": {
       "ja": "グリーンランド語"
     },
-    "rank": 258,
     "tags": [
       "focus",
       "natlang",
@@ -107,7 +106,6 @@
     "name": {
       "ja": "イヌクティトゥット語"
     },
-    "rank": 259,
     "tags": [
       "focus",
       "natlang",
@@ -211,7 +209,6 @@
     "name": {
       "ja": "ユピック語"
     },
-    "rank": 293,
     "tags": [
       "focus",
       "natlang",
@@ -315,7 +312,6 @@
     "name": {
       "ja": "ナバホ語"
     },
-    "rank": 254,
     "tags": [
       "focus",
       "natlang",
@@ -419,7 +415,6 @@
     "name": {
       "ja": "トリンギット語"
     },
-    "rank": 293,
     "tags": [
       "focus",
       "natlang",
@@ -522,7 +517,6 @@
     "name": {
       "ja": "クリー語"
     },
-    "rank": 294,
     "tags": [
       "focus",
       "natlang",
@@ -626,7 +620,6 @@
     "name": {
       "ja": "オジブウェー語"
     },
-    "rank": 294,
     "tags": [
       "focus",
       "natlang",
@@ -729,7 +722,6 @@
     "name": {
       "ja": "チェロキー語"
     },
-    "rank": 260,
     "tags": [
       "focus",
       "natlang",
@@ -834,7 +826,6 @@
     "name": {
       "ja": "モホーク語"
     },
-    "rank": 295,
     "tags": [
       "focus",
       "natlang",
@@ -937,7 +928,6 @@
     "name": {
       "ja": "ラコタ語"
     },
-    "rank": 295,
     "tags": [
       "focus",
       "natlang",
@@ -1040,7 +1030,6 @@
     "name": {
       "ja": "ナワトル語"
     },
-    "rank": 255,
     "tags": [
       "focus",
       "natlang",
@@ -1142,7 +1131,6 @@
     "name": {
       "ja": "ホピ語"
     },
-    "rank": 295,
     "tags": [
       "focus",
       "natlang",
@@ -1244,7 +1232,6 @@
     "name": {
       "ja": "ユカテク・マヤ語"
     },
-    "rank": 296,
     "tags": [
       "focus",
       "natlang",
@@ -1348,7 +1335,6 @@
     "name": {
       "ja": "キチェ語"
     },
-    "rank": 296,
     "tags": [
       "focus",
       "natlang",
@@ -1451,7 +1437,6 @@
     "name": {
       "ja": "サポテク語"
     },
-    "rank": 296,
     "tags": ["focus", "natlang", "oto-manguean", "analytic", "vso", "nominative", "tonal"],
     "samples": [
       {
@@ -1545,7 +1530,6 @@
     "name": {
       "ja": "ミシュテク語"
     },
-    "rank": 297,
     "tags": [
       "focus",
       "natlang",
@@ -1648,7 +1632,6 @@
     "name": {
       "ja": "ケチュア語"
     },
-    "rank": 193,
     "tags": [
       "focus",
       "natlang",
@@ -1752,7 +1735,6 @@
     "name": {
       "ja": "キチュア語"
     },
-    "rank": 297,
     "tags": [
       "focus",
       "natlang",
@@ -1856,7 +1838,6 @@
     "name": {
       "ja": "アイマラ語"
     },
-    "rank": 257,
     "tags": [
       "focus",
       "natlang",
@@ -1959,7 +1940,6 @@
     "name": {
       "ja": "グアラニー語"
     },
-    "rank": 256,
     "tags": [
       "focus",
       "natlang",
@@ -2061,7 +2041,6 @@
     "name": {
       "ja": "ニェエンガトゥ語"
     },
-    "rank": 298,
     "tags": [
       "focus",
       "natlang",
@@ -2163,7 +2142,6 @@
     "name": {
       "ja": "マプチェ語"
     },
-    "rank": 298,
     "tags": [
       "focus",
       "natlang",
@@ -2266,7 +2244,6 @@
     "name": {
       "ja": "ワユ語"
     },
-    "rank": 298,
     "tags": [
       "focus",
       "natlang",
@@ -2368,7 +2345,6 @@
     "name": {
       "ja": "ガリフナ語"
     },
-    "rank": 299,
     "tags": [
       "focus",
       "natlang",
@@ -2470,7 +2446,6 @@
     "name": {
       "ja": "ヒシュカリヤナ語"
     },
-    "rank": 299,
     "tags": ["focus", "natlang", "cariban", "agglutinative", "ovs", "nominative", "polypersonal"],
     "samples": [
       {
@@ -2564,7 +2539,6 @@
     "name": {
       "ja": "ズニ語"
     },
-    "rank": 299,
     "tags": ["focus", "natlang", "isolate", "agglutinative", "sov", "nominative"],
     "samples": [
       {
@@ -2658,7 +2632,6 @@
     "name": {
       "ja": "ハイチ語"
     },
-    "rank": 261,
     "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
     "samples": [
       {
@@ -2752,7 +2725,6 @@
     "name": {
       "ja": "パピアメント語"
     },
-    "rank": 300,
     "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative", "tonal"],
     "samples": [
       {
@@ -2846,7 +2818,6 @@
     "name": {
       "ja": "スラナン語"
     },
-    "rank": 300,
     "tags": ["focus", "natlang", "creole", "isolating", "analytic", "svo", "nominative"],
     "samples": [
       {

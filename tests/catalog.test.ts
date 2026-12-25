@@ -52,6 +52,7 @@ describe("content integrity", () => {
     }
     const natlangs = db.entries.filter((e) => e.tags.includes("natlang"));
     expect(natlangs.length).toBeGreaterThanOrEqual(1700);
+    expect(natlangs.every((e) => e.rank === undefined)).toBe(true);
     const classical = natlangs.filter((e) => e.tags.includes("classical"));
     expect(classical.length).toBeGreaterThanOrEqual(55);
     const dialects = natlangs.filter((e) => e.tags.includes("dialect"));
@@ -107,6 +108,13 @@ describe("content integrity", () => {
     expect(() => validate([input, { ...input, id: "second", name: { ja: "other" } }])).toThrow();
     expect(() => validate([{ ...input, name: { en: "X" } }])).toThrow();
     expect(() => validate([{ ...input, tags: ["missing"] }])).toThrow();
+    expect(() =>
+      validate([{ ...input, id: "ranked-nat", name: { ja: "demo" }, rank: 10, tags: ["natlang"] }]),
+    ).toThrow();
+    const { rank: _omitted, ...unranked } = input;
+    expect(
+      validate([{ ...unranked, id: "unranked-nat", name: { ja: "demo" }, tags: ["natlang"] }]),
+    ).toHaveLength(1);
   });
   it("the example can be dropped into the collection, but misaligned commands cannot", () => {
     expect(validate(example)).toHaveLength(1);

@@ -4,7 +4,6 @@
     "name": {
       "ja": "ヒンディー語"
     },
-    "rank": 55,
     "tags": [
       "focus",
       "natlang",
@@ -108,7 +107,6 @@
     "name": {
       "ja": "ウルドゥー語"
     },
-    "rank": 194,
     "tags": [
       "focus",
       "natlang",
@@ -213,7 +211,6 @@
     "name": {
       "ja": "ベンガル語"
     },
-    "rank": 167,
     "tags": [
       "focus",
       "natlang",
@@ -317,7 +314,6 @@
     "name": {
       "ja": "パンジャーブ語"
     },
-    "rank": 239,
     "tags": [
       "focus",
       "natlang",
@@ -422,7 +418,6 @@
     "name": {
       "ja": "マラーティー語"
     },
-    "rank": 240,
     "tags": [
       "focus",
       "natlang",
@@ -526,7 +521,6 @@
     "name": {
       "ja": "グジャラート語"
     },
-    "rank": 241,
     "tags": [
       "focus",
       "natlang",
@@ -630,7 +624,6 @@
     "name": {
       "ja": "ネパール語"
     },
-    "rank": 242,
     "tags": ["focus", "natlang", "ie", "indo-aryan", "fusional", "sov", "ergative", "abugida"],
     "samples": [
       {
@@ -724,7 +717,6 @@
     "name": {
       "ja": "シンハラ語"
     },
-    "rank": 243,
     "tags": ["focus", "natlang", "ie", "indo-aryan", "fusional", "sov", "nominative", "abugida"],
     "samples": [
       {
@@ -818,7 +810,6 @@
     "name": {
       "ja": "ディベヒ語"
     },
-    "rank": 272,
     "tags": ["focus", "natlang", "ie", "indo-aryan", "fusional", "sov", "nominative", "rtl"],
     "samples": [
       {
@@ -912,7 +903,6 @@
     "name": {
       "ja": "カシミール語"
     },
-    "rank": 273,
     "tags": [
       "focus",
       "natlang",
@@ -1018,7 +1008,6 @@
     "name": {
       "ja": "サンスクリット"
     },
-    "rank": 208,
     "tags": [
       "focus",
       "natlang",
@@ -1125,7 +1114,6 @@
     "name": {
       "ja": "タミル語"
     },
-    "rank": 169,
     "tags": [
       "focus",
       "natlang",
@@ -1228,7 +1216,6 @@
     "name": {
       "ja": "テルグ語"
     },
-    "rank": 236,
     "tags": [
       "focus",
       "natlang",
@@ -1331,7 +1318,6 @@
     "name": {
       "ja": "カンナダ語"
     },
-    "rank": 237,
     "tags": [
       "focus",
       "natlang",
@@ -1434,7 +1420,6 @@
     "name": {
       "ja": "マラヤーラム語"
     },
-    "rank": 238,
     "tags": [
       "focus",
       "natlang",
@@ -1537,7 +1522,6 @@
     "name": {
       "ja": "ブラーフイー語"
     },
-    "rank": 273,
     "tags": ["focus", "natlang", "dravidian", "agglutinative", "sov", "nominative", "case-rich"],
     "samples": [
       {
@@ -1631,7 +1615,6 @@
     "name": {
       "ja": "サンターリー語"
     },
-    "rank": 273,
     "tags": [
       "focus",
       "natlang",
@@ -1733,7 +1716,6 @@
     "name": {
       "ja": "カシ語"
     },
-    "rank": 274,
     "tags": [
       "focus",
       "natlang",
@@ -1836,7 +1818,6 @@
     "name": {
       "ja": "ブルシャスキー語"
     },
-    "rank": 274,
     "tags": [
       "focus",
       "natlang",

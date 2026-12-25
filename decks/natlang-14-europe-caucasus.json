@@ -4,7 +4,6 @@
     "name": {
       "ja": "エラム語"
     },
-    "rank": 2653,
     "tags": ["natlang", "classical", "isolate"],
     "source": "https://glottolog.org/resource/languoid/id/elam1244",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "中期オランダ語"
     },
-    "rank": 2659,
     "tags": ["natlang", "classical", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/midd1321",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "中高ドイツ語"
     },
-    "rank": 2665,
     "tags": ["natlang", "classical", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/midd1343",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "古フリジア語"
     },
-    "rank": 2689,
     "tags": ["natlang", "classical", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/oldf1241",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "古ザクセン語"
     },
-    "rank": 2695,
     "tags": ["natlang", "classical", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/olds1250",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "アグール語"
     },
-    "rank": 2725,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/aghu1253",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "アンディ語"
     },
-    "rank": 2731,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/andi1255",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "アルチ語"
     },
-    "rank": 2749,
     "tags": ["natlang", "caucasian", "evidentiality", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/arch1244",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "アルーマニア語"
     },
-    "rank": 2755,
     "tags": ["natlang", "ie", "romance", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/arom1237",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "バグバリ語"
     },
-    "rank": 2779,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bagv1239",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "バツ語"
     },
-    "rank": 2815,
     "tags": ["natlang", "caucasian", "evidentiality", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bats1242",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "ベラルーシ語"
     },
-    "rank": 2827,
     "tags": ["natlang", "ie", "slavic", "free-order", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/bela1254",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "ベジタ語"
     },
-    "rank": 2833,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bezh1248",
     "samples": [
@@ -1239,7 +1226,6 @@
     "name": {
       "ja": "ボトリフ語"
     },
-    "rank": 2845,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/botl1242",
     "samples": [
@@ -1334,7 +1320,6 @@
     "name": {
       "ja": "ブドゥフ語"
     },
-    "rank": 2857,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/budu1248",
     "samples": [
@@ -1429,7 +1414,6 @@
     "name": {
       "ja": "チャマラル語"
     },
-    "rank": 2881,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/cham1309",
     "samples": [
@@ -1524,7 +1508,6 @@
     "name": {
       "ja": "チラグ語"
     },
-    "rank": 2893,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/chir1284",
     "samples": [
@@ -1619,7 +1602,6 @@
     "name": {
       "ja": "教会スラヴ語"
     },
-    "rank": 2905,
     "tags": ["natlang", "ie", "slavic"],
     "source": "https://glottolog.org/resource/languoid/id/chur1257",
     "samples": [
@@ -1714,7 +1696,6 @@
     "name": {
       "ja": "クロアチア語"
     },
-    "rank": 2917,
     "tags": ["natlang", "dialect", "ie", "slavic"],
     "source": "https://glottolog.org/resource/languoid/id/croa1245",
     "samples": [
@@ -1809,7 +1790,6 @@
     "name": {
       "ja": "ラトガリア語"
     },
-    "rank": 2977,
     "tags": ["natlang", "dialect", "ie"],
     "source": "https://glottolog.org/resource/languoid/id/east2282",
     "samples": [
@@ -1904,7 +1884,6 @@
     "name": {
       "ja": "東アルメニア語"
     },
-    "rank": 2989,
     "tags": [
       "natlang",
       "ie",
@@ -2007,7 +1986,6 @@
     "name": {
       "ja": "牧地マリ語"
     },
-    "rank": 2995,
     "tags": ["natlang", "uralic", "finno-ugric"],
     "source": "https://glottolog.org/resource/languoid/id/east2328",
     "samples": [
@@ -2102,7 +2080,6 @@
     "name": {
       "ja": "東イディッシュ語"
     },
-    "rank": 3019,
     "tags": ["natlang", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/east2295",
     "samples": [
@@ -2197,7 +2174,6 @@
     "name": {
       "ja": "エルヴダーレン語"
     },
-    "rank": 3025,
     "tags": ["natlang", "dialect", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/elfd1234",
     "samples": [
@@ -2292,7 +2268,6 @@
     "name": {
       "ja": "エミリア語"
     },
-    "rank": 3031,
     "tags": ["natlang", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/emil1241",
     "samples": [
@@ -2387,7 +2362,6 @@
     "name": {
       "ja": "エルジャ語"
     },
-    "rank": 3037,
     "tags": ["natlang", "uralic", "finno-ugric", "case-rich", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/erzy1239",
     "samples": [
@@ -2482,7 +2456,6 @@
     "name": {
       "ja": "フリウリ語"
     },
-    "rank": 3049,
     "tags": ["natlang", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/friu1240",
     "samples": [
@@ -2577,7 +2550,6 @@
     "name": {
       "ja": "ゲグ方言"
     },
-    "rank": 3067,
     "tags": ["natlang", "dialect", "ie", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/gheg1238",
     "samples": [
@@ -2672,7 +2644,6 @@
     "name": {
       "ja": "ゴドベリ語"
     },
-    "rank": 3073,
     "tags": ["natlang", "caucasian", "evidentiality", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ghod1238",
     "samples": [
@@ -2767,7 +2738,6 @@
     "name": {
       "ja": "ヒヌフ語"
     },
-    "rank": 3121,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/hinu1240",
     "samples": [
@@ -2862,7 +2832,6 @@
     "name": {
       "ja": "フルソ語"
     },
-    "rank": 3145,
     "tags": ["natlang", "isolate", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/hrus1242",
     "samples": [
@@ -2957,7 +2926,6 @@
     "name": {
       "ja": "フンズィブ語"
     },
-    "rank": 3151,
     "tags": [
       "natlang",
       "caucasian",
@@ -3061,7 +3029,6 @@
     "name": {
       "ja": "イングリア語"
     },
-    "rank": 3167,
     "tags": ["natlang", "uralic", "finno-ugric", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/ingr1248",
     "samples": [
@@ -3156,7 +3123,6 @@
     "name": {
       "ja": "イングーシ語"
     },
-    "rank": 3172,
     "tags": [
       "natlang",
       "caucasian",
@@ -3259,7 +3225,6 @@
     "name": {
       "ja": "イストロ・ルーマニア語"
     },
-    "rank": 3182,
     "tags": ["natlang", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/istr1245",
     "samples": [
@@ -3354,7 +3319,6 @@
     "name": {
       "ja": "カバルダ語"
     },
-    "rank": 3232,
     "tags": ["natlang", "caucasian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kaba1278",
     "samples": [
@@ -3449,7 +3413,6 @@
     "name": {
       "ja": "カジュタク語"
     },
-    "rank": 3237,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/kajt1238",
     "samples": [
@@ -3544,7 +3507,6 @@
     "name": {
       "ja": "カンヴィリ方言"
     },
-    "rank": 3247,
     "tags": ["natlang", "dialect", "ie"],
     "source": "https://glottolog.org/resource/languoid/id/kamv1242",
     "samples": [
@@ -3639,7 +3601,6 @@
     "name": {
       "ja": "カラタ語"
     },
-    "rank": 3272,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/kara1474",
     "samples": [
@@ -3734,7 +3695,6 @@
     "name": {
       "ja": "ハンティ語"
     },
-    "rank": 3282,
     "tags": ["natlang", "uralic", "finno-ugric", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/khan1273",
     "samples": [
@@ -3829,7 +3789,6 @@
     "name": {
       "ja": "ヒナルク語"
     },
-    "rank": 3312,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/khin1240",
     "samples": [
@@ -3924,7 +3883,6 @@
     "name": {
       "ja": "フバルシ語"
     },
-    "rank": 3327,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/khva1239",
     "samples": [
@@ -4019,7 +3977,6 @@
     "name": {
       "ja": "キルディン・サーミ語"
     },
-    "rank": 3332,
     "tags": ["natlang", "uralic"],
     "source": "https://glottolog.org/resource/languoid/id/kild1236",
     "samples": [
@@ -4114,7 +4071,6 @@
     "name": {
       "ja": "コミ・ペルミャク語"
     },
-    "rank": 3352,
     "tags": ["natlang", "uralic", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/komi1269",
     "samples": [
@@ -4209,7 +4165,6 @@
     "name": {
       "ja": "コミ・ジリエーン語"
     },
-    "rank": 3357,
     "tags": ["natlang", "uralic", "evidentiality", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/komi1268",
     "samples": [
@@ -4304,7 +4259,6 @@
     "name": {
       "ja": "クリツ語"
     },
-    "rank": 3377,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kryt1240",
     "samples": [
@@ -4399,7 +4353,6 @@
     "name": {
       "ja": "クバチ語"
     },
-    "rank": 3382,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/kuba1248",
     "samples": [
@@ -4494,7 +4447,6 @@
     "name": {
       "ja": "クスンダ語"
     },
-    "rank": 3402,
     "tags": ["natlang", "isolate", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kusu1250",
     "samples": [
@@ -4589,7 +4541,6 @@
     "name": {
       "ja": "ラク語"
     },
-    "rank": 3417,
     "tags": ["natlang", "caucasian", "case-rich", "ergative", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/lakk1252",
     "samples": [
@@ -4684,7 +4635,6 @@
     "name": {
       "ja": "レズギ語"
     },
-    "rank": 3427,
     "tags": ["natlang", "caucasian", "case-rich", "ergative", "evidentiality", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/lezg1247",
     "samples": [
@@ -4779,7 +4729,6 @@
     "name": {
       "ja": "リグリア語"
     },
-    "rank": 3432,
     "tags": ["natlang", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/ligu1248",
     "samples": [
@@ -4874,7 +4823,6 @@
     "name": {
       "ja": "低地ソルブ語"
     },
-    "rank": 3437,
     "tags": ["natlang", "ie", "slavic"],
     "source": "https://glottolog.org/resource/languoid/id/lowe1385",
     "samples": [
@@ -4969,7 +4917,6 @@
     "name": {
       "ja": "マケドニア語"
     },
-    "rank": 3452,
     "tags": ["natlang", "ie", "slavic", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/mace1250",
     "samples": [
@@ -5064,7 +5011,6 @@
     "name": {
       "ja": "現代ギリシア語"
     },
-    "rank": 3482,
     "tags": ["natlang", "ie", "hellenic", "free-order", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/mode1248",
     "samples": [
@@ -5159,7 +5105,6 @@
     "name": {
       "ja": "ガナサン語"
     },
-    "rank": 3532,
     "tags": ["natlang", "uralic", "samoyedic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ngan1291",
     "samples": [
@@ -5254,7 +5199,6 @@
     "name": {
       "ja": "ダルギン語"
     },
-    "rank": 3547,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/darg1241",
     "samples": [
@@ -5349,7 +5293,6 @@
     "name": {
       "ja": "アフバフ語"
     },
-    "rank": 3552,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/akhv1239",
     "samples": [
@@ -5444,7 +5387,6 @@
     "name": {
       "ja": "マンシ語"
     },
-    "rank": 3582,
     "tags": ["natlang", "uralic", "finno-ugric", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mans1258",
     "samples": [
@@ -5539,7 +5481,6 @@
     "name": {
       "ja": "トスク方言"
     },
-    "rank": 3592,
     "tags": ["natlang", "dialect", "ie", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/tosk1239",
     "samples": [
@@ -5634,7 +5575,6 @@
     "name": {
       "ja": "ブークモール"
     },
-    "rank": 3607,
     "tags": ["natlang", "dialect", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/norw1259",
     "samples": [
@@ -5729,7 +5669,6 @@
     "name": {
       "ja": "ニーノシュク"
     },
-    "rank": 3612,
     "tags": ["natlang", "dialect", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/norw1262",
     "samples": [
@@ -5824,7 +5763,6 @@
     "name": {
       "ja": "古カタルーニャ語"
     },
-    "rank": 3637,
     "tags": ["natlang", "dialect", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/oldc1251",
     "samples": [
@@ -5919,7 +5857,6 @@
     "name": {
       "ja": "ギリシア語ポントス方言"
     },
-    "rank": 3664,
     "tags": ["natlang", "dialect", "ie", "hellenic"],
     "source": "https://glottolog.org/resource/languoid/id/pont1253",
     "samples": [
@@ -6014,7 +5951,6 @@
     "name": {
       "ja": "プロヴァンス語"
     },
-    "rank": 3668,
     "tags": ["natlang", "dialect", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/prov1235",
     "samples": [
@@ -6109,7 +6045,6 @@
     "name": {
       "ja": "ルトゥル語"
     },
-    "rank": 3680,
     "tags": ["natlang", "caucasian", "evidentiality", "grammatical-gender", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/rutu1240",
     "samples": [
@@ -6204,7 +6139,6 @@
     "name": {
       "ja": "セリクプ語"
     },
-    "rank": 3692,
     "tags": ["natlang", "uralic", "samoyedic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/selk1253",
     "samples": [
@@ -6299,7 +6233,6 @@
     "name": {
       "ja": "セルビア・クロアチア語"
     },
-    "rank": 3698,
     "tags": ["natlang", "ie", "slavic", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/sout1528",
     "samples": [
@@ -6394,7 +6327,6 @@
     "name": {
       "ja": "ションペン語"
     },
-    "rank": 3710,
     "tags": ["natlang", "isolate", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/shom1245",
     "samples": [
@@ -6489,7 +6421,6 @@
     "name": {
       "ja": "スロバキア語"
     },
-    "rank": 3716,
     "tags": ["natlang", "ie", "slavic"],
     "source": "https://glottolog.org/resource/languoid/id/slov1269",
     "samples": [
@@ -6584,7 +6515,6 @@
     "name": {
       "ja": "スロベニア語"
     },
-    "rank": 3719,
     "tags": ["natlang", "ie", "slavic", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/slov1268",
     "samples": [
@@ -6679,7 +6609,6 @@
     "name": {
       "ja": "タバサラン語"
     },
-    "rank": 3749,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/taba1259",
     "samples": [
@@ -6774,7 +6703,6 @@
     "name": {
       "ja": "クチャ語"
     },
-    "rank": 3764,
     "tags": ["natlang", "ie"],
     "source": "https://glottolog.org/resource/languoid/id/tokh1243",
     "samples": [
@@ -6869,7 +6797,6 @@
     "name": {
       "ja": "ブルトン語トレゴール方言"
     },
-    "rank": 3770,
     "tags": ["natlang", "dialect", "ie", "celtic"],
     "source": "https://glottolog.org/resource/languoid/id/treg1244",
     "samples": [
@@ -6964,7 +6891,6 @@
     "name": {
       "ja": "ツァフル語"
     },
-    "rank": 3773,
     "tags": ["natlang", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/tsak1249",
     "samples": [
@@ -7059,7 +6985,6 @@
     "name": {
       "ja": "ツェズ語"
     },
-    "rank": 3776,
     "tags": ["natlang", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dido1241",
     "samples": [
@@ -7154,7 +7079,6 @@
     "name": {
       "ja": "ツンドラ・ネネツ語"
     },
-    "rank": 3785,
     "tags": ["natlang", "uralic", "samoyedic", "case-rich", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nene1249",
     "samples": [
@@ -7249,7 +7173,6 @@
     "name": {
       "ja": "ウディ語"
     },
-    "rank": 3791,
     "tags": ["natlang", "caucasian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/udii1243",
     "samples": [
@@ -7344,7 +7267,6 @@
     "name": {
       "ja": "ウドムルト語"
     },
-    "rank": 3797,
     "tags": ["natlang", "uralic", "case-rich", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/udmu1245",
     "samples": [
@@ -7439,7 +7361,6 @@
     "name": {
       "ja": "ワロン語"
     },
-    "rank": 3806,
     "tags": ["natlang", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/wall1255",
     "samples": [
@@ -7534,7 +7455,6 @@
     "name": {
       "ja": "アディゲ語"
     },
-    "rank": 3809,
     "tags": ["natlang", "caucasian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/adyg1241",
     "samples": [
@@ -7629,7 +7549,6 @@
     "name": {
       "ja": "ヘムシン方言"
     },
-    "rank": 3818,
     "tags": ["natlang", "dialect", "ie", "armenian", "evidentiality", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/homs1234",
     "samples": [
@@ -7724,7 +7643,6 @@
     "name": {
       "ja": "アプリアン・カラブリアン・グレーク語"
     },
-    "rank": 3848,
     "tags": ["natlang", "ie", "hellenic"],
     "source": "https://glottolog.org/resource/languoid/id/apul1236",
     "samples": [
@@ -7819,7 +7737,6 @@
     "name": {
       "ja": "カッパドシアン・グレーク語"
     },
-    "rank": 3884,
     "tags": ["natlang", "ie", "hellenic"],
     "source": "https://glottolog.org/resource/languoid/id/capp1239",
     "samples": [
@@ -7914,7 +7831,6 @@
     "name": {
       "ja": "ダルギン語（クダシャル方言）"
     },
-    "rank": 3911,
     "tags": ["natlang", "dialect", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/cuda1238",
     "samples": [
@@ -8009,7 +7925,6 @@
     "name": {
       "ja": "クイプリオト・グレーク語"
     },
-    "rank": 3914,
     "tags": ["natlang", "ie", "hellenic"],
     "source": "https://glottolog.org/resource/languoid/id/cypr1249",
     "samples": [
@@ -8104,7 +8019,6 @@
     "name": {
       "ja": "イカリ方言"
     },
-    "rank": 3933,
     "tags": ["natlang", "dialect", "caucasian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/icar1234",
     "samples": [
@@ -8199,7 +8113,6 @@
     "name": {
       "ja": "ルトゥル語（イクスレコ・ムクスレク方言）"
     },
-    "rank": 3939,
     "tags": ["natlang", "dialect", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/ixre1238",
     "samples": [
@@ -8294,7 +8207,6 @@
     "name": {
       "ja": "レズギ語（クバ方言）"
     },
-    "rank": 4001,
     "tags": ["natlang", "dialect", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/quba1246",
     "samples": [
@@ -8389,7 +8301,6 @@
     "name": {
       "ja": "リヴォニア語（サラカ・リヴォニアン方言）"
     },
-    "rank": 4009,
     "tags": ["natlang", "dialect", "uralic", "finno-ugric"],
     "source": "https://glottolog.org/resource/languoid/id/east2326",
     "samples": [
@@ -8484,7 +8395,6 @@
     "name": {
       "ja": "トハリアン・ア語"
     },
-    "rank": 4035,
     "tags": ["natlang", "ie"],
     "source": "https://glottolog.org/resource/languoid/id/tokh1242",
     "samples": [
@@ -8579,7 +8489,6 @@
     "name": {
       "ja": "ダルギン語（ウラシャ方言）"
     },
-    "rank": 4038,
     "tags": ["natlang", "dialect", "caucasian"],
     "source": "https://glottolog.org/resource/languoid/id/urax1238",
     "samples": [
@@ -8674,7 +8583,6 @@
     "name": {
       "ja": "ヴァンネタイス語"
     },
-    "rank": 4039,
     "tags": ["natlang", "ie", "celtic"],
     "source": "https://glottolog.org/resource/languoid/id/vann1244",
     "samples": [

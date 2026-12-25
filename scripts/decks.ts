@@ -15,7 +15,9 @@ for (const file of files) {
   rows.push(...data);
 }
 const deck = validate(rows);
-const catalog = deck.map(({ name, id, tags, rank }) => ({ name, id, tags, rank }));
+const catalog = deck.map(({ name, id, tags, rank }) =>
+  rank === undefined ? { name, id, tags } : { name, id, tags, rank },
+);
 const count = deck.reduce((n, l) => n + l.samples.length, 0);
 await mkdir("generated", { recursive: true });
 const { body, manifest } = pack(deck);

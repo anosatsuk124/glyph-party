@@ -4,7 +4,6 @@
     "name": {
       "ja": "アラビア語サハラ方言"
     },
-    "rank": 2663,
     "tags": ["natlang", "dialect", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/alge1240",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "タイサカ・マダガスカル語"
     },
-    "rank": 2669,
     "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/anta1261",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "アンタンカラナ・マダガスカル語"
     },
-    "rank": 2675,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/anta1255",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "アルゴッバ語"
     },
-    "rank": 2681,
     "tags": ["natlang", "afroasiatic", "semitic", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/argo1244",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "バデ語"
     },
-    "rank": 2693,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/bade1248",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "バギルミ語"
     },
-    "rank": 2699,
     "tags": ["natlang", "nilo-saharan", "nominative", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/bagi1246",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "バンギメ語"
     },
-    "rank": 2717,
     "tags": ["natlang", "isolate", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bang1363",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "バタ語"
     },
-    "rank": 2735,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/bata1314",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "ボガ語"
     },
-    "rank": 2753,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/boga1251",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "ボレ語"
     },
-    "rank": 2765,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/nucl1695",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "ブドゥマ語"
     },
-    "rank": 2777,
     "tags": ["natlang", "afroasiatic", "chadic", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/budu1265",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "ブワル語"
     },
-    "rank": 2795,
     "tags": ["natlang", "afroasiatic", "chadic", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/buwa1243",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "中央カヌリ語"
     },
-    "rank": 2801,
     "tags": ["natlang", "nilo-saharan", "case-rich", "ergative", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/cent2050",
     "samples": [
@@ -1239,7 +1226,6 @@
     "name": {
       "ja": "アラビア語チャド方言"
     },
-    "rank": 2807,
     "tags": ["natlang", "dialect", "afroasiatic", "semitic", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/chad1249",
     "samples": [
@@ -1334,7 +1320,6 @@
     "name": {
       "ja": "チボク語"
     },
-    "rank": 2819,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/ciba1236",
     "samples": [
@@ -1429,7 +1414,6 @@
     "name": {
       "ja": "タア語"
     },
-    "rank": 2825,
     "tags": ["natlang", "khoisan", "click", "grammatical-gender", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/huaa1248",
     "samples": [
@@ -1524,7 +1508,6 @@
     "name": {
       "ja": "フル語"
     },
-    "rank": 2855,
     "tags": ["natlang", "nilo-saharan", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/furr1244",
     "samples": [
@@ -1619,7 +1602,6 @@
     "name": {
       "ja": "ゴエマイ語"
     },
-    "rank": 2861,
     "tags": ["natlang", "afroasiatic", "chadic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/goem1240",
     "samples": [
@@ -1714,7 +1696,6 @@
     "name": {
       "ja": "ハヅァ語"
     },
-    "rank": 2903,
     "tags": ["natlang", "isolate", "grammatical-gender", "nominative", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/hadz1240",
     "samples": [
@@ -1809,7 +1790,6 @@
     "name": {
       "ja": "ハラリ語"
     },
-    "rank": 2909,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/hara1271",
     "samples": [
@@ -1904,7 +1884,6 @@
     "name": {
       "ja": "アラビア語ハッサニア方言"
     },
-    "rank": 2915,
     "tags": ["natlang", "dialect", "afroasiatic", "semitic", "grammatical-gender", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/hass1238",
     "samples": [
@@ -1999,7 +1978,6 @@
     "name": {
       "ja": "イラク語"
     },
-    "rank": 2927,
     "tags": [
       "natlang",
       "afroasiatic",
@@ -2103,7 +2081,6 @@
     "name": {
       "ja": "カネンブ語"
     },
-    "rank": 2957,
     "tags": ["natlang", "nilo-saharan", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kane1243",
     "samples": [
@@ -2198,7 +2175,6 @@
     "name": {
       "ja": "ソッド語"
     },
-    "rank": 2969,
     "tags": ["natlang", "afroasiatic", "semitic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kist1241",
     "samples": [
@@ -2293,7 +2269,6 @@
     "name": {
       "ja": "コイラ・チーニ語"
     },
-    "rank": 2981,
     "tags": ["natlang", "nilo-saharan", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/koyr1240",
     "samples": [
@@ -2388,7 +2363,6 @@
     "name": {
       "ja": "マファ語"
     },
-    "rank": 2993,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/mafa1239",
     "samples": [
@@ -2483,7 +2457,6 @@
     "name": {
       "ja": "マンガ・カヌリ語"
     },
-    "rank": 3011,
     "tags": ["natlang", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/mang1399",
     "samples": [
@@ -2578,7 +2551,6 @@
     "name": {
       "ja": "マルギ語"
     },
-    "rank": 3029,
     "tags": ["natlang", "afroasiatic", "chadic", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/marg1265",
     "samples": [
@@ -2673,7 +2645,6 @@
     "name": {
       "ja": "マッサ語"
     },
-    "rank": 3035,
     "tags": ["natlang", "afroasiatic", "chadic", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/masa1322",
     "samples": [
@@ -2768,7 +2739,6 @@
     "name": {
       "ja": "ミシップ語"
     },
-    "rank": 3047,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/mish1244",
     "samples": [
@@ -2863,7 +2833,6 @@
     "name": {
       "ja": "ナマ語"
     },
-    "rank": 3065,
     "tags": ["natlang", "khoisan", "click", "grammatical-gender", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/nama1264",
     "samples": [
@@ -2958,7 +2927,6 @@
     "name": {
       "ja": "ナラ語"
     },
-    "rank": 3071,
     "tags": ["natlang", "isolate", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/nara1262",
     "samples": [
@@ -3053,7 +3021,6 @@
     "name": {
       "ja": "ンガス語"
     },
-    "rank": 3077,
     "tags": ["natlang", "afroasiatic", "chadic", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/ngas1240",
     "samples": [
@@ -3148,7 +3115,6 @@
     "name": {
       "ja": "ンギジム語"
     },
-    "rank": 3083,
     "tags": ["natlang", "afroasiatic", "chadic", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/ngiz1242",
     "samples": [
@@ -3243,7 +3209,6 @@
     "name": {
       "ja": "オンゴタ語"
     },
-    "rank": 3089,
     "tags": ["natlang", "isolate", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bira1253",
     "samples": [
@@ -3338,7 +3303,6 @@
     "name": {
       "ja": "プラトー・マダガスカル語"
     },
-    "rank": 3095,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "nominative", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/plat1254",
     "samples": [
@@ -3433,7 +3397,6 @@
     "name": {
       "ja": "サンダウェ語"
     },
-    "rank": 3113,
     "tags": ["natlang", "isolate", "grammatical-gender", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/sand1273",
     "samples": [
@@ -3528,7 +3491,6 @@
     "name": {
       "ja": "セーシェル・クレオール語"
     },
-    "rank": 3119,
     "tags": ["natlang", "creole", "ie", "romance"],
     "source": "https://glottolog.org/resource/languoid/id/sese1246",
     "samples": [
@@ -3623,7 +3585,6 @@
     "name": {
       "ja": "シルテ語"
     },
-    "rank": 3125,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/silt1240",
     "samples": [
@@ -3718,7 +3679,6 @@
     "name": {
       "ja": "ソ語"
     },
-    "rank": 3137,
     "tags": ["natlang", "classifier", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/sooo1256",
     "samples": [
@@ -3813,7 +3773,6 @@
     "name": {
       "ja": "ジューホアン方言"
     },
-    "rank": 3143,
     "tags": ["natlang", "dialect", "grammatical-gender", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/juho1239",
     "samples": [
@@ -3908,7 +3867,6 @@
     "name": {
       "ja": "タマシェク語"
     },
-    "rank": 3155,
     "tags": ["natlang", "afroasiatic", "berber", "grammatical-gender", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/tama1365",
     "samples": [
@@ -4003,7 +3961,6 @@
     "name": {
       "ja": "リーフ語"
     },
-    "rank": 3161,
     "tags": ["natlang", "afroasiatic", "berber", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/tari1263",
     "samples": [
@@ -4098,7 +4055,6 @@
     "name": {
       "ja": "ティグレ語"
     },
-    "rank": 3171,
     "tags": ["natlang", "afroasiatic", "semitic", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tigr1270",
     "samples": [
@@ -4193,7 +4149,6 @@
     "name": {
       "ja": "ザルマ語"
     },
-    "rank": 3191,
     "tags": ["natlang", "nilo-saharan", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/zarm1239",
     "samples": [
@@ -4288,7 +4243,6 @@
     "name": {
       "ja": "アレ・ガウワダ語"
     },
-    "rank": 3201,
     "tags": ["natlang", "afroasiatic", "cushitic"],
     "source": "https://glottolog.org/resource/languoid/id/gaww1239",
     "samples": [
@@ -4383,7 +4337,6 @@
     "name": {
       "ja": "バカマ語"
     },
-    "rank": 3206,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/baca1246",
     "samples": [
@@ -4478,7 +4431,6 @@
     "name": {
       "ja": "バンバッシ語"
     },
-    "rank": 3226,
     "tags": ["natlang", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bamb1262",
     "samples": [
@@ -4573,7 +4525,6 @@
     "name": {
       "ja": "バナ語"
     },
-    "rank": 3231,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/bana1305",
     "samples": [
@@ -4668,7 +4619,6 @@
     "name": {
       "ja": "バラ方言"
     },
-    "rank": 3246,
     "tags": ["natlang", "dialect", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/bara1395",
     "samples": [
@@ -4763,7 +4713,6 @@
     "name": {
       "ja": "ボゴム語"
     },
-    "rank": 3261,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/bogh1241",
     "samples": [
@@ -4858,7 +4807,6 @@
     "name": {
       "ja": "ブラ・パビル語"
     },
-    "rank": 3281,
     "tags": ["natlang", "afroasiatic", "chadic", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/bura1292",
     "samples": [
@@ -4953,7 +4901,6 @@
     "name": {
       "ja": "シネニ語"
     },
-    "rank": 3291,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/cine1238",
     "samples": [
@@ -5048,7 +4995,6 @@
     "name": {
       "ja": "クヴォク語"
     },
-    "rank": 3296,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/cuvo1236",
     "samples": [
@@ -5143,7 +5089,6 @@
     "name": {
       "ja": "ダッス語"
     },
-    "rank": 3306,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/dass1243",
     "samples": [
@@ -5238,7 +5183,6 @@
     "name": {
       "ja": "ドグウェデ語"
     },
-    "rank": 3316,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/dghw1239",
     "samples": [
@@ -5333,7 +5277,6 @@
     "name": {
       "ja": "ディメ語"
     },
-    "rank": 3321,
     "tags": ["natlang", "omotic", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dime1235",
     "samples": [
@@ -5428,7 +5371,6 @@
     "name": {
       "ja": "ディリ語"
     },
-    "rank": 3326,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/diri1259",
     "samples": [
@@ -5523,7 +5465,6 @@
     "name": {
       "ja": "ドゥグウォル語"
     },
-    "rank": 3341,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/dugw1239",
     "samples": [
@@ -5618,7 +5559,6 @@
     "name": {
       "ja": "ファダシ方言"
     },
-    "rank": 3351,
     "tags": ["natlang", "dialect", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/fada1248",
     "samples": [
@@ -5713,7 +5653,6 @@
     "name": {
       "ja": "ファリ語"
     },
-    "rank": 3356,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/fali1285",
     "samples": [
@@ -5808,7 +5747,6 @@
     "name": {
       "ja": "ガーム語"
     },
-    "rank": 3361,
     "tags": ["natlang", "nilo-saharan", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/gaam1241",
     "samples": [
@@ -5903,7 +5841,6 @@
     "name": {
       "ja": "ゲラ語"
     },
-    "rank": 3366,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/gera1246",
     "samples": [
@@ -5998,7 +5935,6 @@
     "name": {
       "ja": "ゴバト方言"
     },
-    "rank": 3371,
     "tags": ["natlang", "dialect", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/goba1245",
     "samples": [
@@ -6093,7 +6029,6 @@
     "name": {
       "ja": "フンブリ・センニ・ソングハイ語"
     },
-    "rank": 3386,
     "tags": ["natlang", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/humb1243",
     "samples": [
@@ -6188,7 +6123,6 @@
     "name": {
       "ja": "カレカレ語"
     },
-    "rank": 3411,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/kare1348",
     "samples": [
@@ -6283,7 +6217,6 @@
     "name": {
       "ja": "カトチャ・カドゥグリ・ミリ語"
     },
-    "rank": 3416,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/katc1249",
     "samples": [
@@ -6378,7 +6311,6 @@
     "name": {
       "ja": "マユ方言"
     },
-    "rank": 3461,
     "tags": ["natlang", "dialect", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/mayu1240",
     "samples": [
@@ -6473,7 +6405,6 @@
     "name": {
       "ja": "メスメ語"
     },
-    "rank": 3466,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/mesm1239",
     "samples": [
@@ -6568,7 +6499,6 @@
     "name": {
       "ja": "メスカン語"
     },
-    "rank": 3471,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/mesq1240",
     "samples": [
@@ -6663,7 +6593,6 @@
     "name": {
       "ja": "ミヤ語"
     },
-    "rank": 3476,
     "tags": ["natlang", "afroasiatic", "chadic", "free-order", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/miya1266",
     "samples": [
@@ -6758,7 +6687,6 @@
     "name": {
       "ja": "ムセイ語"
     },
-    "rank": 3486,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/muse1242",
     "samples": [
@@ -6853,7 +6781,6 @@
     "name": {
       "ja": "ムワガヴル語"
     },
-    "rank": 3491,
     "tags": ["natlang", "afroasiatic", "chadic", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/mwag1236",
     "samples": [
@@ -6948,7 +6875,6 @@
     "name": {
       "ja": "北部グムズ語"
     },
-    "rank": 3511,
     "tags": ["natlang", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/gumu1244",
     "samples": [
@@ -7043,7 +6969,6 @@
     "name": {
       "ja": "北部ジュ語"
     },
-    "rank": 3516,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/vase1234",
     "samples": [
@@ -7138,7 +7063,6 @@
     "name": {
       "ja": "ヌビ語"
     },
-    "rank": 3521,
     "tags": ["natlang", "afroasiatic", "semitic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/nubi1253",
     "samples": [
@@ -7233,7 +7157,6 @@
     "name": {
       "ja": "ペッセ語"
     },
-    "rank": 3536,
     "tags": ["natlang", "afroasiatic", "chadic"],
     "source": "https://glottolog.org/resource/languoid/id/polc1243",
     "samples": [
@@ -7328,7 +7251,6 @@
     "name": {
       "ja": "ペヴェ語"
     },
-    "rank": 3541,
     "tags": ["natlang", "afroasiatic", "chadic", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/peve1243",
     "samples": [
@@ -7423,7 +7345,6 @@
     "name": {
       "ja": "ルンガ語"
     },
-    "rank": 3546,
     "tags": ["natlang", "nilo-saharan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/rung1258",
     "samples": [
@@ -7518,7 +7439,6 @@
     "name": {
       "ja": "サラ・カバ・ナー語"
     },
-    "rank": 3551,
     "tags": ["natlang", "nilo-saharan", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/sara1321",
     "samples": [
@@ -7613,7 +7533,6 @@
     "name": {
       "ja": "シャット語"
     },
-    "rank": 3556,
     "tags": ["natlang", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/shat1244",
     "samples": [
@@ -7708,7 +7627,6 @@
     "name": {
       "ja": "シェッカチョ語"
     },
-    "rank": 3561,
     "tags": ["natlang", "omotic"],
     "source": "https://glottolog.org/resource/languoid/id/shek1244",
     "samples": [
@@ -7803,7 +7721,6 @@
     "name": {
       "ja": "シェコ語"
     },
-    "rank": 3566,
     "tags": ["natlang", "omotic", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/shek1245",
     "samples": [
@@ -7898,7 +7815,6 @@
     "name": {
       "ja": "ティマ語"
     },
-    "rank": 3601,
     "tags": ["natlang", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/tima1241",
     "samples": [
@@ -7993,7 +7909,6 @@
     "name": {
       "ja": "ティルマ・チャイ語"
     },
-    "rank": 3611,
     "tags": ["natlang", "nilo-saharan", "free-order", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/suri1267",
     "samples": [
@@ -8088,7 +8003,6 @@
     "name": {
       "ja": "ウドゥク語"
     },
-    "rank": 3631,
     "tags": ["natlang", "nilo-saharan", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/uduk1239",
     "samples": [
@@ -8183,7 +8097,6 @@
     "name": {
       "ja": "ウンクンウェー語"
     },
-    "rank": 3636,
     "tags": ["natlang", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/ghul1238",
     "samples": [
@@ -8278,7 +8191,6 @@
     "name": {
       "ja": "ウンドゥ方言"
     },
-    "rank": 3641,
     "tags": ["natlang", "dialect", "nilo-saharan"],
     "source": "https://glottolog.org/resource/languoid/id/undu1236",
     "samples": [
@@ -8373,7 +8285,6 @@
     "name": {
       "ja": "ウォラネ語"
     },
-    "rank": 3655,
     "tags": ["natlang", "afroasiatic", "semitic", "grammatical-gender", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/wola1253",
     "samples": [
@@ -8468,7 +8379,6 @@
     "name": {
       "ja": "ザイ語"
     },
-    "rank": 3667,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/zayy1238",
     "samples": [

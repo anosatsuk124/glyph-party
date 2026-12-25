@@ -4,7 +4,6 @@
     "name": {
       "ja": "古代アラム語"
     },
-    "rank": 2671,
     "tags": ["natlang", "classical", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/olda1245",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "パルティア語"
     },
-    "rank": 2701,
     "tags": ["natlang", "classical", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/part1239",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "ホタネセ語"
     },
-    "rank": 2713,
     "tags": ["natlang", "classical", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/khot1251",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "バフティヤーリー語"
     },
-    "rank": 2791,
     "tags": ["natlang", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/bakh1245",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "バラバ方言"
     },
-    "rank": 2803,
     "tags": ["natlang", "dialect", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/bara1273",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "バシキール語"
     },
-    "rank": 2809,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bash1264",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "クリミア・タタール語"
     },
-    "rank": 2911,
     "tags": ["natlang", "turkic", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/crim1257",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "アラビア語キプロス方言"
     },
-    "rank": 2923,
     "tags": ["natlang", "dialect", "afroasiatic", "semitic", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/cypr1248",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "ダウール語"
     },
-    "rank": 2929,
     "tags": ["natlang", "mongolic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/daur1238",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "ディゴル方言"
     },
-    "rank": 2947,
     "tags": ["natlang", "dialect", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/digo1242",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "ドルガン語"
     },
-    "rank": 2959,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/dolg1241",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "サンタ語"
     },
-    "rank": 2965,
     "tags": ["natlang", "mongolic", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dong1285",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "東部ユグル語"
     },
-    "rank": 2983,
     "tags": ["natlang", "mongolic"],
     "source": "https://glottolog.org/resource/languoid/id/east2337",
     "samples": [
@@ -1239,7 +1226,6 @@
     "name": {
       "ja": "エヴェン語"
     },
-    "rank": 3043,
     "tags": ["natlang", "tungusic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/even1260",
     "samples": [
@@ -1334,7 +1320,6 @@
     "name": {
       "ja": "ガガウズ語"
     },
-    "rank": 3055,
     "tags": ["natlang", "turkic", "evidentiality", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/gaga1249",
     "samples": [
@@ -1429,7 +1414,6 @@
     "name": {
       "ja": "ハルハ・モンゴル語"
     },
-    "rank": 3103,
     "tags": ["natlang", "mongolic", "case-rich", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/halh1238",
     "samples": [
@@ -1524,7 +1508,6 @@
     "name": {
       "ja": "北海道アイヌ語"
     },
-    "rank": 3139,
     "tags": [
       "natlang",
       "paleosiberian",
@@ -1627,7 +1610,6 @@
     "name": {
       "ja": "イロン方言"
     },
-    "rank": 3177,
     "tags": [
       "natlang",
       "dialect",
@@ -1731,7 +1713,6 @@
     "name": {
       "ja": "ユダヤ・イラク・アラビア語"
     },
-    "rank": 3212,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/jude1266",
     "samples": [
@@ -1826,7 +1807,6 @@
     "name": {
       "ja": "ユダヤ・タート語"
     },
-    "rank": 3217,
     "tags": ["natlang", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/jude1256",
     "samples": [
@@ -1921,7 +1901,6 @@
     "name": {
       "ja": "ユダヤ・イエメン・アラビア語"
     },
-    "rank": 3222,
     "tags": ["natlang", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/jude1267",
     "samples": [
@@ -2016,7 +1995,6 @@
     "name": {
       "ja": "女真語"
     },
-    "rank": 3227,
     "tags": ["natlang", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/jurc1239",
     "samples": [
@@ -2111,7 +2089,6 @@
     "name": {
       "ja": "カルムイク語"
     },
-    "rank": 3242,
     "tags": ["natlang", "dialect", "mongolic", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/kalm1244",
     "samples": [
@@ -2206,7 +2183,6 @@
     "name": {
       "ja": "康家語"
     },
-    "rank": 3252,
     "tags": ["natlang", "mongolic"],
     "source": "https://glottolog.org/resource/languoid/id/kang1281",
     "samples": [
@@ -2301,7 +2277,6 @@
     "name": {
       "ja": "カラカルパク語"
     },
-    "rank": 3257,
     "tags": ["natlang", "turkic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kara1467",
     "samples": [
@@ -2396,7 +2371,6 @@
     "name": {
       "ja": "カラチャイ・バルカル語"
     },
-    "rank": 3262,
     "tags": ["natlang", "turkic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kara1465",
     "samples": [
@@ -2491,7 +2465,6 @@
     "name": {
       "ja": "カライム語"
     },
-    "rank": 3267,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/kara1464",
     "samples": [
@@ -2586,7 +2559,6 @@
     "name": {
       "ja": "ハカス語"
     },
-    "rank": 3292,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/khak1248",
     "samples": [
@@ -2681,7 +2653,6 @@
     "name": {
       "ja": "チュルク・ハラジ語"
     },
-    "rank": 3297,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/turk1303",
     "samples": [
@@ -2776,7 +2747,6 @@
     "name": {
       "ja": "クムク語"
     },
-    "rank": 3387,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/kumy1244",
     "samples": [
@@ -2871,7 +2841,6 @@
     "name": {
       "ja": "キリ語"
     },
-    "rank": 3397,
     "tags": ["natlang", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/kuro1242",
     "samples": [
@@ -2966,7 +2935,6 @@
     "name": {
       "ja": "モゴール語"
     },
-    "rank": 3487,
     "tags": ["natlang", "mongolic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mogh1245",
     "samples": [
@@ -3061,7 +3029,6 @@
     "name": {
       "ja": "モングォル語"
     },
-    "rank": 3497,
     "tags": ["natlang", "mongolic"],
     "source": "https://glottolog.org/resource/languoid/id/huzh1238",
     "samples": [
@@ -3156,7 +3123,6 @@
     "name": {
       "ja": "ショル語"
     },
-    "rank": 3502,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/shor1247",
     "samples": [
@@ -3251,7 +3217,6 @@
     "name": {
       "ja": "ナナイ語"
     },
-    "rank": 3522,
     "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nana1257",
     "samples": [
@@ -3346,7 +3311,6 @@
     "name": {
       "ja": "ネギダール語"
     },
-    "rank": 3527,
     "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/negi1245",
     "samples": [
@@ -3441,7 +3405,6 @@
     "name": {
       "ja": "ノガイ語"
     },
-    "rank": 3537,
     "tags": ["natlang", "turkic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/noga1249",
     "samples": [
@@ -3536,7 +3499,6 @@
     "name": {
       "ja": "北アゼルバイジャン語"
     },
-    "rank": 3542,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2697",
     "samples": [
@@ -3631,7 +3593,6 @@
     "name": {
       "ja": "北アルタイ語"
     },
-    "rank": 3557,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/nort2686",
     "samples": [
@@ -3726,7 +3687,6 @@
     "name": {
       "ja": "オロチ語"
     },
-    "rank": 3642,
     "tags": ["natlang", "tungusic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/oroc1248",
     "samples": [
@@ -3821,7 +3781,6 @@
     "name": {
       "ja": "ウィルタ語"
     },
-    "rank": 3647,
     "tags": ["natlang", "tungusic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/orok1265",
     "samples": [
@@ -3916,7 +3875,6 @@
     "name": {
       "ja": "オロチョン語"
     },
-    "rank": 3652,
     "tags": ["natlang", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/oroq1238",
     "samples": [
@@ -4011,7 +3969,6 @@
     "name": {
       "ja": "アラビア語中央アジア方言"
     },
-    "rank": 3674,
     "tags": ["natlang", "dialect", "afroasiatic", "semitic"],
     "source": "https://glottolog.org/resource/languoid/id/uzbe1248",
     "samples": [
@@ -4106,7 +4063,6 @@
     "name": {
       "ja": "サラール語"
     },
-    "rank": 3683,
     "tags": ["natlang", "turkic", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/sala1264",
     "samples": [
@@ -4201,7 +4157,6 @@
     "name": {
       "ja": "ソロン方言"
     },
-    "rank": 3722,
     "tags": ["natlang", "dialect", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/solo1263",
     "samples": [
@@ -4296,7 +4251,6 @@
     "name": {
       "ja": "南アルタイ語"
     },
-    "rank": 3728,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/sout2694",
     "samples": [
@@ -4391,7 +4345,6 @@
     "name": {
       "ja": "コリマ・ユカギール語"
     },
-    "rank": 3743,
     "tags": ["natlang", "paleosiberian", "case-rich", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/sout2750",
     "samples": [
@@ -4486,7 +4439,6 @@
     "name": {
       "ja": "トゥヴァ語"
     },
-    "rank": 3788,
     "tags": ["natlang", "turkic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tuvi1240",
     "samples": [
@@ -4581,7 +4533,6 @@
     "name": {
       "ja": "ウデゲ語"
     },
-    "rank": 3794,
     "tags": ["natlang", "tungusic", "case-rich", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/udih1248",
     "samples": [
@@ -4676,7 +4627,6 @@
     "name": {
       "ja": "ウリチ語"
     },
-    "rank": 3800,
     "tags": ["natlang", "tungusic", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ulch1241",
     "samples": [
@@ -4771,7 +4721,6 @@
     "name": {
       "ja": "イテリメン語"
     },
-    "rank": 3812,
     "tags": ["natlang", "paleosiberian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/itel1242",
     "samples": [
@@ -4866,7 +4815,6 @@
     "name": {
       "ja": "西ユグル語"
     },
-    "rank": 3815,
     "tags": ["natlang", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/west2402",
     "samples": [
@@ -4961,7 +4909,6 @@
     "name": {
       "ja": "シベ語"
     },
-    "rank": 3833,
     "tags": ["natlang", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/xibe1242",
     "samples": [
@@ -5056,7 +5003,6 @@
     "name": {
       "ja": "ヤグノビ語"
     },
-    "rank": 3836,
     "tags": ["natlang", "ie", "iranian"],
     "source": "https://glottolog.org/resource/languoid/id/yagn1238",
     "samples": [
@@ -5151,7 +5097,6 @@
     "name": {
       "ja": "ハムニガン・モンゴル語"
     },
-    "rank": 3947,
     "tags": ["natlang", "mongolic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kham1281",
     "samples": [
@@ -5246,7 +5191,6 @@
     "name": {
       "ja": "キレン語"
     },
-    "rank": 3951,
     "tags": ["natlang", "tungusic", "grammatical-gender", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kile1243",
     "samples": [
@@ -5341,7 +5285,6 @@
     "name": {
       "ja": "マンググエル語"
     },
-    "rank": 3967,
     "tags": ["natlang", "mongolic", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/minh1238",
     "samples": [
@@ -5436,7 +5379,6 @@
     "name": {
       "ja": "ペリフェラル・モンゴリアン語"
     },
-    "rank": 3991,
     "tags": ["natlang", "mongolic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/peri1253",
     "samples": [
@@ -5531,7 +5473,6 @@
     "name": {
       "ja": "スンガリ方言"
     },
-    "rank": 4023,
     "tags": ["natlang", "dialect", "tungusic"],
     "source": "https://glottolog.org/resource/languoid/id/sung1269",
     "samples": [
@@ -5626,7 +5567,6 @@
     "name": {
       "ja": "トファ方言"
     },
-    "rank": 4033,
     "tags": ["natlang", "dialect", "turkic"],
     "source": "https://glottolog.org/resource/languoid/id/tofa1248",
     "samples": [

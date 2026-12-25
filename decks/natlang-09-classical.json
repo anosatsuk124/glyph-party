@@ -4,7 +4,6 @@
     "name": {
       "ja": "古代エジプト語"
     },
-    "rank": 2520,
     "tags": [
       "natlang",
       "classical",
@@ -108,7 +107,6 @@
     "name": {
       "ja": "アッカド語"
     },
-    "rank": 2521,
     "tags": [
       "natlang",
       "classical",
@@ -212,7 +210,6 @@
     "name": {
       "ja": "ヒッタイト語"
     },
-    "rank": 2522,
     "tags": [
       "natlang",
       "classical",
@@ -316,7 +313,6 @@
     "name": {
       "ja": "ウガリット語"
     },
-    "rank": 2523,
     "tags": [
       "natlang",
       "classical",
@@ -420,7 +416,6 @@
     "name": {
       "ja": "フェニキア語"
     },
-    "rank": 2524,
     "tags": [
       "natlang",
       "classical",
@@ -526,7 +521,6 @@
     "name": {
       "ja": "帝国アラム語"
     },
-    "rank": 2525,
     "tags": [
       "natlang",
       "classical",
@@ -633,7 +627,6 @@
     "name": {
       "ja": "ゲエズ語"
     },
-    "rank": 2526,
     "tags": [
       "natlang",
       "classical",
@@ -738,7 +731,6 @@
     "name": {
       "ja": "エトルリア語"
     },
-    "rank": 2527,
     "tags": ["natlang", "classical", "isolate", "agglutinative", "sov", "nominative", "case-rich"],
     "samples": [
       {
@@ -832,7 +824,6 @@
     "name": {
       "ja": "古英語"
     },
-    "rank": 2528,
     "tags": [
       "natlang",
       "classical",
@@ -935,7 +926,6 @@
     "name": {
       "ja": "中英語"
     },
-    "rank": 2529,
     "tags": ["natlang", "classical", "ie", "germanic", "analytic", "svo", "nominative"],
     "samples": [
       {
@@ -1029,7 +1019,6 @@
     "name": {
       "ja": "古ノルド語"
     },
-    "rank": 2530,
     "tags": [
       "natlang",
       "classical",
@@ -1132,7 +1121,6 @@
     "name": {
       "ja": "ゴート語"
     },
-    "rank": 2531,
     "tags": [
       "natlang",
       "classical",
@@ -1234,7 +1222,6 @@
     "name": {
       "ja": "古高ドイツ語"
     },
-    "rank": 2532,
     "tags": [
       "natlang",
       "classical",
@@ -1337,7 +1324,6 @@
     "name": {
       "ja": "古フランス語"
     },
-    "rank": 2533,
     "tags": [
       "natlang",
       "classical",
@@ -1440,7 +1426,6 @@
     "name": {
       "ja": "古オック語（古プロヴァンス語）"
     },
-    "rank": 2534,
     "tags": [
       "natlang",
       "classical",
@@ -1543,7 +1528,6 @@
     "name": {
       "ja": "古教会スラヴ語"
     },
-    "rank": 2535,
     "tags": [
       "natlang",
       "classical",
@@ -1647,7 +1631,6 @@
     "name": {
       "ja": "古東スラヴ語（古ロシア語）"
     },
-    "rank": 2536,
     "tags": [
       "natlang",
       "classical",
@@ -1751,7 +1734,6 @@
     "name": {
       "ja": "古アイルランド語"
     },
-    "rank": 2537,
     "tags": [
       "natlang",
       "classical",
@@ -1854,7 +1836,6 @@
     "name": {
       "ja": "古プロイセン語"
     },
-    "rank": 2538,
     "tags": [
       "natlang",
       "classical",
@@ -1958,7 +1939,6 @@
     "name": {
       "ja": "ヴェーダ語"
     },
-    "rank": 2539,
     "tags": [
       "natlang",
       "classical",
@@ -2064,7 +2044,6 @@
     "name": {
       "ja": "パーリ語"
     },
-    "rank": 2540,
     "tags": [
       "natlang",
       "classical",
@@ -2169,7 +2148,6 @@
     "name": {
       "ja": "アヴェスター語"
     },
-    "rank": 2541,
     "tags": [
       "natlang",
       "classical",
@@ -2274,7 +2252,6 @@
     "name": {
       "ja": "古代ペルシア語"
     },
-    "rank": 2542,
     "tags": [
       "natlang",
       "classical",
@@ -2378,7 +2355,6 @@
     "name": {
       "ja": "パフラヴィー語（中期ペルシア語）"
     },
-    "rank": 2543,
     "tags": ["natlang", "classical", "ie", "iranian", "analytic", "sov", "ergative", "nominative"],
     "samples": [
       {
@@ -2472,7 +2448,6 @@
     "name": {
       "ja": "ソグド語"
     },
-    "rank": 2544,
     "tags": [
       "natlang",
       "classical",
@@ -2575,7 +2550,6 @@
     "name": {
       "ja": "トカラ語A"
     },
-    "rank": 2545,
     "tags": [
       "natlang",
       "classical",
@@ -2680,7 +2654,6 @@
     "name": {
       "ja": "トカラ語B"
     },
-    "rank": 2546,
     "tags": [
       "natlang",
       "classical",
@@ -2785,7 +2758,6 @@
     "name": {
       "ja": "古典アルメニア語（グラバル）"
     },
-    "rank": 2547,
     "tags": [
       "natlang",
       "classical",
@@ -2890,7 +2862,6 @@
     "name": {
       "ja": "上代日本語"
     },
-    "rank": 2548,
     "tags": [
       "natlang",
       "classical",
@@ -2995,7 +2966,6 @@
     "name": {
       "ja": "中期朝鮮語"
     },
-    "rank": 2549,
     "tags": [
       "natlang",
       "classical",
@@ -3100,7 +3070,6 @@
     "name": {
       "ja": "古テュルク語"
     },
-    "rank": 2550,
     "tags": [
       "natlang",
       "classical",
@@ -3203,7 +3172,6 @@
     "name": {
       "ja": "チャガタイ語"
     },
-    "rank": 2551,
     "tags": [
       "natlang",
       "classical",
@@ -3306,7 +3274,6 @@
     "name": {
       "ja": "古典モンゴル語"
     },
-    "rank": 2552,
     "tags": [
       "natlang",
       "classical",
@@ -3409,7 +3376,6 @@
     "name": {
       "ja": "古典チベット語"
     },
-    "rank": 2553,
     "tags": [
       "natlang",
       "classical",
@@ -3512,7 +3478,6 @@
     "name": {
       "ja": "古ジャワ語（カウィ語）"
     },
-    "rank": 2554,
     "tags": [
       "natlang",
       "classical",
@@ -3614,7 +3579,6 @@
     "name": {
       "ja": "古典マヤ語"
     },
-    "rank": 2555,
     "tags": ["natlang", "classical", "mayan", "agglutinative", "vso", "ergative", "polypersonal"],
     "samples": [
       {

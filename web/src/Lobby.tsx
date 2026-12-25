@@ -223,6 +223,9 @@ function Numbers(p: { s: Settings; edit: Change; locked: boolean }) {
 export function Lobby(p: Scene) {
   const s = () => p.state.settings;
   const selected = createMemo(() => filtered(catalog, s()));
+  const unranked = createMemo(
+    () => selected().length > 0 && selected().every((l) => l.rank === undefined),
+  );
   const size = () => poolSize(selected().length, s());
   const need = () => required(s());
   const locked = () => !p.room.owner();
@@ -242,7 +245,16 @@ export function Lobby(p: Scene) {
       }
     }
     if (patch.tags || patch.intersect !== undefined || patch.cap !== undefined) {
-      const max = Math.max(2, poolSize(filtered(catalog, next).length, next));
+      const nextList = filtered(catalog, next);
+      if (
+        patch.tags &&
+        patch.shuffle === undefined &&
+        nextList.length > 0 &&
+        nextList.every((l) => l.rank === undefined)
+      ) {
+        next.shuffle = true;
+      }
+      const max = Math.max(2, poolSize(nextList.length, next));
       next.pairs = Math.min(max, next.pairs);
       if (next.mode !== "interpret") {
         next.choices = Math.min(max, next.choices);
@@ -312,7 +324,7 @@ export function Lobby(p: Scene) {
           </summary>
           <p class="preview">
             {selected()
-              .slice(0, s().shuffle ? undefined : size())
+              .slice(0, s().shuffle || unranked() ? undefined : size())
               .map((l) => translate(l.name))
               .join("　／　")}
           </p>

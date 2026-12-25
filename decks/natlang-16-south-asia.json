@@ -4,7 +4,6 @@
     "name": {
       "ja": "アッサム語"
     },
-    "rank": 2767,
     "tags": ["natlang", "ie", "indo-aryan", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/assa1263",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "バダガ語"
     },
-    "rank": 2773,
     "tags": ["natlang", "dravidian", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bada1257",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "ボンド語"
     },
-    "rank": 2839,
     "tags": ["natlang", "austroasiatic", "munda", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bond1245",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "パレンガ語"
     },
-    "rank": 3079,
     "tags": ["natlang", "austroasiatic", "munda", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/pare1266",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "ジュアング語"
     },
-    "rank": 3207,
     "tags": ["natlang", "austroasiatic", "munda", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/juan1238",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "カリア語"
     },
-    "rank": 3307,
     "tags": ["natlang", "austroasiatic", "munda", "classifier", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/khar1287",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "コダヴァ語"
     },
-    "rank": 3347,
     "tags": ["natlang", "dravidian", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/koda1255",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "コルク語"
     },
-    "rank": 3362,
     "tags": ["natlang", "austroasiatic", "munda", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kork1243",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "コータ語"
     },
-    "rank": 3367,
     "tags": ["natlang", "dravidian", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kota1263",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "コーヤ語"
     },
-    "rank": 3372,
     "tags": ["natlang", "dravidian", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/koya1251",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "マイティリー語"
     },
-    "rank": 3457,
     "tags": ["natlang", "ie", "indo-aryan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mait1250",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "ムンダリ語"
     },
-    "rank": 3512,
     "tags": [
       "natlang",
       "austroasiatic",
@@ -1153,7 +1141,6 @@
     "name": {
       "ja": "北部ゴーンディー語"
     },
-    "rank": 3562,
     "tags": ["natlang", "dravidian"],
     "source": "https://glottolog.org/resource/languoid/id/nort2702",
     "samples": [
@@ -1248,7 +1235,6 @@
     "name": {
       "ja": "コーラーミー語"
     },
-    "rank": 3602,
     "tags": ["natlang", "dravidian", "classifier", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2699",
     "samples": [
@@ -1343,7 +1329,6 @@
     "name": {
       "ja": "オリヤー語"
     },
-    "rank": 3632,
     "tags": ["natlang", "ie", "indo-aryan", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/oriy1255",
     "samples": [
@@ -1438,7 +1423,6 @@
     "name": {
       "ja": "ソーラ語"
     },
-    "rank": 3725,
     "tags": ["natlang", "austroasiatic", "munda", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/sora1254",
     "samples": [
@@ -1533,7 +1517,6 @@
     "name": {
       "ja": "トダ語"
     },
-    "rank": 3761,
     "tags": ["natlang", "dravidian", "case-rich", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/toda1252",
     "samples": [
@@ -1628,7 +1611,6 @@
     "name": {
       "ja": "トゥル語"
     },
-    "rank": 3782,
     "tags": ["natlang", "dravidian", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tulu1258",
     "samples": [
@@ -1723,7 +1705,6 @@
     "name": {
       "ja": "ワラキア方言群"
     },
-    "rank": 3803,
     "tags": ["natlang", "dialect", "ie", "indo-aryan", "case-rich"],
     "source": "https://glottolog.org/resource/languoid/id/vlax1238",
     "samples": [
@@ -1818,7 +1799,6 @@
     "name": {
       "ja": "ベッタ・クルンバ語"
     },
-    "rank": 3854,
     "tags": ["natlang", "dravidian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bett1235",
     "samples": [
@@ -1913,7 +1893,6 @@
     "name": {
       "ja": "クルク語（インディアン・クルクス方言）"
     },
-    "rank": 3937,
     "tags": ["natlang", "dialect", "dravidian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kuru1302",
     "samples": [
@@ -2008,7 +1987,6 @@
     "name": {
       "ja": "ラヴラ語"
     },
-    "rank": 4003,
     "tags": ["natlang", "dravidian"],
     "source": "https://glottolog.org/resource/languoid/id/ravu1237",
     "samples": [
@@ -2103,7 +2081,6 @@
     "name": {
       "ja": "サウリア・パハリア語"
     },
-    "rank": 4011,
     "tags": ["natlang", "dravidian", "classifier", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/saur1249",
     "samples": [

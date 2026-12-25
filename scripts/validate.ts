@@ -62,7 +62,11 @@ function language(item: unknown, context: string): asserts item is Language {
   check(isRecord(item), context);
   value(item["id"], 65, context);
   const id = item["id"];
-  check(slug.test(id) && Number.isSafeInteger(item["rank"]) && Number(item["rank"]) > 0, id);
+  check(slug.test(id), id);
+  const rank = item["rank"];
+  if (rank !== undefined) {
+    check(Number.isSafeInteger(rank) && Number(rank) > 0, id);
+  }
   label(item["name"], 96, id);
   source(item["source"], id);
   const keys: unknown = item["tags"];
@@ -73,6 +77,9 @@ function language(item: unknown, context: string): asserts item is Language {
       keys.every((k: unknown) => typeof k === "string" && Object.hasOwn(tags, k)),
     `${id} tags`,
   );
+  if (keys.includes("natlang")) {
+    check(rank === undefined, `${id} natural languages should not define rank`);
+  }
   const samples: unknown = item["samples"];
   check(Array.isArray(samples) && samples.length >= 12, `${id} needs at least 12 samples`);
   const meanings = new Set<string>();
@@ -81,6 +88,20 @@ function language(item: unknown, context: string): asserts item is Language {
     meanings.add(s.meaning.ja);
   }
   check(meanings.size >= 2, `${id} needs different meanings`);
+}
+function tier(item: Language): number {
+  const ranked = item.rank !== undefined;
+  const focus = item.tags.includes("focus");
+  if (ranked && focus) {
+    return 0;
+  }
+  if (!ranked && focus) {
+    return 1;
+  }
+  if (!ranked) {
+    return 2;
+  }
+  return 3;
 }
 export function validate(input: unknown): Language[] {
   for (const [t, v] of Object.entries(tags)) {
@@ -107,5 +128,11 @@ export function validate(input: unknown): Language[] {
     }
     result.push(item);
   }
-  return result.sort((a, b) => a.rank - b.rank || a.id.localeCompare(b.id, "en"));
+  return result.sort(
+    (a, b) =>
+      tier(a) - tier(b) ||
+      (a.rank !== undefined && b.rank !== undefined ? a.rank - b.rank : 0) ||
+      a.name.ja.localeCompare(b.name.ja, "ja") ||
+      a.id.localeCompare(b.id, "en"),
+  );
 }

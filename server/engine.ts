@@ -361,6 +361,40 @@ function choose(g: Game, id: string, index: number, now: number): boolean {
   }
   return true;
 }
+function selectPool(
+  list: readonly Language[],
+  size: number,
+  shuffle: boolean,
+  rng: Random,
+): string[] {
+  if (shuffle) {
+    return shuffled(list, rng)
+      .slice(0, size)
+      .map((l) => l.id);
+  }
+  const picked: Language[] = [];
+  let i = 0;
+  while (i < list.length && picked.length < size) {
+    const item = at(list, i);
+    if (item.rank === undefined) {
+      const focus = item.tags.includes("focus");
+      let j = i;
+      while (
+        j < list.length &&
+        at(list, j).rank === undefined &&
+        at(list, j).tags.includes("focus") === focus
+      ) {
+        j++;
+      }
+      picked.push(...shuffled(list.slice(i, j), rng).slice(0, size - picked.length));
+      i = j;
+    } else {
+      picked.push(item);
+      i++;
+    }
+  }
+  return picked.map((l) => l.id);
+}
 export function act(
   data: Catalog,
   g: Game,
@@ -400,7 +434,7 @@ export function act(
     if (size < required(g.settings)) {
       return false;
     }
-    g.pool = (g.settings.shuffle ? shuffled(list, rng) : list).slice(0, size).map((l) => l.id);
+    g.pool = selectPool(list, size, g.settings.shuffle, rng);
     g.plan = plan(g.settings, rng);
     startSet(data, g, now, rng);
     return true;

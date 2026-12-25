@@ -6,9 +6,13 @@
 
 **世界の言葉も、コードも、数式も、架空の言葉も。**
 
-コード・文・単語・数式・記号から「何語か」「何を意味するか」を当てて遊ぶ、ブラウザー向けのオンライン言語カードゲーム。
+コード・文・単語・数式・記号から言語や意味を当てるオンラインカードゲーム。
 
-**[今すぐ遊ぶ → https://glyph-party.anosatsuk124.icu](https://glyph-party.anosatsuk124.icu)**
+<p>
+  <a href="https://glyph-party.anosatsuk124.icu">
+    <img src="docs/play-button.svg" alt="今すぐ遊ぶ — glyph-party.anosatsuk124.icu" width="380" />
+  </a>
+</p>
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
 [![Built with SolidJS](https://img.shields.io/badge/SolidJS-TypeScript-2c4f7c.svg)](https://www.solidjs.com/)
@@ -21,7 +25,7 @@
 ## 特徴
 
 - **4,076 言語・記法 / 53,736 パターン / 183 タグ**を収録
-  - **自然言語 1,700 言語** — 約 200 の語族・孤立した言語を偏りなく収録。古代エジプト語・ヒッタイト語・古ノルド語・上代日本語などの**古典言語（58）**や、日本各地の方言・琉球諸語・中国語諸方言・アラビア語諸方言・欧州地域変種などの**方言（218）**も収録
+  - **自然言語 1,700 言語** — 約 200 の語族・孤立した言語を偏りなく収録。古代エジプト語・ヒッタイト語・古ノルド語・上代日本語などの **古典言語**（58）や、日本各地の方言・琉球諸語・中国語諸方言・アラビア語諸方言・欧州地域変種などの **方言**（218）も収録
   - **プログラミング言語・DSL・難解言語** — Python / Rust / Haskell / Prolog / Lean などの主要言語から、2,200 種を超える Esolang まで
   - **人工言語** — エスペラント、ロジバン、ログラン、Toaq、トキポナ、アルカ、リパライン語、クウェンヤ、クリンゴン語、アーヴ語など
   - **数学・論理の記法** — ラムダ計算、ヒルベルト流証明体系、ホーア論理、ニュートンのドット記法など
@@ -92,7 +96,7 @@ docs/        出題データの仕様・追加手順・出典一覧（DATA.md）
 
 ## ライセンスとクレジット
 
-本プロジェクト独自のソースコード、オリジナル素材および書き下ろし出題データは **[GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](LICENSE)** で公開しています。
+本プロジェクト独自のソースコード、オリジナル素材および書き下ろし出題データは [GNU Affero General Public License v3.0 (AGPL-3.0-or-later)](LICENSE) で公開しています。
 
 同梱する第三者のデータおよびフォントには、それぞれの元ライセンスが適用されます（AGPL には再ライセンスしません）。詳細は [docs/DATA.md](docs/DATA.md) を参照してください。
 

@@ -25,7 +25,7 @@ export interface Sample {
 export interface Listing {
   id: string;
   name: Localized;
-  rank: number;
+  rank?: number;
   tags: string[];
 }
 export interface Language extends Listing {

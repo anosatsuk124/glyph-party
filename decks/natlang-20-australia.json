@@ -4,7 +4,6 @@
     "name": {
       "ja": "アラバナ語"
     },
-    "rank": 2652,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/arab1267",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "バティアラ語"
     },
-    "rank": 2658,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/baty1234",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "ディヤリ語"
     },
-    "rank": 2664,
     "tags": [
       "natlang",
       "pama-nyungan",
@@ -298,7 +295,6 @@
     "name": {
       "ja": "ジャビルジャビル語"
     },
-    "rank": 2670,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/dyab1238",
     "samples": [
@@ -393,7 +389,6 @@
     "name": {
       "ja": "ガーグジュ語"
     },
-    "rank": 2676,
     "tags": ["natlang", "isolate", "grammatical-gender", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/gaga1251",
     "samples": [
@@ -488,7 +483,6 @@
     "name": {
       "ja": "グニヤンディ語"
     },
-    "rank": 2682,
     "tags": [
       "natlang",
       "australian",
@@ -591,7 +585,6 @@
     "name": {
       "ja": "グリンジ語"
     },
-    "rank": 2688,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/guri1247",
     "samples": [
@@ -686,7 +679,6 @@
     "name": {
       "ja": "グーグ・イミディル語"
     },
-    "rank": 2694,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/gugu1255",
     "samples": [
@@ -781,7 +773,6 @@
     "name": {
       "ja": "ジャル語"
     },
-    "rank": 2700,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/jaru1254",
     "samples": [
@@ -876,7 +867,6 @@
     "name": {
       "ja": "カラ・ラガウ・ヤ語"
     },
-    "rank": 2706,
     "tags": ["natlang", "pama-nyungan", "australian", "case-rich", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kala1377",
     "samples": [
@@ -971,7 +961,6 @@
     "name": {
       "ja": "ガウナ語"
     },
-    "rank": 2712,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative"],
     "source": "https://glottolog.org/resource/languoid/id/kaur1267",
     "samples": [
@@ -1066,7 +1055,6 @@
     "name": {
       "ja": "ヤンカール語"
     },
-    "rank": 2718,
     "tags": ["natlang", "australian", "case-rich", "evidentiality", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/kaya1319",
     "samples": [
@@ -1161,7 +1149,6 @@
     "name": {
       "ja": "ンガヤウング語"
     },
-    "rank": 2724,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/lowe1402",
     "samples": [
@@ -1256,7 +1243,6 @@
     "name": {
       "ja": "ムリンパタ語"
     },
-    "rank": 2730,
     "tags": ["natlang", "australian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/murr1258",
     "samples": [
@@ -1351,7 +1337,6 @@
     "name": {
       "ja": "ムルワリ語"
     },
-    "rank": 2736,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/muru1266",
     "samples": [
@@ -1446,7 +1431,6 @@
     "name": {
       "ja": "ナッカラ"
     },
-    "rank": 2742,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/naka1260",
     "samples": [
@@ -1541,7 +1525,6 @@
     "name": {
       "ja": "ンガリンジェリ語"
     },
-    "rank": 2748,
     "tags": ["natlang", "pama-nyungan", "australian", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/narr1259",
     "samples": [
@@ -1636,7 +1619,6 @@
     "name": {
       "ja": "ンガーニャチャラ語"
     },
-    "rank": 2754,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ngaa1240",
     "samples": [
@@ -1731,7 +1713,6 @@
     "name": {
       "ja": "ニマンブル語"
     },
-    "rank": 2760,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/nima1245",
     "samples": [
@@ -1826,7 +1807,6 @@
     "name": {
       "ja": "ニギナ語"
     },
-    "rank": 2766,
     "tags": ["natlang", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/nyig1240",
     "samples": [
@@ -1921,7 +1901,6 @@
     "name": {
       "ja": "ニュルニュル語"
     },
-    "rank": 2772,
     "tags": ["natlang", "australian", "ergative", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/nyul1247",
     "samples": [
@@ -2016,7 +1995,6 @@
     "name": {
       "ja": "ヌーンガー語"
     },
-    "rank": 2778,
     "tags": ["natlang", "pama-nyungan", "australian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nyun1247",
     "samples": [
@@ -2111,7 +2089,6 @@
     "name": {
       "ja": "バーガンジ語"
     },
-    "rank": 2784,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/darl1243",
     "samples": [
@@ -2206,7 +2183,6 @@
     "name": {
       "ja": "ピントゥピ・ロリジャ語"
     },
-    "rank": 2790,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative"],
     "source": "https://glottolog.org/resource/languoid/id/pint1250",
     "samples": [
@@ -2301,7 +2277,6 @@
     "name": {
       "ja": "ダルク語"
     },
-    "rank": 2796,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/sydn1236",
     "samples": [
@@ -2396,7 +2371,6 @@
     "name": {
       "ja": "ワルガマイ語"
     },
-    "rank": 2802,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/warr1255",
     "samples": [
@@ -2491,7 +2465,6 @@
     "name": {
       "ja": "ワルング語"
     },
-    "rank": 2808,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/waru1264",
     "samples": [
@@ -2586,7 +2559,6 @@
     "name": {
       "ja": "ワラワ語"
     },
-    "rank": 2814,
     "tags": ["natlang", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/warr1258",
     "samples": [
@@ -2681,7 +2653,6 @@
     "name": {
       "ja": "ワルムング語"
     },
-    "rank": 2820,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/waru1265",
     "samples": [
@@ -2776,7 +2747,6 @@
     "name": {
       "ja": "ウィク・ムンカン語"
     },
-    "rank": 2826,
     "tags": ["natlang", "pama-nyungan", "australian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/wikm1247",
     "samples": [
@@ -2871,7 +2841,6 @@
     "name": {
       "ja": "ウィラドゥリ語"
     },
-    "rank": 2832,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/wira1262",
     "samples": [
@@ -2966,7 +2935,6 @@
     "name": {
       "ja": "ヤワラワーガ語"
     },
-    "rank": 2838,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yawa1258",
     "samples": [
@@ -3061,7 +3029,6 @@
     "name": {
       "ja": "ヤウル語"
     },
-    "rank": 2844,
     "tags": ["natlang", "australian", "ergative", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/yawu1244",
     "samples": [
@@ -3156,7 +3123,6 @@
     "name": {
       "ja": "カミラロイ語"
     },
-    "rank": 2850,
     "tags": ["natlang", "pama-nyungan", "australian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/gami1243",
     "samples": [
@@ -3251,7 +3217,6 @@
     "name": {
       "ja": "アグ・サルングガル語"
     },
-    "rank": 2856,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/aghu1254",
     "samples": [
@@ -3346,7 +3311,6 @@
     "name": {
       "ja": "アラワ語"
     },
-    "rank": 2862,
     "tags": ["natlang", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/alaw1244",
     "samples": [
@@ -3441,7 +3405,6 @@
     "name": {
       "ja": "アリャワルル語"
     },
-    "rank": 2868,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/alya1239",
     "samples": [
@@ -3536,7 +3499,6 @@
     "name": {
       "ja": "バングガルラ語"
     },
-    "rank": 2874,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/bang1339",
     "samples": [
@@ -3631,7 +3593,6 @@
     "name": {
       "ja": "バルディ語"
     },
-    "rank": 2880,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/bard1255",
     "samples": [
@@ -3726,7 +3687,6 @@
     "name": {
       "ja": "バユング語"
     },
-    "rank": 2886,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/bayu1240",
     "samples": [
@@ -3821,7 +3781,6 @@
     "name": {
       "ja": "ブナバ語"
     },
-    "rank": 2892,
     "tags": ["natlang", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/buna1275",
     "samples": [
@@ -3916,7 +3875,6 @@
     "name": {
       "ja": "ブラルラ語"
     },
-    "rank": 2898,
     "tags": ["natlang", "australian", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bura1267",
     "samples": [
@@ -4011,7 +3969,6 @@
     "name": {
       "ja": "ダルンバル語"
     },
-    "rank": 2904,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dhar1248",
     "samples": [
@@ -4106,7 +4063,6 @@
     "name": {
       "ja": "ドジャプ方言"
     },
-    "rank": 2910,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/djap1238",
     "samples": [
@@ -4201,7 +4157,6 @@
     "name": {
       "ja": "ドジャウィ語"
     },
-    "rank": 2916,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/djaw1238",
     "samples": [
@@ -4296,7 +4251,6 @@
     "name": {
       "ja": "ドジナング語"
     },
-    "rank": 2922,
     "tags": ["natlang", "pama-nyungan", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/djin1253",
     "samples": [
@@ -4391,7 +4345,6 @@
     "name": {
       "ja": "ドゥーンギドジャウ方言"
     },
-    "rank": 2928,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/duun1241",
     "samples": [
@@ -4486,7 +4439,6 @@
     "name": {
       "ja": "ジャーブガイ語"
     },
-    "rank": 2934,
     "tags": ["natlang", "pama-nyungan", "australian", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dyaa1242",
     "samples": [
@@ -4581,7 +4533,6 @@
     "name": {
       "ja": "ガジルラベング語"
     },
-    "rank": 2940,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/gadj1243",
     "samples": [
@@ -4676,7 +4627,6 @@
     "name": {
       "ja": "ガルルワ語"
     },
-    "rank": 2946,
     "tags": ["natlang", "australian", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/gara1269",
     "samples": [
@@ -4771,7 +4721,6 @@
     "name": {
       "ja": "グガドジ語"
     },
-    "rank": 2952,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/guga1239",
     "samples": [
@@ -4866,7 +4815,6 @@
     "name": {
       "ja": "グルドジャル語"
     },
-    "rank": 2958,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/gurd1238",
     "samples": [
@@ -4961,7 +4909,6 @@
     "name": {
       "ja": "ジングル語"
     },
-    "rank": 2964,
     "tags": ["natlang", "australian", "ergative", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/djin1251",
     "samples": [
@@ -5056,7 +5003,6 @@
     "name": {
       "ja": "カラルコ・ミルニニ語"
     },
-    "rank": 2970,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/kala1379",
     "samples": [
@@ -5151,7 +5097,6 @@
     "name": {
       "ja": "カルカトゥング語"
     },
-    "rank": 2976,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kalk1246",
     "samples": [
@@ -5246,7 +5191,6 @@
     "name": {
       "ja": "カラドジェリ語"
     },
-    "rank": 2982,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kara1476",
     "samples": [
@@ -5341,7 +5285,6 @@
     "name": {
       "ja": "キトジャ語"
     },
-    "rank": 2988,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/kitj1240",
     "samples": [
@@ -5436,7 +5379,6 @@
     "name": {
       "ja": "クク・ヤランジ語"
     },
-    "rank": 2994,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kuku1273",
     "samples": [
@@ -5531,7 +5473,6 @@
     "name": {
       "ja": "クーングカリ・オフ・バルコー・流域語"
     },
-    "rank": 3000,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/kuun1236",
     "samples": [
@@ -5626,7 +5567,6 @@
     "name": {
       "ja": "リミルンガン語"
     },
-    "rank": 3006,
     "tags": ["natlang", "australian", "free-order", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/nucl1327",
     "samples": [
@@ -5721,7 +5661,6 @@
     "name": {
       "ja": "リンンギシグ語"
     },
-    "rank": 3012,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/leni1238",
     "samples": [
@@ -5816,7 +5755,6 @@
     "name": {
       "ja": "マリャンガパ方言"
     },
-    "rank": 3018,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/maly1234",
     "samples": [
@@ -5911,7 +5849,6 @@
     "name": {
       "ja": "マラヌンググ語"
     },
-    "rank": 3024,
     "tags": ["natlang", "australian", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mara1386",
     "samples": [
@@ -6006,7 +5943,6 @@
     "name": {
       "ja": "マルガニ語"
     },
-    "rank": 3030,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/marg1253",
     "samples": [
@@ -6101,7 +6037,6 @@
     "name": {
       "ja": "マウング語"
     },
-    "rank": 3036,
     "tags": ["natlang", "australian", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/maun1240",
     "samples": [
@@ -6196,7 +6131,6 @@
     "name": {
       "ja": "マイ・ヤピ方言"
     },
-    "rank": 3042,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/mayi1235",
     "samples": [
@@ -6291,7 +6225,6 @@
     "name": {
       "ja": "ンババラム語"
     },
-    "rank": 3048,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/mbab1239",
     "samples": [
@@ -6386,7 +6319,6 @@
     "name": {
       "ja": "ミリウング語"
     },
-    "rank": 3054,
     "tags": ["natlang", "australian", "classifier", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/miri1266",
     "samples": [
@@ -6481,7 +6413,6 @@
     "name": {
       "ja": "ンガンディ語"
     },
-    "rank": 3060,
     "tags": ["natlang", "australian", "grammatical-gender", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/ngan1295",
     "samples": [
@@ -6576,7 +6507,6 @@
     "name": {
       "ja": "ンガリニン語"
     },
-    "rank": 3066,
     "tags": ["natlang", "australian", "case-rich", "grammatical-gender", "ovs"],
     "source": "https://glottolog.org/resource/languoid/id/ngar1284",
     "samples": [
@@ -6671,7 +6601,6 @@
     "name": {
       "ja": "ングンバルル語"
     },
-    "rank": 3072,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/ngum1253",
     "samples": [
@@ -6766,7 +6695,6 @@
     "name": {
       "ja": "ンハング語"
     },
-    "rank": 3078,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yann1237",
     "samples": [
@@ -6861,7 +6789,6 @@
     "name": {
       "ja": "ピッタ・ピッタ語"
     },
-    "rank": 3084,
     "tags": [
       "natlang",
       "pama-nyungan",
@@ -6963,7 +6890,6 @@
     "name": {
       "ja": "ワガヤ語"
     },
-    "rank": 3090,
     "tags": [
       "natlang",
       "pama-nyungan",
@@ -7066,7 +6992,6 @@
     "name": {
       "ja": "ワジャルリ語"
     },
-    "rank": 3096,
     "tags": ["natlang", "pama-nyungan", "australian", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/waja1257",
     "samples": [
@@ -7161,7 +7086,6 @@
     "name": {
       "ja": "ワングクマラ方言"
     },
-    "rank": 3102,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/wong1246",
     "samples": [
@@ -7256,7 +7180,6 @@
     "name": {
       "ja": "ヌーンガー語（ワルダンディ方言）"
     },
-    "rank": 3108,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/ward1248",
     "samples": [
@@ -7351,7 +7274,6 @@
     "name": {
       "ja": "ウブイ語"
     },
-    "rank": 3114,
     "tags": ["natlang", "australian", "case-rich", "free-order", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/nung1290",
     "samples": [
@@ -7446,7 +7368,6 @@
     "name": {
       "ja": "ウルグル語"
     },
-    "rank": 3120,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/wulg1239",
     "samples": [
@@ -7541,7 +7462,6 @@
     "name": {
       "ja": "ヤガラ方言"
     },
-    "rank": 3126,
     "tags": ["natlang", "dialect", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yaga1262",
     "samples": [
@@ -7636,7 +7556,6 @@
     "name": {
       "ja": "ヤガラ・ジャンダイ語"
     },
-    "rank": 3132,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yaga1256",
     "samples": [
@@ -7731,7 +7650,6 @@
     "name": {
       "ja": "ヤングマン語"
     },
-    "rank": 3138,
     "tags": ["natlang", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yang1288",
     "samples": [
@@ -7826,7 +7744,6 @@
     "name": {
       "ja": "ヤニュワ語"
     },
-    "rank": 3144,
     "tags": ["natlang", "pama-nyungan", "australian", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/yany1243",
     "samples": [
@@ -7921,7 +7838,6 @@
     "name": {
       "ja": "ヤルリ語"
     },
-    "rank": 3150,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yarl1236",
     "samples": [
@@ -8016,7 +7932,6 @@
     "name": {
       "ja": "ユガンバル語"
     },
-    "rank": 3156,
     "tags": ["natlang", "pama-nyungan", "australian"],
     "source": "https://glottolog.org/resource/languoid/id/yuga1244",
     "samples": [

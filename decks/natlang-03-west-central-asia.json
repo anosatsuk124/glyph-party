@@ -4,7 +4,6 @@
     "name": {
       "ja": "アラビア語"
     },
-    "rank": 53,
     "tags": [
       "focus",
       "natlang",
@@ -110,7 +109,6 @@
     "name": {
       "ja": "エジプト・アラビア語"
     },
-    "rank": 267,
     "tags": [
       "focus",
       "natlang",
@@ -216,7 +214,6 @@
     "name": {
       "ja": "ヘブライ語"
     },
-    "rank": 166,
     "tags": [
       "focus",
       "natlang",
@@ -322,7 +319,6 @@
     "name": {
       "ja": "シリア語"
     },
-    "rank": 268,
     "tags": [
       "focus",
       "natlang",
@@ -429,7 +425,6 @@
     "name": {
       "ja": "ペルシア語"
     },
-    "rank": 159,
     "tags": [
       "focus",
       "natlang",
@@ -534,7 +529,6 @@
     "name": {
       "ja": "パシュトー語"
     },
-    "rank": 244,
     "tags": [
       "focus",
       "natlang",
@@ -639,7 +633,6 @@
     "name": {
       "ja": "クルド語"
     },
-    "rank": 245,
     "tags": [
       "focus",
       "natlang",
@@ -742,7 +735,6 @@
     "name": {
       "ja": "タジク語"
     },
-    "rank": 268,
     "tags": ["focus", "natlang", "ie", "iranian", "analytic", "sov", "nominative", "evidentiality"],
     "samples": [
       {
@@ -836,7 +828,6 @@
     "name": {
       "ja": "トルコ語"
     },
-    "rank": 151,
     "tags": [
       "focus",
       "natlang",
@@ -940,7 +931,6 @@
     "name": {
       "ja": "アゼルバイジャン語"
     },
-    "rank": 233,
     "tags": [
       "focus",
       "natlang",
@@ -1044,7 +1034,6 @@
     "name": {
       "ja": "ウズベク語"
     },
-    "rank": 232,
     "tags": [
       "focus",
       "natlang",
@@ -1147,7 +1136,6 @@
     "name": {
       "ja": "カザフ語"
     },
-    "rank": 231,
     "tags": [
       "focus",
       "natlang",
@@ -1251,7 +1239,6 @@
     "name": {
       "ja": "キルギス語"
     },
-    "rank": 268,
     "tags": [
       "focus",
       "natlang",
@@ -1355,7 +1342,6 @@
     "name": {
       "ja": "ウイグル語"
     },
-    "rank": 234,
     "tags": [
       "focus",
       "natlang",
@@ -1460,7 +1446,6 @@
     "name": {
       "ja": "トルクメン語"
     },
-    "rank": 269,
     "tags": [
       "focus",
       "natlang",
@@ -1564,7 +1549,6 @@
     "name": {
       "ja": "タタール語"
     },
-    "rank": 269,
     "tags": [
       "focus",
       "natlang",
@@ -1668,7 +1652,6 @@
     "name": {
       "ja": "チュヴァシ語"
     },
-    "rank": 269,
     "tags": [
       "focus",
       "natlang",
@@ -1771,7 +1754,6 @@
     "name": {
       "ja": "サハ語"
     },
-    "rank": 270,
     "tags": [
       "focus",
       "natlang",
@@ -1874,7 +1856,6 @@
     "name": {
       "ja": "モンゴル語"
     },
-    "rank": 235,
     "tags": [
       "focus",
       "natlang",
@@ -1977,7 +1958,6 @@
     "name": {
       "ja": "ブリヤート語"
     },
-    "rank": 270,
     "tags": [
       "focus",
       "natlang",
@@ -2080,7 +2060,6 @@
     "name": {
       "ja": "満洲語"
     },
-    "rank": 271,
     "tags": [
       "focus",
       "natlang",
@@ -2184,7 +2163,6 @@
     "name": {
       "ja": "エヴェンキ語"
     },
-    "rank": 271,
     "tags": [
       "focus",
       "natlang",
@@ -2287,7 +2265,6 @@
     "name": {
       "ja": "チュクチ語"
     },
-    "rank": 271,
     "tags": [
       "focus",
       "natlang",
@@ -2391,7 +2368,6 @@
     "name": {
       "ja": "ケット語"
     },
-    "rank": 272,
     "tags": [
       "focus",
       "natlang",
@@ -2494,7 +2470,6 @@
     "name": {
       "ja": "シュメール語"
     },
-    "rank": 272,
     "tags": [
       "focus",
       "natlang",

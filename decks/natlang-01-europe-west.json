@@ -4,7 +4,6 @@
     "name": {
       "ja": "英語"
     },
-    "rank": 50,
     "tags": ["focus", "natlang", "ie", "germanic", "analytic", "svo", "nominative"],
     "samples": [
       {
@@ -98,7 +97,6 @@
     "name": {
       "ja": "ドイツ語"
     },
-    "rank": 130,
     "tags": [
       "focus",
       "natlang",
@@ -202,7 +200,6 @@
     "name": {
       "ja": "オランダ語"
     },
-    "rank": 178,
     "tags": [
       "focus",
       "natlang",
@@ -306,7 +303,6 @@
     "name": {
       "ja": "スウェーデン語"
     },
-    "rank": 179,
     "tags": [
       "focus",
       "natlang",
@@ -410,7 +406,6 @@
     "name": {
       "ja": "ノルウェー語"
     },
-    "rank": 200,
     "tags": [
       "focus",
       "natlang",
@@ -514,7 +509,6 @@
     "name": {
       "ja": "デンマーク語"
     },
-    "rank": 201,
     "tags": [
       "focus",
       "natlang",
@@ -618,7 +612,6 @@
     "name": {
       "ja": "アイスランド語"
     },
-    "rank": 202,
     "tags": [
       "focus",
       "natlang",
@@ -722,7 +715,6 @@
     "name": {
       "ja": "アフリカーンス語"
     },
-    "rank": 230,
     "tags": ["focus", "natlang", "ie", "germanic", "analytic", "sov", "v2", "nominative"],
     "samples": [
       {
@@ -816,7 +808,6 @@
     "name": {
       "ja": "イディッシュ語"
     },
-    "rank": 253,
     "tags": [
       "focus",
       "natlang",
@@ -921,7 +912,6 @@
     "name": {
       "ja": "スペイン語"
     },
-    "rank": 52,
     "tags": [
       "focus",
       "natlang",
@@ -1024,7 +1014,6 @@
     "name": {
       "ja": "フランス語"
     },
-    "rank": 54,
     "tags": [
       "focus",
       "natlang",
@@ -1127,7 +1116,6 @@
     "name": {
       "ja": "ポルトガル語"
     },
-    "rank": 138,
     "tags": [
       "focus",
       "natlang",
@@ -1230,7 +1218,6 @@
     "name": {
       "ja": "イタリア語"
     },
-    "rank": 150,
     "tags": [
       "focus",
       "natlang",
@@ -1333,7 +1320,6 @@
     "name": {
       "ja": "ルーマニア語"
     },
-    "rank": 199,
     "tags": [
       "focus",
       "natlang",
@@ -1436,7 +1422,6 @@
     "name": {
       "ja": "カタルーニャ語"
     },
-    "rank": 252,
     "tags": [
       "focus",
       "natlang",
@@ -1539,7 +1524,6 @@
     "name": {
       "ja": "ラテン語"
     },
-    "rank": 206,
     "tags": [
       "focus",
       "natlang",
@@ -1644,7 +1628,6 @@
     "name": {
       "ja": "アイルランド語"
     },
-    "rank": 203,
     "tags": [
       "focus",
       "natlang",
@@ -1747,7 +1730,6 @@
     "name": {
       "ja": "ウェールズ語"
     },
-    "rank": 204,
     "tags": [
       "focus",
       "natlang",
@@ -1850,7 +1832,6 @@
     "name": {
       "ja": "スコットランド・ゲール語"
     },
-    "rank": 264,
     "tags": [
       "focus",
       "natlang",
@@ -1953,7 +1934,6 @@
     "name": {
       "ja": "バスク語"
     },
-    "rank": 205,
     "tags": [
       "focus",
       "natlang",
@@ -2056,7 +2036,6 @@
     "name": {
       "ja": "ギリシャ語"
     },
-    "rank": 165,
     "tags": ["focus", "natlang", "ie", "fusional", "svo", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -2150,7 +2129,6 @@
     "name": {
       "ja": "古代ギリシャ語"
     },
-    "rank": 207,
     "tags": [
       "focus",
       "natlang",

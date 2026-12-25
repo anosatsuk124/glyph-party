@@ -4,7 +4,6 @@
     "name": {
       "ja": "古ビルマ語"
     },
-    "rank": 2677,
     "tags": ["natlang", "classical", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/oldb1235",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "上古中国語"
     },
-    "rank": 2683,
     "tags": ["natlang", "classical", "sino-tibetan", "sinitic"],
     "source": "https://glottolog.org/resource/languoid/id/oldc1244",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "西夏語"
     },
-    "rank": 2707,
     "tags": ["natlang", "classical", "sino-tibetan", "tibeto-burman", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tang1334",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "朝鮮語（ラテ・中期コレアン方言）"
     },
-    "rank": 2719,
     "tags": ["natlang", "classical", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/late1258",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "アンガミ語"
     },
-    "rank": 2737,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/anga1288",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "アオ・ナガ語"
     },
-    "rank": 2743,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/aona1235",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "ショー語"
     },
-    "rank": 2761,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/asho1236",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "バナール語"
     },
-    "rank": 2785,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/bahn1262",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "バンタワ語"
     },
-    "rank": 2797,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bant1281",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "北京語"
     },
-    "rank": 2821,
     "tags": ["natlang", "dialect", "sino-tibetan", "sinitic"],
     "source": "https://glottolog.org/resource/languoid/id/beij1234",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "カヤウ語"
     },
-    "rank": 2851,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/brek1238",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "蔡家語"
     },
-    "rank": 2863,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/caij1234",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "カー語"
     },
-    "rank": 2869,
     "tags": [
       "natlang",
       "austroasiatic",
@@ -1248,7 +1235,6 @@
     "name": {
       "ja": "中部麻山フモン語"
     },
-    "rank": 2875,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/cent1394",
     "samples": [
@@ -1343,7 +1329,6 @@
     "name": {
       "ja": "チェパン語"
     },
-    "rank": 2887,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/chep1245",
     "samples": [
@@ -1438,7 +1423,6 @@
     "name": {
       "ja": "忠清方言"
     },
-    "rank": 2899,
     "tags": ["natlang", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/chun1247",
     "samples": [
@@ -1533,7 +1517,6 @@
     "name": {
       "ja": "メンパ語"
     },
-    "rank": 2935,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/dakp1242",
     "samples": [
@@ -1628,7 +1611,6 @@
     "name": {
       "ja": "大花苗語"
     },
-    "rank": 2941,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/larg1235",
     "samples": [
@@ -1723,7 +1705,6 @@
     "name": {
       "ja": "ディマサ語"
     },
-    "rank": 2953,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/dima1251",
     "samples": [
@@ -1818,7 +1799,6 @@
     "name": {
       "ja": "トーロン語"
     },
-    "rank": 2971,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -1921,7 +1901,6 @@
     "name": {
       "ja": "プロイク語"
     },
-    "rank": 3001,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/sulu1241",
     "samples": [
@@ -2016,7 +1995,6 @@
     "name": {
       "ja": "東部黔東苗語"
     },
-    "rank": 3007,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/east2370",
     "samples": [
@@ -2111,7 +2089,6 @@
     "name": {
       "ja": "東部湘西苗語"
     },
-    "rank": 3013,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/east2371",
     "samples": [
@@ -2206,7 +2183,6 @@
     "name": {
       "ja": "ガロ語"
     },
-    "rank": 3061,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -2310,7 +2286,6 @@
     "name": {
       "ja": "桂辺チワン語"
     },
-    "rank": 3085,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/guib1244",
     "samples": [
@@ -2405,7 +2380,6 @@
     "name": {
       "ja": "グルン語"
     },
-    "rank": 3091,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/guru1261",
     "samples": [
@@ -2500,7 +2474,6 @@
     "name": {
       "ja": "ハカ語"
     },
-    "rank": 3097,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/haka1240",
     "samples": [
@@ -2595,7 +2568,6 @@
     "name": {
       "ja": "東北方言"
     },
-    "rank": 3109,
     "tags": ["natlang", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/hamg1238",
     "samples": [
@@ -2690,7 +2662,6 @@
     "name": {
       "ja": "カルビ語"
     },
-    "rank": 3115,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/karb1241",
     "samples": [
@@ -2785,7 +2756,6 @@
     "name": {
       "ja": "リー語"
     },
-    "rank": 3127,
     "tags": ["natlang", "kra-dai", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/hlai1239",
     "samples": [
@@ -2880,7 +2850,6 @@
     "name": {
       "ja": "白苗語"
     },
-    "rank": 3133,
     "tags": ["natlang", "hmong-mien", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/hmon1333",
     "samples": [
@@ -2975,7 +2944,6 @@
     "name": {
       "ja": "義都語"
     },
-    "rank": 3157,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/idum1241",
     "samples": [
@@ -3070,7 +3038,6 @@
     "name": {
       "ja": "宮古語池間方言"
     },
-    "rank": 3162,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/ikem1235",
     "samples": [
@@ -3165,7 +3132,6 @@
     "name": {
       "ja": "ジャプク語"
     },
-    "rank": 3187,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -3268,7 +3234,6 @@
     "name": {
       "ja": "ジャラワ語"
     },
-    "rank": 3192,
     "tags": ["natlang", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/jara1245",
     "samples": [
@@ -3363,7 +3328,6 @@
     "name": {
       "ja": "炯奈語"
     },
-    "rank": 3197,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/jion1236",
     "samples": [
@@ -3458,7 +3422,6 @@
     "name": {
       "ja": "西南方言（朝鮮語）"
     },
-    "rank": 3202,
     "tags": ["natlang", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/chol1278",
     "samples": [
@@ -3553,7 +3516,6 @@
     "name": {
       "ja": "パダウン語"
     },
-    "rank": 3277,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/kaya1315",
     "samples": [
@@ -3648,7 +3610,6 @@
     "name": {
       "ja": "ケンシウ語"
     },
-    "rank": 3287,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/kens1248",
     "samples": [
@@ -3743,7 +3704,6 @@
     "name": {
       "ja": "カム・チベット語"
     },
-    "rank": 3302,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kham1282",
     "samples": [
@@ -3838,7 +3798,6 @@
     "name": {
       "ja": "クム語"
     },
-    "rank": 3317,
     "tags": [
       "natlang",
       "austroasiatic",
@@ -3941,7 +3900,6 @@
     "name": {
       "ja": "キュン語"
     },
-    "rank": 3322,
     "tags": ["natlang", "kra-dai", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/khun1259",
     "samples": [
@@ -4036,7 +3994,6 @@
     "name": {
       "ja": "ムン語"
     },
-    "rank": 3337,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/kimm1245",
     "samples": [
@@ -4131,7 +4088,6 @@
     "name": {
       "ja": "ミジュ語"
     },
-    "rank": 3342,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/miju1243",
     "samples": [
@@ -4226,7 +4182,6 @@
     "name": {
       "ja": "沖縄北部方言"
     },
-    "rank": 3392,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/kuni1268",
     "samples": [
@@ -4321,7 +4276,6 @@
     "name": {
       "ja": "東南方言"
     },
-    "rank": 3407,
     "tags": ["natlang", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/kyon1247",
     "samples": [
@@ -4416,7 +4370,6 @@
     "name": {
       "ja": "ラチ語"
     },
-    "rank": 3412,
     "tags": ["natlang", "kra-dai", "classifier", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/lach1248",
     "samples": [
@@ -4511,7 +4464,6 @@
     "name": {
       "ja": "ラギャ語"
     },
-    "rank": 3422,
     "tags": ["natlang", "kra-dai", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/lakk1238",
     "samples": [
@@ -4606,7 +4558,6 @@
     "name": {
       "ja": "タイ・ルー語"
     },
-    "rank": 3442,
     "tags": ["natlang", "kra-dai", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/luuu1242",
     "samples": [
@@ -4701,7 +4652,6 @@
     "name": {
       "ja": "羅泊河フモン語"
     },
-    "rank": 3447,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/luop1235",
     "samples": [
@@ -4796,7 +4746,6 @@
     "name": {
       "ja": "マナン語"
     },
-    "rank": 3462,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mana1288",
     "samples": [
@@ -4891,7 +4840,6 @@
     "name": {
       "ja": "マン語"
     },
-    "rank": 3467,
     "tags": ["natlang", "austroasiatic", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/mang1378",
     "samples": [
@@ -4986,7 +4934,6 @@
     "name": {
       "ja": "マオナン語"
     },
-    "rank": 3472,
     "tags": ["natlang", "kra-dai", "classifier", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/maon1241",
     "samples": [
@@ -5081,7 +5028,6 @@
     "name": {
       "ja": "梅県語"
     },
-    "rank": 3477,
     "tags": ["natlang", "dialect", "sino-tibetan", "sinitic"],
     "source": "https://glottolog.org/resource/languoid/id/yuet1238",
     "samples": [
@@ -5176,7 +5122,6 @@
     "name": {
       "ja": "モーケン語"
     },
-    "rank": 3492,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/moke1242",
     "samples": [
@@ -5271,7 +5216,6 @@
     "name": {
       "ja": "ムーラオ語"
     },
-    "rank": 3507,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/mula1253",
     "samples": [
@@ -5366,7 +5310,6 @@
     "name": {
       "ja": "ムオン語"
     },
-    "rank": 3517,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/muon1246",
     "samples": [
@@ -5461,7 +5404,6 @@
     "name": {
       "ja": "北部貴陽フモン語"
     },
-    "rank": 3567,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/nort1545",
     "samples": [
@@ -5556,7 +5498,6 @@
     "name": {
       "ja": "北部恵水フモン語"
     },
-    "rank": 3572,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/nort2749",
     "samples": [
@@ -5651,7 +5592,6 @@
     "name": {
       "ja": "スリン・クメール語"
     },
-    "rank": 3577,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/nort2684",
     "samples": [
@@ -5746,7 +5686,6 @@
     "name": {
       "ja": "北部黔東苗語"
     },
-    "rank": 3587,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/nort2747",
     "samples": [
@@ -5841,7 +5780,6 @@
     "name": {
       "ja": "プリ語"
     },
-    "rank": 3597,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2732",
     "samples": [
@@ -5936,7 +5874,6 @@
     "name": {
       "ja": "アヌン語"
     },
-    "rank": 3617,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nung1282",
     "samples": [
@@ -6031,7 +5968,6 @@
     "name": {
       "ja": "ヌン語（台語）"
     },
-    "rank": 3622,
     "tags": ["natlang", "kra-dai", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/nung1283",
     "samples": [
@@ -6126,7 +6062,6 @@
     "name": {
       "ja": "ニャークル語"
     },
-    "rank": 3627,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/nyah1250",
     "samples": [
@@ -6221,7 +6156,6 @@
     "name": {
       "ja": "パナ語"
     },
-    "rank": 3656,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/pana1310",
     "samples": [
@@ -6316,7 +6250,6 @@
     "name": {
       "ja": "ペアール語"
     },
-    "rank": 3660,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/pear1247",
     "samples": [
@@ -6411,7 +6344,6 @@
     "name": {
       "ja": "東ポー語"
     },
-    "rank": 3671,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/pwoe1235",
     "samples": [
@@ -6506,7 +6438,6 @@
     "name": {
       "ja": "チョユ語"
     },
-    "rank": 3677,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/quey1238",
     "samples": [
@@ -6601,7 +6532,6 @@
     "name": {
       "ja": "薩摩弁"
     },
-    "rank": 3686,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/sats1242",
     "samples": [
@@ -6696,7 +6626,6 @@
     "name": {
       "ja": "セダン語"
     },
-    "rank": 3689,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/seda1262",
     "samples": [
@@ -6791,7 +6720,6 @@
     "name": {
       "ja": "セマイ語"
     },
-    "rank": 3695,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/sema1266",
     "samples": [
@@ -6886,7 +6814,6 @@
     "name": {
       "ja": "スゴー語"
     },
-    "rank": 3701,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -6989,7 +6916,6 @@
     "name": {
       "ja": "シャン語"
     },
-    "rank": 3704,
     "tags": ["natlang", "kra-dai", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/shan1277",
     "samples": [
@@ -7084,7 +7010,6 @@
     "name": {
       "ja": "シェ語"
     },
-    "rank": 3707,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/shee1238",
     "samples": [
@@ -7179,7 +7104,6 @@
     "name": {
       "ja": "首里方言"
     },
-    "rank": 3713,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/shur1243",
     "samples": [
@@ -7274,7 +7198,6 @@
     "name": {
       "ja": "奄美大島南部方言"
     },
-    "rank": 3731,
     "tags": ["natlang", "dialect", "japonic", "cjk", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/sout2954",
     "samples": [
@@ -7369,7 +7292,6 @@
     "name": {
       "ja": "トン語"
     },
-    "rank": 3734,
     "tags": ["natlang", "kra-dai", "classifier", "polysynthetic", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/sout2741",
     "samples": [
@@ -7464,7 +7386,6 @@
     "name": {
       "ja": "南部黔東苗語"
     },
-    "rank": 3737,
     "tags": ["natlang", "hmong-mien"],
     "source": "https://glottolog.org/resource/languoid/id/sout2754",
     "samples": [
@@ -7559,7 +7480,6 @@
     "name": {
       "ja": "南タイ語"
     },
-    "rank": 3740,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/sout2746",
     "samples": [
@@ -7654,7 +7574,6 @@
     "name": {
       "ja": "スイ語"
     },
-    "rank": 3746,
     "tags": ["natlang", "kra-dai", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/suii1243",
     "samples": [
@@ -7749,7 +7668,6 @@
     "name": {
       "ja": "タイ・ヌア語"
     },
-    "rank": 3752,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/tain1252",
     "samples": [
@@ -7844,7 +7762,6 @@
     "name": {
       "ja": "タンプアン語"
     },
-    "rank": 3755,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/tamp1251",
     "samples": [
@@ -7939,7 +7856,6 @@
     "name": {
       "ja": "多良間方言"
     },
-    "rank": 3758,
     "tags": ["natlang", "dialect", "japonic", "cjk", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tara1319",
     "samples": [
@@ -8034,7 +7950,6 @@
     "name": {
       "ja": "徳之島方言"
     },
-    "rank": 3767,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/toku1246",
     "samples": [
@@ -8129,7 +8044,6 @@
     "name": {
       "ja": "ツァンラ語"
     },
-    "rank": 3779,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tsha1245",
     "samples": [
@@ -8224,7 +8138,6 @@
     "name": {
       "ja": "カトゥ語"
     },
-    "rank": 3821,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/west2398",
     "samples": [
@@ -8319,7 +8232,6 @@
     "name": {
       "ja": "東部方言"
     },
-    "rank": 3824,
     "tags": [
       "natlang",
       "dialect",
@@ -8423,7 +8335,6 @@
     "name": {
       "ja": "廈門語"
     },
-    "rank": 3827,
     "tags": ["natlang", "dialect", "sino-tibetan", "sinitic"],
     "source": "https://glottolog.org/resource/languoid/id/xiam1236",
     "samples": [
@@ -8518,7 +8429,6 @@
     "name": {
       "ja": "仙島語"
     },
-    "rank": 3830,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/xian1249",
     "samples": [
@@ -8613,7 +8523,6 @@
     "name": {
       "ja": "与論島方言"
     },
-    "rank": 3839,
     "tags": ["natlang", "dialect", "japonic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/yoro1243",
     "samples": [
@@ -8708,7 +8617,6 @@
     "name": {
       "ja": "左江チワン語"
     },
-    "rank": 3842,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/zuoj1238",
     "samples": [
@@ -8803,7 +8711,6 @@
     "name": {
       "ja": "スイ語（アニャング方言）"
     },
-    "rank": 3845,
     "tags": ["natlang", "dialect", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/anya1244",
     "samples": [
@@ -8898,7 +8805,6 @@
     "name": {
       "ja": "ベシシ語"
     },
-    "rank": 3851,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/besi1244",
     "samples": [
@@ -8993,7 +8899,6 @@
     "name": {
       "ja": "ビアオ・ジアオ・ミエン語"
     },
-    "rank": 3857,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/biao1254",
     "samples": [
@@ -9088,7 +8993,6 @@
     "name": {
       "ja": "ビチョム方言"
     },
-    "rank": 3860,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/bich1234",
     "samples": [
@@ -9183,7 +9087,6 @@
     "name": {
       "ja": "ビト語"
     },
-    "rank": 3863,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/bitt1240",
     "samples": [
@@ -9278,7 +9181,6 @@
     "name": {
       "ja": "ブラング語"
     },
-    "rank": 3866,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/blan1242",
     "samples": [
@@ -9373,7 +9275,6 @@
     "name": {
       "ja": "ボカル・ラモ語"
     },
-    "rank": 3869,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -9476,7 +9377,6 @@
     "name": {
       "ja": "ボリュ語"
     },
-    "rank": 3872,
     "tags": ["natlang", "austroasiatic", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/boly1239",
     "samples": [
@@ -9571,7 +9471,6 @@
     "name": {
       "ja": "ブガン語"
     },
-    "rank": 3875,
     "tags": ["natlang", "austroasiatic", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/buga1247",
     "samples": [
@@ -9666,7 +9565,6 @@
     "name": {
       "ja": "ブナン語"
     },
-    "rank": 3878,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/gahr1239",
     "samples": [
@@ -9761,7 +9659,6 @@
     "name": {
       "ja": "ブウェ・カレン語"
     },
-    "rank": 3881,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/bwek1238",
     "samples": [
@@ -9856,7 +9753,6 @@
     "name": {
       "ja": "中部チョング語"
     },
-    "rank": 3887,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/cent2314",
     "samples": [
@@ -9951,7 +9847,6 @@
     "name": {
       "ja": "中部ゲラオ・カウ語"
     },
-    "rank": 3890,
     "tags": ["natlang", "kra-dai", "classifier", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/qaua1234",
     "samples": [
@@ -10046,7 +9941,6 @@
     "name": {
       "ja": "チャドング語"
     },
-    "rank": 3893,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/chad1240",
     "samples": [
@@ -10141,7 +10035,6 @@
     "name": {
       "ja": "チャング・ナガ語"
     },
-    "rank": 3896,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/chan1313",
     "samples": [
@@ -10236,7 +10129,6 @@
     "name": {
       "ja": "閩南語（チャオシャン方言）"
     },
-    "rank": 3899,
     "tags": ["natlang", "dialect", "sino-tibetan", "sinitic"],
     "source": "https://glottolog.org/resource/languoid/id/chao1239",
     "samples": [
@@ -10331,7 +10223,6 @@
     "name": {
       "ja": "チェウォング語"
     },
-    "rank": 3902,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/chew1245",
     "samples": [
@@ -10426,7 +10317,6 @@
     "name": {
       "ja": "チョング・オフ・チャンサブリ語"
     },
-    "rank": 3905,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/chon1284",
     "samples": [
@@ -10521,7 +10411,6 @@
     "name": {
       "ja": "クア語"
     },
-    "rank": 3908,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/cuaa1241",
     "samples": [
@@ -10616,7 +10505,6 @@
     "name": {
       "ja": "ザオ・ミン語"
     },
-    "rank": 3917,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/dzao1238",
     "samples": [
@@ -10711,7 +10599,6 @@
     "name": {
       "ja": "エマ・ブヤング語"
     },
-    "rank": 3920,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/emab1235",
     "samples": [
@@ -10806,7 +10693,6 @@
     "name": {
       "ja": "エリュアン方言"
     },
-    "rank": 3923,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/eryu1239",
     "samples": [
@@ -10901,7 +10787,6 @@
     "name": {
       "ja": "ハゲイ・ゲラオ語"
     },
-    "rank": 3925,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/gree1278",
     "samples": [
@@ -10996,7 +10881,6 @@
     "name": {
       "ja": "ハラング語"
     },
-    "rank": 3927,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/hala1252",
     "samples": [
@@ -11091,7 +10975,6 @@
     "name": {
       "ja": "ヘキング方言"
     },
-    "rank": 3929,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/heqi1238",
     "samples": [
@@ -11186,7 +11069,6 @@
     "name": {
       "ja": "フ語"
     },
-    "rank": 3931,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/huuu1240",
     "samples": [
@@ -11281,7 +11163,6 @@
     "name": {
       "ja": "インディア・リンガム語"
     },
-    "rank": 3935,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/lyng1241",
     "samples": [
@@ -11376,7 +11257,6 @@
     "name": {
       "ja": "ジェリガオン方言"
     },
-    "rank": 3941,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/jeri1243",
     "samples": [
@@ -11471,7 +11351,6 @@
     "name": {
       "ja": "カラクタング・モンパ語"
     },
-    "rank": 3943,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/kala1376",
     "samples": [
@@ -11566,7 +11445,6 @@
     "name": {
       "ja": "ハ・フォング方言"
     },
-    "rank": 3945,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/khap1242",
     "samples": [
@@ -11661,7 +11539,6 @@
     "name": {
       "ja": "ホイタム方言"
     },
-    "rank": 3949,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/khoi1252",
     "samples": [
@@ -11756,7 +11633,6 @@
     "name": {
       "ja": "クリアング・フロル語"
     },
-    "rank": 3953,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/ngeq1245",
     "samples": [
@@ -11851,7 +11727,6 @@
     "name": {
       "ja": "ラングニアン・ブヤング語"
     },
-    "rank": 3955,
     "tags": ["natlang", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/lang1316",
     "samples": [
@@ -11946,7 +11821,6 @@
     "name": {
       "ja": "ラヴェン語"
     },
-    "rank": 3957,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/lave1248",
     "samples": [
@@ -12041,7 +11915,6 @@
     "name": {
       "ja": "リアングマイ・ナガ語"
     },
-    "rank": 3959,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/lian1251",
     "samples": [
@@ -12136,7 +12009,6 @@
     "name": {
       "ja": "下流タオイフ語"
     },
-    "rank": 3961,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/lowe1395",
     "samples": [
@@ -12231,7 +12103,6 @@
     "name": {
       "ja": "マリエング方言"
     },
-    "rank": 3963,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/mali1278",
     "samples": [
@@ -12326,7 +12197,6 @@
     "name": {
       "ja": "マン・メト語"
     },
-    "rank": 3965,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/manm1238",
     "samples": [
@@ -12421,7 +12291,6 @@
     "name": {
       "ja": "マリング・ナガ語"
     },
-    "rank": 3969,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -12524,7 +12393,6 @@
     "name": {
       "ja": "ミシェド・グレアト・アンダマネセ方言"
     },
-    "rank": 3971,
     "tags": ["natlang", "dialect"],
     "source": "https://glottolog.org/resource/languoid/id/mixe1288",
     "samples": [
@@ -12619,7 +12487,6 @@
     "name": {
       "ja": "ムラブリ語"
     },
-    "rank": 3973,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/mlab1235",
     "samples": [
@@ -12714,7 +12581,6 @@
     "name": {
       "ja": "ナンプフリ方言"
     },
-    "rank": 3975,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/namp1239",
     "samples": [
@@ -12809,7 +12675,6 @@
     "name": {
       "ja": "ナンコウリ方言"
     },
-    "rank": 3977,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/nanc1247",
     "samples": [
@@ -12904,7 +12769,6 @@
     "name": {
       "ja": "ングオン語"
     },
-    "rank": 3979,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/nguo1239",
     "samples": [
@@ -12999,7 +12863,6 @@
     "name": {
       "ja": "ノクテ・ナガ語"
     },
-    "rank": 3981,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -13102,7 +12965,6 @@
     "name": {
       "ja": "オドゥ語"
     },
-    "rank": 3983,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/oduu1239",
     "samples": [
@@ -13197,7 +13059,6 @@
     "name": {
       "ja": "パ・フング語"
     },
-    "rank": 3985,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/pahn1237",
     "samples": [
@@ -13292,7 +13153,6 @@
     "name": {
       "ja": "パコフ語"
     },
-    "rank": 3987,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/paco1243",
     "samples": [
@@ -13387,7 +13247,6 @@
     "name": {
       "ja": "スイ語（パンドング方言）"
     },
-    "rank": 3989,
     "tags": ["natlang", "dialect", "kra-dai"],
     "source": "https://glottolog.org/resource/languoid/id/pand1262",
     "samples": [
@@ -13482,7 +13341,6 @@
     "name": {
       "ja": "フォング方言"
     },
-    "rank": 3993,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/phon1243",
     "samples": [
@@ -13577,7 +13435,6 @@
     "name": {
       "ja": "フォング・クニアング語"
     },
-    "rank": 3995,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/phon1246",
     "samples": [
@@ -13672,7 +13529,6 @@
     "name": {
       "ja": "プライ語"
     },
-    "rank": 3997,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/phai1238",
     "samples": [
@@ -13767,7 +13623,6 @@
     "name": {
       "ja": "プウォ・北部カレン語"
     },
-    "rank": 3999,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/pwon1235",
     "samples": [
@@ -13862,7 +13717,6 @@
     "name": {
       "ja": "レンガオ語"
     },
-    "rank": 4005,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/reng1252",
     "samples": [
@@ -13957,7 +13811,6 @@
     "name": {
       "ja": "チュット語（ルク方言）"
     },
-    "rank": 4007,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/rucc1239",
     "samples": [
@@ -14052,7 +13905,6 @@
     "name": {
       "ja": "セマク・ベリ語"
     },
-    "rank": 4013,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "ergative"],
     "source": "https://glottolog.org/resource/languoid/id/sema1265",
     "samples": [
@@ -14147,7 +13999,6 @@
     "name": {
       "ja": "セメライ語"
     },
-    "rank": 4015,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "ergative", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/seme1247",
     "samples": [
@@ -14242,7 +14093,6 @@
     "name": {
       "ja": "朝鮮語（セオウル方言）"
     },
-    "rank": 4017,
     "tags": ["natlang", "dialect", "koreanic", "cjk"],
     "source": "https://glottolog.org/resource/languoid/id/seou1239",
     "samples": [
@@ -14337,7 +14187,6 @@
     "name": {
       "ja": "ソムライ・オフ・バッタンバング・ソムレ・オフ・シエム・レアプ語"
     },
-    "rank": 4019,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/somr1240",
     "samples": [
@@ -14432,7 +14281,6 @@
     "name": {
       "ja": "南部トゥジア語"
     },
-    "rank": 4021,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/sout2739",
     "samples": [
@@ -14527,7 +14375,6 @@
     "name": {
       "ja": "スオイ語"
     },
-    "rank": 4025,
     "tags": ["natlang", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/suoy1242",
     "samples": [
@@ -14622,7 +14469,6 @@
     "name": {
       "ja": "スリン方言"
     },
-    "rank": 4027,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/suri1265",
     "samples": [
@@ -14717,7 +14563,6 @@
     "name": {
       "ja": "タウラ語"
     },
-    "rank": 4029,
     "tags": [
       "natlang",
       "sino-tibetan",
@@ -14820,7 +14665,6 @@
     "name": {
       "ja": "サヴング語"
     },
-    "rank": 4031,
     "tags": ["natlang", "austroasiatic", "mon-khmer", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/aheu1239",
     "samples": [
@@ -14915,7 +14759,6 @@
     "name": {
       "ja": "トウム方言"
     },
-    "rank": 4036,
     "tags": ["natlang", "dialect", "austroasiatic", "mon-khmer"],
     "source": "https://glottolog.org/resource/languoid/id/toum1239",
     "samples": [
@@ -15010,7 +14853,6 @@
     "name": {
       "ja": "タンクル語（ウフルル方言）"
     },
-    "rank": 4037,
     "tags": ["natlang", "dialect", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/ukhr1238",
     "samples": [
@@ -15105,7 +14947,6 @@
     "name": {
       "ja": "ワル・ジャインティア語"
     },
-    "rank": 4040,
     "tags": [
       "natlang",
       "austroasiatic",
@@ -15208,7 +15049,6 @@
     "name": {
       "ja": "ウェワウ語"
     },
-    "rank": 4041,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/wewa1238",
     "samples": [
@@ -15303,7 +15143,6 @@
     "name": {
       "ja": "インバウ・カレン語"
     },
-    "rank": 4042,
     "tags": ["natlang", "sino-tibetan", "tibeto-burman"],
     "source": "https://glottolog.org/resource/languoid/id/yinb1236",
     "samples": [
@@ -15398,7 +15237,6 @@
     "name": {
       "ja": "ヨウヌオ・ブヌ語"
     },
-    "rank": 4043,
     "tags": ["natlang", "hmong-mien", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/youn1235",
     "samples": [

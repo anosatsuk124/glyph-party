@@ -4,7 +4,6 @@
     "name": {
       "ja": "関西弁（大阪弁）"
     },
-    "rank": 2560,
     "tags": [
       "natlang",
       "dialect",
@@ -110,7 +109,6 @@
     "name": {
       "ja": "京都弁"
     },
-    "rank": 2561,
     "tags": [
       "natlang",
       "dialect",
@@ -216,7 +214,6 @@
     "name": {
       "ja": "津軽弁"
     },
-    "rank": 2562,
     "tags": [
       "natlang",
       "dialect",
@@ -322,7 +319,6 @@
     "name": {
       "ja": "秋田弁"
     },
-    "rank": 2563,
     "tags": [
       "natlang",
       "dialect",
@@ -428,7 +424,6 @@
     "name": {
       "ja": "仙台弁"
     },
-    "rank": 2564,
     "tags": [
       "natlang",
       "dialect",
@@ -534,7 +529,6 @@
     "name": {
       "ja": "名古屋弁"
     },
-    "rank": 2565,
     "tags": [
       "natlang",
       "dialect",
@@ -640,7 +634,6 @@
     "name": {
       "ja": "広島弁"
     },
-    "rank": 2566,
     "tags": [
       "natlang",
       "dialect",
@@ -746,7 +739,6 @@
     "name": {
       "ja": "土佐弁（高知方言）"
     },
-    "rank": 2567,
     "tags": [
       "natlang",
       "dialect",
@@ -852,7 +844,6 @@
     "name": {
       "ja": "讃岐弁（香川方言）"
     },
-    "rank": 2568,
     "tags": [
       "natlang",
       "dialect",
@@ -958,7 +949,6 @@
     "name": {
       "ja": "博多弁"
     },
-    "rank": 2569,
     "tags": [
       "natlang",
       "dialect",
@@ -1064,7 +1054,6 @@
     "name": {
       "ja": "鹿児島弁（薩摩方言）"
     },
-    "rank": 2570,
     "tags": [
       "natlang",
       "dialect",
@@ -1170,7 +1159,6 @@
     "name": {
       "ja": "熊本弁"
     },
-    "rank": 2571,
     "tags": [
       "natlang",
       "dialect",
@@ -1276,7 +1264,6 @@
     "name": {
       "ja": "甲州弁（山梨方言）"
     },
-    "rank": 2572,
     "tags": [
       "natlang",
       "dialect",
@@ -1382,7 +1369,6 @@
     "name": {
       "ja": "富山弁"
     },
-    "rank": 2573,
     "tags": [
       "natlang",
       "dialect",
@@ -1488,7 +1474,6 @@
     "name": {
       "ja": "ウチナーヤマトゥグチ（沖縄大和口）"
     },
-    "rank": 2574,
     "tags": [
       "natlang",
       "dialect",
@@ -1594,7 +1579,6 @@
     "name": {
       "ja": "八丈語"
     },
-    "rank": 2575,
     "tags": [
       "natlang",
       "dialect",
@@ -1699,7 +1683,6 @@
     "name": {
       "ja": "奄美語"
     },
-    "rank": 2576,
     "tags": [
       "natlang",
       "dialect",
@@ -1804,7 +1787,6 @@
     "name": {
       "ja": "宮古語"
     },
-    "rank": 2577,
     "tags": [
       "natlang",
       "dialect",
@@ -1909,7 +1891,6 @@
     "name": {
       "ja": "八重山語"
     },
-    "rank": 2578,
     "tags": [
       "natlang",
       "dialect",
@@ -2014,7 +1995,6 @@
     "name": {
       "ja": "与那国語"
     },
-    "rank": 2579,
     "tags": [
       "natlang",
       "dialect",
@@ -2119,7 +2099,6 @@
     "name": {
       "ja": "潮州語"
     },
-    "rank": 2580,
     "tags": [
       "natlang",
       "dialect",
@@ -2227,7 +2206,6 @@
     "name": {
       "ja": "福州語（閩東語）"
     },
-    "rank": 2581,
     "tags": [
       "natlang",
       "dialect",
@@ -2335,7 +2313,6 @@
     "name": {
       "ja": "閩北語（建甌方言）"
     },
-    "rank": 2582,
     "tags": [
       "natlang",
       "dialect",
@@ -2443,7 +2420,6 @@
     "name": {
       "ja": "莆仙語"
     },
-    "rank": 2583,
     "tags": [
       "natlang",
       "dialect",
@@ -2551,7 +2527,6 @@
     "name": {
       "ja": "温州語（呉語）"
     },
-    "rank": 2584,
     "tags": [
       "natlang",
       "dialect",
@@ -2659,7 +2634,6 @@
     "name": {
       "ja": "蘇州語（呉語）"
     },
-    "rank": 2585,
     "tags": [
       "natlang",
       "dialect",
@@ -2767,7 +2741,6 @@
     "name": {
       "ja": "贛語（南昌方言）"
     },
-    "rank": 2586,
     "tags": [
       "natlang",
       "dialect",
@@ -2875,7 +2848,6 @@
     "name": {
       "ja": "湘語（長沙方言）"
     },
-    "rank": 2587,
     "tags": [
       "natlang",
       "dialect",
@@ -2983,7 +2955,6 @@
     "name": {
       "ja": "晋語（太原方言）"
     },
-    "rank": 2588,
     "tags": [
       "natlang",
       "dialect",
@@ -3091,7 +3062,6 @@
     "name": {
       "ja": "台山語（粤語）"
     },
-    "rank": 2589,
     "tags": [
       "natlang",
       "dialect",
@@ -3199,7 +3169,6 @@
     "name": {
       "ja": "四川官話（四川語）"
     },
-    "rank": 2590,
     "tags": [
       "natlang",
       "dialect",
@@ -3307,7 +3276,6 @@
     "name": {
       "ja": "東北官話"
     },
-    "rank": 2591,
     "tags": [
       "natlang",
       "dialect",
@@ -3415,7 +3383,6 @@
     "name": {
       "ja": "慶尚方言（釜山・大邱方言）"
     },
-    "rank": 2592,
     "tags": [
       "natlang",
       "dialect",
@@ -3520,7 +3487,6 @@
     "name": {
       "ja": "イーサーン語（東北タイ方言）"
     },
-    "rank": 2593,
     "tags": [
       "natlang",
       "dialect",
@@ -3626,7 +3592,6 @@
     "name": {
       "ja": "北タイ語（ランナー語）"
     },
-    "rank": 2594,
     "tags": [
       "natlang",
       "dialect",

@@ -4,7 +4,6 @@
     "name": {
       "ja": "古典ナワトル語"
     },
-    "rank": 2654,
     "tags": ["natlang", "classical", "uto-aztecan", "polysynthetic", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/clas1250",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "アチョマウィ語"
     },
-    "rank": 2660,
     "tags": ["natlang", "evidentiality", "nominative", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/achu1247",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "アトナ語"
     },
-    "rank": 2666,
     "tags": ["natlang", "na-dene"],
     "source": "https://glottolog.org/resource/languoid/id/ahte1237",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "アラバマ語"
     },
-    "rank": 2672,
     "tags": ["natlang", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/alab1237",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "アルシー語"
     },
-    "rank": 2678,
     "tags": ["natlang", "isolate", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/alse1251",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "アラパホー語"
     },
-    "rank": 2684,
     "tags": ["natlang", "algic", "evidentiality", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/arap1274",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "アタカパ語"
     },
-    "rank": 2690,
     "tags": ["natlang", "isolate", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/atak1252",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "ヌーハルク語"
     },
-    "rank": 2696,
     "tags": ["natlang", "salishan", "classifier", "evidentiality", "grammatical-gender", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/bell1243",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "ブリブリ語"
     },
-    "rank": 2702,
     "tags": ["natlang", "chibchan", "classifier", "ergative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/brib1243",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "キャリア語"
     },
-    "rank": 2708,
     "tags": ["natlang", "na-dene", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/carr1249",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "チルコティン語"
     },
-    "rank": 2714,
     "tags": ["natlang", "na-dene", "classifier", "grammatical-gender", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/chil1280",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "チョクトー語"
     },
-    "rank": 2720,
     "tags": ["natlang", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/choc1276",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "ココパ語"
     },
-    "rank": 2726,
     "tags": ["natlang", "yuman"],
     "source": "https://glottolog.org/resource/languoid/id/coco1261",
     "samples": [
@@ -1239,7 +1226,6 @@
     "name": {
       "ja": "コマンチェ語"
     },
-    "rank": 2732,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/coma1245",
     "samples": [
@@ -1334,7 +1320,6 @@
     "name": {
       "ja": "島嶼チュマシュ語"
     },
-    "rank": 2738,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/cruz1243",
     "samples": [
@@ -1429,7 +1414,6 @@
     "name": {
       "ja": "クイトラテック語"
     },
-    "rank": 2744,
     "tags": ["natlang", "isolate"],
     "source": "https://glottolog.org/resource/languoid/id/cuit1236",
     "samples": [
@@ -1524,7 +1508,6 @@
     "name": {
       "ja": "エセレン語"
     },
-    "rank": 2750,
     "tags": ["natlang", "isolate", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/esse1238",
     "samples": [
@@ -1619,7 +1602,6 @@
     "name": {
       "ja": "ハルコメレム語"
     },
-    "rank": 2756,
     "tags": ["natlang", "salishan", "classifier", "evidentiality", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/halk1245",
     "samples": [
@@ -1714,7 +1696,6 @@
     "name": {
       "ja": "シエラポポルカ語"
     },
-    "rank": 2762,
     "tags": ["natlang", "mixe-zoquean", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/high1276",
     "samples": [
@@ -1809,7 +1790,6 @@
     "name": {
       "ja": "ウイチョル語"
     },
-    "rank": 2768,
     "tags": ["natlang", "uto-aztecan", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/huic1243",
     "samples": [
@@ -1904,7 +1884,6 @@
     "name": {
       "ja": "地峡メカヤパン・ナワトル語"
     },
-    "rank": 2774,
     "tags": ["natlang", "uto-aztecan", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/isth1242",
     "samples": [
@@ -1999,7 +1978,6 @@
     "name": {
       "ja": "カラーリット語"
     },
-    "rank": 2780,
     "tags": [
       "natlang",
       "eskimo-aleut",
@@ -2103,7 +2081,6 @@
     "name": {
       "ja": "島嶼カリブ語"
     },
-    "rank": 2786,
     "tags": ["natlang", "arawakan", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/isla1278",
     "samples": [
@@ -2198,7 +2175,6 @@
     "name": {
       "ja": "カリスペル語"
     },
-    "rank": 2792,
     "tags": ["natlang", "salishan", "case-rich", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/kali1308",
     "samples": [
@@ -2293,7 +2269,6 @@
     "name": {
       "ja": "キャロック語"
     },
-    "rank": 2798,
     "tags": ["natlang", "isolate", "evidentiality", "free-order", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/karo1304",
     "samples": [
@@ -2388,7 +2363,6 @@
     "name": {
       "ja": "キリワ語"
     },
-    "rank": 2804,
     "tags": ["natlang", "yuman", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kili1268",
     "samples": [
@@ -2483,7 +2457,6 @@
     "name": {
       "ja": "カイオワ語"
     },
-    "rank": 2810,
     "tags": ["natlang", "ergative", "evidentiality", "grammatical-gender", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/kiow1266",
     "samples": [
@@ -2578,7 +2551,6 @@
     "name": {
       "ja": "クテナイ語"
     },
-    "rank": 2816,
     "tags": ["natlang", "isolate", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/kute1249",
     "samples": [
@@ -2673,7 +2645,6 @@
     "name": {
       "ja": "クヮキゥートル語"
     },
-    "rank": 2822,
     "tags": ["natlang", "evidentiality", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/kwak1269",
     "samples": [
@@ -2768,7 +2739,6 @@
     "name": {
       "ja": "リルエット語"
     },
-    "rank": 2828,
     "tags": ["natlang", "salishan", "classifier", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/lill1248",
     "samples": [
@@ -2863,7 +2833,6 @@
     "name": {
       "ja": "下チヘリス語"
     },
-    "rank": 2834,
     "tags": ["natlang", "salishan", "classifier", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/lowe1427",
     "samples": [
@@ -2958,7 +2927,6 @@
     "name": {
       "ja": "ルイセーニョ語"
     },
-    "rank": 2840,
     "tags": ["natlang", "uto-aztecan", "free-order", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/luis1253",
     "samples": [
@@ -3053,7 +3021,6 @@
     "name": {
       "ja": "マヨ語"
     },
-    "rank": 2846,
     "tags": ["natlang", "uto-aztecan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mayo1264",
     "samples": [
@@ -3148,7 +3115,6 @@
     "name": {
       "ja": "ミスキート語"
     },
-    "rank": 2852,
     "tags": ["natlang", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/misk1235",
     "samples": [
@@ -3243,7 +3209,6 @@
     "name": {
       "ja": "モハベ語"
     },
-    "rank": 2858,
     "tags": ["natlang", "yuman"],
     "source": "https://glottolog.org/resource/languoid/id/moha1256",
     "samples": [
@@ -3338,7 +3303,6 @@
     "name": {
       "ja": "モーノー語"
     },
-    "rank": 2864,
     "tags": ["natlang", "uto-aztecan", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/mono1275",
     "samples": [
@@ -3433,7 +3397,6 @@
     "name": {
       "ja": "ナチェズ語"
     },
-    "rank": 2870,
     "tags": ["natlang", "isolate", "ergative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/natc1249",
     "samples": [
@@ -3528,7 +3491,6 @@
     "name": {
       "ja": "ネズ・パース語"
     },
-    "rank": 2876,
     "tags": ["natlang", "case-rich", "ergative", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/nezp1238",
     "samples": [
@@ -3623,7 +3585,6 @@
     "name": {
       "ja": "グワイミ語"
     },
-    "rank": 2882,
     "tags": ["natlang", "chibchan", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ngab1239",
     "samples": [
@@ -3718,7 +3679,6 @@
     "name": {
       "ja": "北アラスカ・イヌピアツン語"
     },
-    "rank": 2888,
     "tags": ["natlang", "eskimo-aleut"],
     "source": "https://glottolog.org/resource/languoid/id/nort2943",
     "samples": [
@@ -3813,7 +3773,6 @@
     "name": {
       "ja": "マイドゥ語"
     },
-    "rank": 2894,
     "tags": ["natlang", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2952",
     "samples": [
@@ -3908,7 +3867,6 @@
     "name": {
       "ja": "北部ハイダ語"
     },
-    "rank": 2900,
     "tags": ["natlang", "ergative", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2938",
     "samples": [
@@ -4003,7 +3961,6 @@
     "name": {
       "ja": "ルシュツィード語"
     },
-    "rank": 2906,
     "tags": [
       "natlang",
       "salishan",
@@ -4106,7 +4063,6 @@
     "name": {
       "ja": "北部パイユート語"
     },
-    "rank": 2912,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/nort2954",
     "samples": [
@@ -4201,7 +4157,6 @@
     "name": {
       "ja": "ユキ語"
     },
-    "rank": 2918,
     "tags": ["natlang", "ergative", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/yuki1243",
     "samples": [
@@ -4296,7 +4251,6 @@
     "name": {
       "ja": "ヌーチャヌルス語"
     },
-    "rank": 2924,
     "tags": ["natlang", "evidentiality", "free-order", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/nuuc1236",
     "samples": [
@@ -4391,7 +4345,6 @@
     "name": {
       "ja": "オナイダ語"
     },
-    "rank": 2930,
     "tags": [
       "natlang",
       "iroquoian",
@@ -4494,7 +4447,6 @@
     "name": {
       "ja": "ティンビシャ語"
     },
-    "rank": 2936,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/pana1305",
     "samples": [
@@ -4589,7 +4541,6 @@
     "name": {
       "ja": "ポーニー語"
     },
-    "rank": 2942,
     "tags": ["natlang", "evidentiality", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/pawn1254",
     "samples": [
@@ -4684,7 +4635,6 @@
     "name": {
       "ja": "ナワト語"
     },
-    "rank": 2948,
     "tags": ["natlang", "uto-aztecan", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/pipi1250",
     "samples": [
@@ -4779,7 +4729,6 @@
     "name": {
       "ja": "タラスコ語"
     },
-    "rank": 2954,
     "tags": ["natlang", "classifier", "evidentiality", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/pure1242",
     "samples": [
@@ -4874,7 +4823,6 @@
     "name": {
       "ja": "ケクチ語"
     },
-    "rank": 2960,
     "tags": ["natlang", "mayan"],
     "source": "https://glottolog.org/resource/languoid/id/kekc1242",
     "samples": [
@@ -4969,7 +4917,6 @@
     "name": {
       "ja": "ケチャン語"
     },
-    "rank": 2966,
     "tags": ["natlang", "yuman", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/quec1382",
     "samples": [
@@ -5064,7 +5011,6 @@
     "name": {
       "ja": "ラマ語"
     },
-    "rank": 2972,
     "tags": ["natlang", "chibchan", "case-rich", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/rama1270",
     "samples": [
@@ -5159,7 +5105,6 @@
     "name": {
       "ja": "サリナ語"
     },
-    "rank": 2978,
     "tags": ["natlang", "isolate", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/sali1253",
     "samples": [
@@ -5254,7 +5199,6 @@
     "name": {
       "ja": "サユラ語"
     },
-    "rank": 2984,
     "tags": ["natlang", "mixe-zoquean"],
     "source": "https://glottolog.org/resource/languoid/id/sayu1241",
     "samples": [
@@ -5349,7 +5293,6 @@
     "name": {
       "ja": "セリ語"
     },
-    "rank": 2990,
     "tags": ["natlang", "isolate", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/seri1257",
     "samples": [
@@ -5444,7 +5387,6 @@
     "name": {
       "ja": "セラーノ語"
     },
-    "rank": 2996,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/serr1255",
     "samples": [
@@ -5539,7 +5481,6 @@
     "name": {
       "ja": "ショショーニ語"
     },
-    "rank": 3002,
     "tags": ["natlang", "uto-aztecan", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/shos1248",
     "samples": [
@@ -5634,7 +5575,6 @@
     "name": {
       "ja": "ツィムシアン語"
     },
-    "rank": 3008,
     "tags": ["natlang", "classifier", "ergative", "evidentiality", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/nucl1649",
     "samples": [
@@ -5729,7 +5669,6 @@
     "name": {
       "ja": "南部ハイダ語"
     },
-    "rank": 3014,
     "tags": ["natlang", "classifier", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/sout2956",
     "samples": [
@@ -5824,7 +5763,6 @@
     "name": {
       "ja": "南ポモ語"
     },
-    "rank": 3020,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/sout2984",
     "samples": [
@@ -5919,7 +5857,6 @@
     "name": {
       "ja": "タケルマ語"
     },
-    "rank": 3026,
     "tags": ["natlang", "isolate", "evidentiality", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/take1257",
     "samples": [
@@ -6014,7 +5951,6 @@
     "name": {
       "ja": "ティムクア語"
     },
-    "rank": 3032,
     "tags": ["natlang", "isolate", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/timu1245",
     "samples": [
@@ -6109,7 +6045,6 @@
     "name": {
       "ja": "パパゴ語"
     },
-    "rank": 3038,
     "tags": [
       "natlang",
       "uto-aztecan",
@@ -6212,7 +6147,6 @@
     "name": {
       "ja": "ガブリエリーノ語"
     },
-    "rank": 3044,
     "tags": ["natlang", "uto-aztecan", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/tong1329",
     "samples": [
@@ -6307,7 +6241,6 @@
     "name": {
       "ja": "トゥバトゥラバル語"
     },
-    "rank": 3050,
     "tags": ["natlang", "uto-aztecan", "grammatical-gender", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/tuba1278",
     "samples": [
@@ -6402,7 +6335,6 @@
     "name": {
       "ja": "トゥニカ語"
     },
-    "rank": 3056,
     "tags": ["natlang", "isolate", "active-stative", "evidentiality", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/tuni1252",
     "samples": [
@@ -6497,7 +6429,6 @@
     "name": {
       "ja": "ツォツィル語"
     },
-    "rank": 3062,
     "tags": ["natlang", "mayan", "evidentiality", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/tzot1259",
     "samples": [
@@ -6592,7 +6523,6 @@
     "name": {
       "ja": "上チヘリス語"
     },
-    "rank": 3068,
     "tags": ["natlang", "salishan", "evidentiality", "grammatical-gender"],
     "source": "https://glottolog.org/resource/languoid/id/uppe1439",
     "samples": [
@@ -6687,7 +6617,6 @@
     "name": {
       "ja": "ウィシュラム語"
     },
-    "rank": 3074,
     "tags": ["natlang", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/wasc1239",
     "samples": [
@@ -6782,7 +6711,6 @@
     "name": {
       "ja": "ワショ語"
     },
-    "rank": 3080,
     "tags": ["natlang", "isolate", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/wash1253",
     "samples": [
@@ -6877,7 +6805,6 @@
     "name": {
       "ja": "森林クリー語"
     },
-    "rank": 3086,
     "tags": ["natlang", "algic", "grammatical-gender", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/wood1236",
     "samples": [
@@ -6972,7 +6899,6 @@
     "name": {
       "ja": "ヤナ語"
     },
-    "rank": 3092,
     "tags": ["natlang", "isolate", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/yana1271",
     "samples": [
@@ -7067,7 +6993,6 @@
     "name": {
       "ja": "ヤキ語"
     },
-    "rank": 3098,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/yaqu1251",
     "samples": [
@@ -7162,7 +7087,6 @@
     "name": {
       "ja": "アラカトラトザラ・ミシュテク語"
     },
-    "rank": 3104,
     "tags": ["natlang", "oto-manguean", "grammatical-gender", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/alac1244",
     "samples": [
@@ -7257,7 +7181,6 @@
     "name": {
       "ja": "アルコザウカ・ミシュテク語"
     },
-    "rank": 3110,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/alco1235",
     "samples": [
@@ -7352,7 +7275,6 @@
     "name": {
       "ja": "アリゾナ・テワ語"
     },
-    "rank": 3116,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/ariz1237",
     "samples": [
@@ -7447,7 +7369,6 @@
     "name": {
       "ja": "アタトラフカ・ミシュテク語"
     },
-    "rank": 3122,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/atat1238",
     "samples": [
@@ -7542,7 +7463,6 @@
     "name": {
       "ja": "アユトラ・ミシュテク語"
     },
-    "rank": 3128,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/ayut1236",
     "samples": [
@@ -7637,7 +7557,6 @@
     "name": {
       "ja": "バルバレノ語"
     },
-    "rank": 3134,
     "tags": ["natlang", "nominative", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/barb1263",
     "samples": [
@@ -7732,7 +7651,6 @@
     "name": {
       "ja": "ボルカ語"
     },
-    "rank": 3140,
     "tags": ["natlang", "chibchan", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/boru1252",
     "samples": [
@@ -7827,7 +7745,6 @@
     "name": {
       "ja": "ブグレレ語"
     },
-    "rank": 3146,
     "tags": ["natlang", "chibchan", "classifier", "grammatical-gender", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/bugl1243",
     "samples": [
@@ -7922,7 +7839,6 @@
     "name": {
       "ja": "カベカル語"
     },
-    "rank": 3152,
     "tags": ["natlang", "chibchan", "classifier", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/cabe1245",
     "samples": [
@@ -8017,7 +7933,6 @@
     "name": {
       "ja": "カカロクステペク・ミシュテク語"
     },
-    "rank": 3158,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/caca1250",
     "samples": [
@@ -8112,7 +8027,6 @@
     "name": {
       "ja": "カカオペラ語"
     },
-    "rank": 3163,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/caca1247",
     "samples": [
@@ -8207,7 +8121,6 @@
     "name": {
       "ja": "カフイルラ語"
     },
-    "rank": 3168,
     "tags": [
       "natlang",
       "uto-aztecan",
@@ -8310,7 +8223,6 @@
     "name": {
       "ja": "中部シエルラ・ミウォク語"
     },
-    "rank": 3173,
     "tags": ["natlang", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/cent2140",
     "samples": [
@@ -8405,7 +8317,6 @@
     "name": {
       "ja": "中部南チアパス・ゾクエ語"
     },
-    "rank": 3178,
     "tags": ["natlang", "mixe-zoquean", "ergative", "evidentiality", "nominative", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/copa1236",
     "samples": [
@@ -8500,7 +8411,6 @@
     "name": {
       "ja": "中部タラフマラ語"
     },
-    "rank": 3183,
     "tags": ["natlang", "uto-aztecan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/cent2131",
     "samples": [
@@ -8595,7 +8505,6 @@
     "name": {
       "ja": "チャユコ・ミシュテク語"
     },
-    "rank": 3188,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/chay1249",
     "samples": [
@@ -8690,7 +8599,6 @@
     "name": {
       "ja": "チカフアクストラ・トリキ語"
     },
-    "rank": 3193,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/chic1273",
     "samples": [
@@ -8785,7 +8693,6 @@
     "name": {
       "ja": "チマラパ・ゾクエ語"
     },
-    "rank": 3198,
     "tags": ["natlang", "mixe-zoquean", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/chim1300",
     "samples": [
@@ -8880,7 +8787,6 @@
     "name": {
       "ja": "クラツォプ・ショアルワテル・チノーク語"
     },
-    "rank": 3203,
     "tags": ["natlang", "classifier", "grammatical-gender", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/chin1286",
     "samples": [
@@ -8975,7 +8881,6 @@
     "name": {
       "ja": "コアトラン・ミシェ語"
     },
-    "rank": 3208,
     "tags": ["natlang", "mixe-zoquean"],
     "source": "https://glottolog.org/resource/languoid/id/coat1238",
     "samples": [
@@ -9070,7 +8975,6 @@
     "name": {
       "ja": "コアトゾスパン・ミシュテク語"
     },
-    "rank": 3213,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/coat1241",
     "samples": [
@@ -9165,7 +9069,6 @@
     "name": {
       "ja": "コイコヤン方言"
     },
-    "rank": 3218,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/coic1238",
     "samples": [
@@ -9260,7 +9163,6 @@
     "name": {
       "ja": "コパラ・トリキ語"
     },
-    "rank": 3223,
     "tags": ["natlang", "oto-manguean", "grammatical-gender", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/copa1237",
     "samples": [
@@ -9355,7 +9257,6 @@
     "name": {
       "ja": "ハルコメレム語（コウィチャン方言）"
     },
-    "rank": 3228,
     "tags": ["natlang", "dialect", "salishan"],
     "source": "https://glottolog.org/resource/languoid/id/cowi1241",
     "samples": [
@@ -9450,7 +9351,6 @@
     "name": {
       "ja": "クアトゾクイテンゴ方言"
     },
-    "rank": 3233,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/cuat1239",
     "samples": [
@@ -9545,7 +9445,6 @@
     "name": {
       "ja": "クペノ語"
     },
-    "rank": 3238,
     "tags": ["natlang", "uto-aztecan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/cupe1243",
     "samples": [
@@ -9640,7 +9539,6 @@
     "name": {
       "ja": "ディウシ・ティラントンゴ・ミシュテク語"
     },
-    "rank": 3243,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/diux1235",
     "samples": [
@@ -9735,7 +9633,6 @@
     "name": {
       "ja": "エウデヴェ語"
     },
-    "rank": 3248,
     "tags": ["natlang", "uto-aztecan", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/eude1234",
     "samples": [
@@ -9830,7 +9727,6 @@
     "name": {
       "ja": "ハニス語"
     },
-    "rank": 3253,
     "tags": ["natlang", "case-rich", "ergative", "evidentiality", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/coos1249",
     "samples": [
@@ -9925,7 +9821,6 @@
     "name": {
       "ja": "ハヴァスパイ・ワラパイ・ヤヴァパイ語"
     },
-    "rank": 3258,
     "tags": ["natlang", "yuman", "evidentiality", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/hava1248",
     "samples": [
@@ -10020,7 +9915,6 @@
     "name": {
       "ja": "高地オアシャカ・チョンタル語"
     },
-    "rank": 3263,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/high1242",
     "samples": [
@@ -10115,7 +10009,6 @@
     "name": {
       "ja": "高地プエブラ・ナワトル語"
     },
-    "rank": 3268,
     "tags": ["natlang", "uto-aztecan", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/high1278",
     "samples": [
@@ -10210,7 +10103,6 @@
     "name": {
       "ja": "高地トトナク語"
     },
-    "rank": 3273,
     "tags": ["natlang", "classifier"],
     "source": "https://glottolog.org/resource/languoid/id/high1243",
     "samples": [
@@ -10305,7 +10197,6 @@
     "name": {
       "ja": "フアリジオ語"
     },
-    "rank": 3278,
     "tags": ["natlang", "uto-aztecan", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/huar1255",
     "samples": [
@@ -10400,7 +10291,6 @@
     "name": {
       "ja": "イネセノ語"
     },
-    "rank": 3283,
     "tags": ["natlang", "grammatical-gender", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/ines1240",
     "samples": [
@@ -10495,7 +10385,6 @@
     "name": {
       "ja": "イパイ語"
     },
-    "rank": 3288,
     "tags": ["natlang", "yuman"],
     "source": "https://glottolog.org/resource/languoid/id/ipai1240",
     "samples": [
@@ -10590,7 +10479,6 @@
     "name": {
       "ja": "ジャミルテペク・ミシュテク語"
     },
-    "rank": 3293,
     "tags": ["natlang", "oto-manguean", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/jami1235",
     "samples": [
@@ -10685,7 +10573,6 @@
     "name": {
       "ja": "ジュクストラフアカ・ミシュテク語"
     },
-    "rank": 3298,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/juxt1235",
     "samples": [
@@ -10780,7 +10667,6 @@
     "name": {
       "ja": "カスラメト語"
     },
-    "rank": 3303,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/kath1253",
     "samples": [
@@ -10875,7 +10761,6 @@
     "name": {
       "ja": "ヤカマ語（クリキタト方言）"
     },
-    "rank": 3308,
     "tags": ["natlang", "dialect"],
     "source": "https://glottolog.org/resource/languoid/id/klik1240",
     "samples": [
@@ -10970,7 +10855,6 @@
     "name": {
       "ja": "ラケ・ミウォク語"
     },
-    "rank": 3313,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/lake1258",
     "samples": [
@@ -11065,7 +10949,6 @@
     "name": {
       "ja": "レンカ・ホンドゥラス語"
     },
-    "rank": 3318,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/lenc1242",
     "samples": [
@@ -11160,7 +11043,6 @@
     "name": {
       "ja": "レンカ・サルヴァドル語"
     },
-    "rank": 3323,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/lenc1243",
     "samples": [
@@ -11255,7 +11137,6 @@
     "name": {
       "ja": "リモネセ・クレオール"
     },
-    "rank": 3328,
     "tags": ["natlang", "creole", "ie", "germanic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/limo1249",
     "samples": [
@@ -11350,7 +11231,6 @@
     "name": {
       "ja": "マグダレナ・ペナスコ・ミシュテク語"
     },
-    "rank": 3333,
     "tags": ["natlang", "oto-manguean", "grammatical-gender", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/magd1235",
     "samples": [
@@ -11445,7 +11325,6 @@
     "name": {
       "ja": "マレク・ジャイカ語"
     },
-    "rank": 3338,
     "tags": ["natlang", "chibchan", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/male1297",
     "samples": [
@@ -11540,7 +11419,6 @@
     "name": {
       "ja": "マヤングナ語"
     },
-    "rank": 3343,
     "tags": ["natlang", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/maya1285",
     "samples": [
@@ -11635,7 +11513,6 @@
     "name": {
       "ja": "メズクイタル・オトミ語"
     },
-    "rank": 3348,
     "tags": [
       "natlang",
       "oto-manguean",
@@ -11739,7 +11616,6 @@
     "name": {
       "ja": "ミクステペク・ミシュテク語"
     },
-    "rank": 3353,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/mixt1425",
     "samples": [
@@ -11834,7 +11710,6 @@
     "name": {
       "ja": "ムツン語"
     },
-    "rank": 3358,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/muts1243",
     "samples": [
@@ -11929,7 +11804,6 @@
     "name": {
       "ja": "ニセナン語"
     },
-    "rank": 3363,
     "tags": ["natlang", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/nise1244",
     "samples": [
@@ -12024,7 +11898,6 @@
     "name": {
       "ja": "北部シエルラ・ミウォク語"
     },
-    "rank": 3368,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/nort2968",
     "samples": [
@@ -12119,7 +11992,6 @@
     "name": {
       "ja": "北部テペフアン語"
     },
-    "rank": 3373,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/nort2959",
     "samples": [
@@ -12214,7 +12086,6 @@
     "name": {
       "ja": "北部ヨクツ語"
     },
-    "rank": 3378,
     "tags": ["natlang", "case-rich", "free-order", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/yoku1256",
     "samples": [
@@ -12309,7 +12180,6 @@
     "name": {
       "ja": "ヌヨー方言"
     },
-    "rank": 3383,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/nuyo1238",
     "samples": [
@@ -12404,7 +12274,6 @@
     "name": {
       "ja": "オビスペノ語"
     },
-    "rank": 3388,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/obis1242",
     "samples": [
@@ -12499,7 +12368,6 @@
     "name": {
       "ja": "オコテペク・ミシュテク語"
     },
-    "rank": 3393,
     "tags": ["natlang", "oto-manguean", "evidentiality", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/ocot1243",
     "samples": [
@@ -12594,7 +12462,6 @@
     "name": {
       "ja": "オルタ・ポポルカ語"
     },
-    "rank": 3398,
     "tags": ["natlang", "mixe-zoquean", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/olut1240",
     "samples": [
@@ -12689,7 +12556,6 @@
     "name": {
       "ja": "パレウヤミ・ヨクツ語"
     },
-    "rank": 3403,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/pale1254",
     "samples": [
@@ -12784,7 +12650,6 @@
     "name": {
       "ja": "ペチ語"
     },
-    "rank": 3408,
     "tags": ["natlang", "chibchan", "nominative", "sov", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/pech1241",
     "samples": [
@@ -12879,7 +12744,6 @@
     "name": {
       "ja": "ピマ・バジョ語"
     },
-    "rank": 3413,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/pima1248",
     "samples": [
@@ -12974,7 +12838,6 @@
     "name": {
       "ja": "ピノテパ・ナシオナル・ミシュテク語"
     },
-    "rank": 3418,
     "tags": ["natlang", "oto-manguean", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/pino1237",
     "samples": [
@@ -13069,7 +12932,6 @@
     "name": {
       "ja": "平原ミウォク語"
     },
-    "rank": 3423,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/plai1259",
     "samples": [
@@ -13164,7 +13026,6 @@
     "name": {
       "ja": "クイレウテ語"
     },
-    "rank": 3428,
     "tags": ["natlang", "evidentiality", "grammatical-gender", "nominative", "tonal", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/quil1240",
     "samples": [
@@ -13259,7 +13120,6 @@
     "name": {
       "ja": "サン・アグスティン・トラコテペク方言"
     },
-    "rank": 3433,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sana1284",
     "samples": [
@@ -13354,7 +13214,6 @@
     "name": {
       "ja": "サン・ジュアン・コロラド・ミシュテク語"
     },
-    "rank": 3438,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sanj1281",
     "samples": [
@@ -13449,7 +13308,6 @@
     "name": {
       "ja": "テワ語（サン・ジュアン方言）"
     },
-    "rank": 3443,
     "tags": ["natlang", "dialect"],
     "source": "https://glottolog.org/resource/languoid/id/sanj1276",
     "samples": [
@@ -13544,7 +13402,6 @@
     "name": {
       "ja": "サン・マルティン・イトゥニョソ・トリキ語"
     },
-    "rank": 3448,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sanm1298",
     "samples": [
@@ -13639,7 +13496,6 @@
     "name": {
       "ja": "サン・マルティン・ペラス方言"
     },
-    "rank": 3453,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sanm1291",
     "samples": [
@@ -13734,7 +13590,6 @@
     "name": {
       "ja": "サン・マテオ・デル・マル・フアヴェ語"
     },
-    "rank": 3458,
     "tags": ["natlang", "svo", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/sanm1287",
     "samples": [
@@ -13829,7 +13684,6 @@
     "name": {
       "ja": "サン・ミグエル・アチウトラ・ミシュテク方言"
     },
-    "rank": 3463,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sanm1292",
     "samples": [
@@ -13924,7 +13778,6 @@
     "name": {
       "ja": "サン・ミグエル・チャルカトンゴ方言"
     },
-    "rank": 3468,
     "tags": [
       "natlang",
       "dialect",
@@ -14027,7 +13880,6 @@
     "name": {
       "ja": "サン・ミグエル・エル・グランデ・ミシュテク語"
     },
-    "rank": 3473,
     "tags": ["natlang", "oto-manguean", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/sanm1295",
     "samples": [
@@ -14122,7 +13974,6 @@
     "name": {
       "ja": "サン・ペドロ・モリノス方言"
     },
-    "rank": 3478,
     "tags": ["natlang", "dialect", "oto-manguean", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/sanp1259",
     "samples": [
@@ -14217,7 +14068,6 @@
     "name": {
       "ja": "サンタ・マリア・アカテペク方言"
     },
-    "rank": 3483,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sant1441",
     "samples": [
@@ -14312,7 +14162,6 @@
     "name": {
       "ja": "サンタ・マリア・パパロ方言"
     },
-    "rank": 3488,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sant1437",
     "samples": [
@@ -14407,7 +14256,6 @@
     "name": {
       "ja": "サンタ・マリア・ペノレス方言"
     },
-    "rank": 3493,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sant1445",
     "samples": [
@@ -14502,7 +14350,6 @@
     "name": {
       "ja": "サンタ・マリア・ザカテペク・ミシュテク語"
     },
-    "rank": 3498,
     "tags": ["natlang", "oto-manguean", "grammatical-gender", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/sant1436",
     "samples": [
@@ -14597,7 +14444,6 @@
     "name": {
       "ja": "サンティアゴ・トラゾヤルテペク方言"
     },
-    "rank": 3503,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sant1446",
     "samples": [
@@ -14692,7 +14538,6 @@
     "name": {
       "ja": "サント・ドミンゴ・ヘウンディオ・ミシュテク方言"
     },
-    "rank": 3508,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sant1440",
     "samples": [
@@ -14787,7 +14632,6 @@
     "name": {
       "ja": "シャスタ語"
     },
-    "rank": 3513,
     "tags": ["natlang", "free-order", "tonal"],
     "source": "https://glottolog.org/resource/languoid/id/shas1239",
     "samples": [
@@ -14882,7 +14726,6 @@
     "name": {
       "ja": "シラカヨアパン・ミシュテク語"
     },
-    "rank": 3518,
     "tags": ["natlang", "oto-manguean", "evidentiality"],
     "source": "https://glottolog.org/resource/languoid/id/sila1250",
     "samples": [
@@ -14977,7 +14820,6 @@
     "name": {
       "ja": "南東部テペフアン語"
     },
-    "rank": 3523,
     "tags": ["natlang", "uto-aztecan", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/sout2976",
     "samples": [
@@ -15072,7 +14914,6 @@
     "name": {
       "ja": "南部プエブラ・ミシュテク語"
     },
-    "rank": 3528,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/sout3001",
     "samples": [
@@ -15167,7 +15008,6 @@
     "name": {
       "ja": "南部シエルラ・ミウォク語"
     },
-    "rank": 3533,
     "tags": [
       "natlang",
       "case-rich",
@@ -15269,7 +15109,6 @@
     "name": {
       "ja": "テグイマ語"
     },
-    "rank": 3538,
     "tags": ["natlang", "uto-aztecan", "classifier", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/opat1246",
     "samples": [
@@ -15364,7 +15203,6 @@
     "name": {
       "ja": "テペウシラ・クイカテク語"
     },
-    "rank": 3543,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/tepe1280",
     "samples": [
@@ -15459,7 +15297,6 @@
     "name": {
       "ja": "テテルシンゴ・ナワトル語"
     },
-    "rank": 3548,
     "tags": ["natlang", "uto-aztecan", "evidentiality", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/tete1251",
     "samples": [
@@ -15554,7 +15391,6 @@
     "name": {
       "ja": "テシステペク・ポポルカ語"
     },
-    "rank": 3553,
     "tags": ["natlang", "mixe-zoquean"],
     "source": "https://glottolog.org/resource/languoid/id/texi1237",
     "samples": [
@@ -15649,7 +15485,6 @@
     "name": {
       "ja": "ティパイ・クメヤーイ・フエルテノ語"
     },
-    "rank": 3558,
     "tags": ["natlang", "yuman", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kumi1248",
     "samples": [
@@ -15744,7 +15579,6 @@
     "name": {
       "ja": "トラフイトルテペク・ミシェ語"
     },
-    "rank": 3563,
     "tags": ["natlang", "mixe-zoquean", "evidentiality", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/tlah1239",
     "samples": [
@@ -15839,7 +15673,6 @@
     "name": {
       "ja": "トル語"
     },
-    "rank": 3568,
     "tags": ["natlang", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/toll1241",
     "samples": [
@@ -15934,7 +15767,6 @@
     "name": {
       "ja": "トトンテペク・ミシェ語"
     },
-    "rank": 3573,
     "tags": ["natlang", "mixe-zoquean"],
     "source": "https://glottolog.org/resource/languoid/id/toto1305",
     "samples": [
@@ -16029,7 +15861,6 @@
     "name": {
       "ja": "トゥバル語"
     },
-    "rank": 3578,
     "tags": ["natlang", "uto-aztecan"],
     "source": "https://glottolog.org/resource/languoid/id/tuba1279",
     "samples": [
@@ -16124,7 +15955,6 @@
     "name": {
       "ja": "ウルワ語"
     },
-    "rank": 3583,
     "tags": ["natlang", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/ulwa1239",
     "samples": [
@@ -16219,7 +16049,6 @@
     "name": {
       "ja": "ヴェントゥレノ語"
     },
-    "rank": 3588,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/vent1242",
     "samples": [
@@ -16314,7 +16143,6 @@
     "name": {
       "ja": "ヴィルギン・イスランドス・オランダ・クレオール"
     },
-    "rank": 3593,
     "tags": ["natlang", "creole", "ie", "germanic"],
     "source": "https://glottolog.org/resource/languoid/id/nege1244",
     "samples": [
@@ -16409,7 +16237,6 @@
     "name": {
       "ja": "ワッポ語"
     },
-    "rank": 3598,
     "tags": ["natlang", "grammatical-gender", "nominative", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/wapp1239",
     "samples": [
@@ -16504,7 +16331,6 @@
     "name": {
       "ja": "西部高地プレペチャ語"
     },
-    "rank": 3603,
     "tags": ["natlang"],
     "source": "https://glottolog.org/resource/languoid/id/west2631",
     "samples": [
@@ -16599,7 +16425,6 @@
     "name": {
       "ja": "ウィントゥ語"
     },
-    "rank": 3608,
     "tags": ["natlang", "evidentiality", "free-order", "grammatical-gender", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/wint1259",
     "samples": [
@@ -16694,7 +16519,6 @@
     "name": {
       "ja": "シコテペク・デ・ジュアレズ・トトナク語"
     },
-    "rank": 3613,
     "tags": ["natlang", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/xico1235",
     "samples": [
@@ -16789,7 +16613,6 @@
     "name": {
       "ja": "ショチャパ・ミシュテク方言"
     },
-    "rank": 3618,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/xoch1238",
     "samples": [
@@ -16884,7 +16707,6 @@
     "name": {
       "ja": "ヨロショチトル・ミシュテク語"
     },
-    "rank": 3623,
     "tags": ["natlang", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/yolo1241",
     "samples": [
@@ -16979,7 +16801,6 @@
     "name": {
       "ja": "ヨソナマ方言"
     },
-    "rank": 3628,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/yoso1238",
     "samples": [
@@ -17074,7 +16895,6 @@
     "name": {
       "ja": "ヨソンドゥア・ミシュテク語"
     },
-    "rank": 3633,
     "tags": ["natlang", "oto-manguean", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/yoso1239",
     "samples": [
@@ -17169,7 +16989,6 @@
     "name": {
       "ja": "ユク・ヌティ方言"
     },
-    "rank": 3638,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/yucu1251",
     "samples": [
@@ -17264,7 +17083,6 @@
     "name": {
       "ja": "ユクヒティ方言"
     },
-    "rank": 3643,
     "tags": ["natlang", "dialect", "oto-manguean"],
     "source": "https://glottolog.org/resource/languoid/id/yucu1249",
     "samples": [
@@ -17359,7 +17177,6 @@
     "name": {
       "ja": "ザカテペク・チャティノ語"
     },
-    "rank": 3648,
     "tags": ["natlang", "oto-manguean", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/zaca1242",
     "samples": [

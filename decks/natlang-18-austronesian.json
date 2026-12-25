@@ -4,7 +4,6 @@
     "name": {
       "ja": "アロール語"
     },
-    "rank": 2673,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/alor1247",
     "samples": [
@@ -99,7 +98,6 @@
     "name": {
       "ja": "タイヤル語"
     },
-    "rank": 2703,
     "tags": ["natlang", "austronesian", "formosan", "ergative", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/atay1247",
     "samples": [
@@ -194,7 +192,6 @@
     "name": {
       "ja": "アティ語"
     },
-    "rank": 2709,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/atii1237",
     "samples": [
@@ -289,7 +286,6 @@
     "name": {
       "ja": "バブサ語"
     },
-    "rank": 2727,
     "tags": ["natlang", "austronesian"],
     "source": "https://glottolog.org/resource/languoid/id/babu1240",
     "samples": [
@@ -384,7 +380,6 @@
     "name": {
       "ja": "バンティック語"
     },
-    "rank": 2733,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/bant1286",
     "samples": [
@@ -479,7 +474,6 @@
     "name": {
       "ja": "バサイ語"
     },
-    "rank": 2745,
     "tags": ["natlang", "austronesian", "formosan", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/basa1287",
     "samples": [
@@ -574,7 +568,6 @@
     "name": {
       "ja": "ボリナオ語"
     },
-    "rank": 2769,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/boli1256",
     "samples": [
@@ -669,7 +662,6 @@
     "name": {
       "ja": "ブヒノン・ビコール語"
     },
-    "rank": 2775,
     "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian", "philippine"],
     "source": "https://glottolog.org/resource/languoid/id/buhi1243",
     "samples": [
@@ -764,7 +756,6 @@
     "name": {
       "ja": "ブヌン語"
     },
-    "rank": 2781,
     "tags": ["natlang", "austronesian", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/bunu1267",
     "samples": [
@@ -859,7 +850,6 @@
     "name": {
       "ja": "ブトゥアノン語"
     },
-    "rank": 2787,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine"],
     "source": "https://glottolog.org/resource/languoid/id/butu1244",
     "samples": [
@@ -954,7 +944,6 @@
     "name": {
       "ja": "ハヌノオ語"
     },
-    "rank": 2847,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine"],
     "source": "https://glottolog.org/resource/languoid/id/hanu1241",
     "samples": [
@@ -1049,7 +1038,6 @@
     "name": {
       "ja": "イバン語"
     },
-    "rank": 2865,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/iban1264",
     "samples": [
@@ -1144,7 +1132,6 @@
     "name": {
       "ja": "イロンゴット語"
     },
-    "rank": 2871,
     "tags": [
       "natlang",
       "austronesian",
@@ -1248,7 +1235,6 @@
     "name": {
       "ja": "イシナイ語"
     },
-    "rank": 2877,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "ergative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/isin1239",
     "samples": [
@@ -1343,7 +1329,6 @@
     "name": {
       "ja": "イヴァタン語"
     },
-    "rank": 2883,
     "tags": [
       "natlang",
       "austronesian",
@@ -1446,7 +1431,6 @@
     "name": {
       "ja": "カナカナブ語"
     },
-    "rank": 2901,
     "tags": ["natlang", "austronesian", "formosan", "polysynthetic", "sov"],
     "source": "https://glottolog.org/resource/languoid/id/kana1286",
     "samples": [
@@ -1541,7 +1525,6 @@
     "name": {
       "ja": "クバラン語"
     },
-    "rank": 2913,
     "tags": ["natlang", "austronesian", "formosan", "classifier", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/kava1241",
     "samples": [
@@ -1636,7 +1619,6 @@
     "name": {
       "ja": "ムナ語"
     },
-    "rank": 2967,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/muna1247",
     "samples": [
@@ -1731,7 +1713,6 @@
     "name": {
       "ja": "ニアス語"
     },
-    "rank": 2973,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/nias1242",
     "samples": [
@@ -1826,7 +1807,6 @@
     "name": {
       "ja": "ナタオラン語"
     },
-    "rank": 2979,
     "tags": ["natlang", "dialect", "austronesian", "formosan"],
     "source": "https://glottolog.org/resource/languoid/id/nata1254",
     "samples": [
@@ -1921,7 +1901,6 @@
     "name": {
       "ja": "パイワン語"
     },
-    "rank": 3009,
     "tags": ["natlang", "austronesian", "classifier", "evidentiality", "free-order"],
     "source": "https://glottolog.org/resource/languoid/id/paiw1248",
     "samples": [
@@ -2016,7 +1995,6 @@
     "name": {
       "ja": "パラオ語"
     },
-    "rank": 3015,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/pala1344",
     "samples": [
@@ -2111,7 +2089,6 @@
     "name": {
       "ja": "パンパンガ語"
     },
-    "rank": 3021,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "ergative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/pamp1243",
     "samples": [
@@ -2206,7 +2183,6 @@
     "name": {
       "ja": "パンガシナン語"
     },
-    "rank": 3027,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/pang1290",
     "samples": [
@@ -2301,7 +2277,6 @@
     "name": {
       "ja": "パポラ・ホアンヤ語"
     },
-    "rank": 3033,
     "tags": ["natlang", "austronesian"],
     "source": "https://glottolog.org/resource/languoid/id/papo1239",
     "samples": [
@@ -2396,7 +2371,6 @@
     "name": {
       "ja": "パゼッヘ語"
     },
-    "rank": 3039,
     "tags": ["natlang", "austronesian", "formosan", "nominative"],
     "source": "https://glottolog.org/resource/languoid/id/kulo1237",
     "samples": [
@@ -2491,7 +2465,6 @@
     "name": {
       "ja": "プユマ語"
     },
-    "rank": 3051,
     "tags": ["natlang", "austronesian", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/puyu1239",
     "samples": [
@@ -2586,7 +2559,6 @@
     "name": {
       "ja": "ラパ・ヌイ語"
     },
-    "rank": 3069,
     "tags": [
       "natlang",
       "austronesian",
@@ -2689,7 +2661,6 @@
     "name": {
       "ja": "ロツマ語"
     },
-    "rank": 3081,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "oceanic", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/rotu1241",
     "samples": [
@@ -2784,7 +2755,6 @@
     "name": {
       "ja": "サアロア語"
     },
-    "rank": 3087,
     "tags": ["natlang", "austronesian", "formosan", "classifier", "ergative", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/saar1237",
     "samples": [
@@ -2879,7 +2849,6 @@
     "name": {
       "ja": "サイシャット語"
     },
-    "rank": 3099,
     "tags": ["natlang", "austronesian", "formosan", "classifier", "polysynthetic", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/sais1237",
     "samples": [
@@ -2974,7 +2943,6 @@
     "name": {
       "ja": "サンギル語"
     },
-    "rank": 3111,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/sang1336",
     "samples": [
@@ -3069,7 +3037,6 @@
     "name": {
       "ja": "セデック語"
     },
-    "rank": 3123,
     "tags": ["natlang", "austronesian", "formosan", "vos"],
     "source": "https://glottolog.org/resource/languoid/id/taro1264",
     "samples": [
@@ -3164,7 +3131,6 @@
     "name": {
       "ja": "南マルキーズ語"
     },
-    "rank": 3153,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "oceanic", "polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/sout2866",
     "samples": [
@@ -3259,7 +3225,6 @@
     "name": {
       "ja": "サオ語"
     },
-    "rank": 3189,
     "tags": ["natlang", "austronesian", "ergative"],
     "source": "https://glottolog.org/resource/languoid/id/thao1240",
     "samples": [
@@ -3354,7 +3319,6 @@
     "name": {
       "ja": "トンセア語"
     },
-    "rank": 3204,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/tons1240",
     "samples": [
@@ -3449,7 +3413,6 @@
     "name": {
       "ja": "ツォウ語"
     },
-    "rank": 3214,
     "tags": [
       "natlang",
       "austronesian",
@@ -3552,7 +3515,6 @@
     "name": {
       "ja": "タオ語"
     },
-    "rank": 3244,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "ergative"],
     "source": "https://glottolog.org/resource/languoid/id/yami1254",
     "samples": [
@@ -3647,7 +3609,6 @@
     "name": {
       "ja": "アランガン語"
     },
-    "rank": 3284,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/alan1249",
     "samples": [
@@ -3742,7 +3703,6 @@
     "name": {
       "ja": "アンパナ・トギアン方言"
     },
-    "rank": 3309,
     "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/ampa1240",
     "samples": [
@@ -3837,7 +3797,6 @@
     "name": {
       "ja": "イバタン語（バブヤン方言）"
     },
-    "rank": 3389,
     "tags": ["natlang", "dialect", "austronesian", "malayo-polynesian", "philippine"],
     "source": "https://glottolog.org/resource/languoid/id/babu1242",
     "samples": [
@@ -3932,7 +3891,6 @@
     "name": {
       "ja": "バウ・ジャゴイ・ビダユフ語"
     },
-    "rank": 3419,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/baub1235",
     "samples": [
@@ -4027,7 +3985,6 @@
     "name": {
       "ja": "ボングギ語"
     },
-    "rank": 3489,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "nominative", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/bong1289",
     "samples": [
@@ -4122,7 +4079,6 @@
     "name": {
       "ja": "エンバロフ語"
     },
-    "rank": 3609,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/emba1238",
     "samples": [
@@ -4217,7 +4173,6 @@
     "name": {
       "ja": "イラルトゥ語"
     },
-    "rank": 3696,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/irar1238",
     "samples": [
@@ -4312,7 +4267,6 @@
     "name": {
       "ja": "マグ・アンチ・アイタ語"
     },
-    "rank": 3813,
     "tags": [
       "natlang",
       "austronesian",
@@ -4414,7 +4368,6 @@
     "name": {
       "ja": "パモナ語"
     },
-    "rank": 3924,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "polysynthetic", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/pamo1252",
     "samples": [
@@ -4509,7 +4462,6 @@
     "name": {
       "ja": "タジャワン語"
     },
-    "rank": 3976,
     "tags": ["natlang", "austronesian", "malayo-polynesian"],
     "source": "https://glottolog.org/resource/languoid/id/tady1237",
     "samples": [
@@ -4604,7 +4556,6 @@
     "name": {
       "ja": "トボリ語"
     },
-    "rank": 3988,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/tbol1240",
     "samples": [
@@ -4699,7 +4650,6 @@
     "name": {
       "ja": "テトゥン・ディリ語"
     },
-    "rank": 3994,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "classifier", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/tetu1246",
     "samples": [
@@ -4794,7 +4744,6 @@
     "name": {
       "ja": "ティルライ語"
     },
-    "rank": 3996,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "philippine", "nominative", "vso"],
     "source": "https://glottolog.org/resource/languoid/id/tiru1241",
     "samples": [
@@ -4889,7 +4838,6 @@
     "name": {
       "ja": "西ベラワン語"
     },
-    "rank": 4020,
     "tags": ["natlang", "austronesian", "malayo-polynesian", "svo"],
     "source": "https://glottolog.org/resource/languoid/id/west2564",
     "samples": [

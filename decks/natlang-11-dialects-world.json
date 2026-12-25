@@ -4,7 +4,6 @@
     "name": {
       "ja": "レバント・アラビア語"
     },
-    "rank": 2600,
     "tags": [
       "natlang",
       "dialect",
@@ -110,7 +109,6 @@
     "name": {
       "ja": "モロッコ・アラビア語（ダリジャ）"
     },
-    "rank": 2601,
     "tags": [
       "natlang",
       "dialect",
@@ -216,7 +214,6 @@
     "name": {
       "ja": "イラク・アラビア語"
     },
-    "rank": 2602,
     "tags": [
       "natlang",
       "dialect",
@@ -322,7 +319,6 @@
     "name": {
       "ja": "湾岸・アラビア語"
     },
-    "rank": 2603,
     "tags": [
       "natlang",
       "dialect",
@@ -428,7 +424,6 @@
     "name": {
       "ja": "チュニジア・アラビア語"
     },
-    "rank": 2604,
     "tags": [
       "natlang",
       "dialect",
@@ -534,7 +529,6 @@
     "name": {
       "ja": "スーダン・アラビア語"
     },
-    "rank": 2605,
     "tags": [
       "natlang",
       "dialect",
@@ -640,7 +634,6 @@
     "name": {
       "ja": "イエメン・アラビア語"
     },
-    "rank": 2606,
     "tags": [
       "natlang",
       "dialect",
@@ -746,7 +739,6 @@
     "name": {
       "ja": "スコットランド語"
     },
-    "rank": 2607,
     "tags": ["natlang", "dialect", "ie", "germanic", "analytic", "svo", "nominative"],
     "samples": [
       {
@@ -840,7 +832,6 @@
     "name": {
       "ja": "バイエルン語"
     },
-    "rank": 2608,
     "tags": [
       "natlang",
       "dialect",
@@ -944,7 +935,6 @@
     "name": {
       "ja": "スイスドイツ語"
     },
-    "rank": 2609,
     "tags": [
       "natlang",
       "dialect",
@@ -1048,7 +1038,6 @@
     "name": {
       "ja": "低地ドイツ語（プラートドイツ語）"
     },
-    "rank": 2610,
     "tags": [
       "natlang",
       "dialect",
@@ -1152,7 +1141,6 @@
     "name": {
       "ja": "西フリジア語"
     },
-    "rank": 2611,
     "tags": [
       "natlang",
       "ie",
@@ -1255,7 +1243,6 @@
     "name": {
       "ja": "フェロー語"
     },
-    "rank": 2612,
     "tags": [
       "natlang",
       "ie",
@@ -1358,7 +1345,6 @@
     "name": {
       "ja": "ルクセンブルク語"
     },
-    "rank": 2613,
     "tags": [
       "natlang",
       "ie",
@@ -1461,7 +1447,6 @@
     "name": {
       "ja": "オック語"
     },
-    "rank": 2614,
     "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -1555,7 +1540,6 @@
     "name": {
       "ja": "ガリシア語"
     },
-    "rank": 2615,
     "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -1649,7 +1633,6 @@
     "name": {
       "ja": "アストゥリアス語"
     },
-    "rank": 2616,
     "tags": [
       "natlang",
       "dialect",
@@ -1752,7 +1735,6 @@
     "name": {
       "ja": "アラゴン語"
     },
-    "rank": 2617,
     "tags": [
       "natlang",
       "dialect",
@@ -1855,7 +1837,6 @@
     "name": {
       "ja": "シチリア語"
     },
-    "rank": 2618,
     "tags": [
       "natlang",
       "dialect",
@@ -1958,7 +1939,6 @@
     "name": {
       "ja": "ナポリ語"
     },
-    "rank": 2619,
     "tags": [
       "natlang",
       "dialect",
@@ -2061,7 +2041,6 @@
     "name": {
       "ja": "ヴェネト語"
     },
-    "rank": 2620,
     "tags": [
       "natlang",
       "dialect",
@@ -2164,7 +2143,6 @@
     "name": {
       "ja": "ロンバルド語"
     },
-    "rank": 2621,
     "tags": [
       "natlang",
       "dialect",
@@ -2267,7 +2245,6 @@
     "name": {
       "ja": "ピエモンテ語"
     },
-    "rank": 2622,
     "tags": [
       "natlang",
       "dialect",
@@ -2370,7 +2347,6 @@
     "name": {
       "ja": "サルデーニャ語"
     },
-    "rank": 2623,
     "tags": ["natlang", "ie", "romance", "fusional", "svo", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -2464,7 +2440,6 @@
     "name": {
       "ja": "コルシカ語"
     },
-    "rank": 2624,
     "tags": [
       "natlang",
       "dialect",
@@ -2567,7 +2542,6 @@
     "name": {
       "ja": "ケベック・フランス語"
     },
-    "rank": 2625,
     "tags": [
       "natlang",
       "dialect",
@@ -2670,7 +2644,6 @@
     "name": {
       "ja": "リオプラテンセ・スペイン語"
     },
-    "rank": 2626,
     "tags": [
       "natlang",
       "dialect",
@@ -2773,7 +2746,6 @@
     "name": {
       "ja": "ブラジル・ポルトガル語"
     },
-    "rank": 2627,
     "tags": [
       "natlang",
       "dialect",
@@ -2876,7 +2848,6 @@
     "name": {
       "ja": "ブルトン語"
     },
-    "rank": 2628,
     "tags": ["natlang", "ie", "celtic", "fusional", "v2", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -2970,7 +2941,6 @@
     "name": {
       "ja": "コーンウォール語"
     },
-    "rank": 2629,
     "tags": ["natlang", "ie", "celtic", "fusional", "vso", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -3064,7 +3034,6 @@
     "name": {
       "ja": "マン島語"
     },
-    "rank": 2630,
     "tags": ["natlang", "ie", "celtic", "fusional", "vso", "nominative", "grammatical-gender"],
     "samples": [
       {
@@ -3158,7 +3127,6 @@
     "name": {
       "ja": "カシューブ語"
     },
-    "rank": 2631,
     "tags": [
       "natlang",
       "dialect",
@@ -3262,7 +3230,6 @@
     "name": {
       "ja": "シレジア語"
     },
-    "rank": 2632,
     "tags": [
       "natlang",
       "dialect",
@@ -3366,7 +3333,6 @@
     "name": {
       "ja": "ツァコニア語"
     },
-    "rank": 2633,
     "tags": [
       "natlang",
       "dialect",
@@ -3469,7 +3435,6 @@
     "name": {
       "ja": "ジャマイカ・パトワ"
     },
-    "rank": 2634,
     "tags": ["natlang", "creole", "isolating", "analytic", "svo", "nominative"],
     "samples": [
       {
@@ -3563,7 +3528,6 @@
     "name": {
       "ja": "クリオ語（シエラレオネ）"
     },
-    "rank": 2635,
     "tags": ["natlang", "creole", "isolating", "analytic", "svo", "nominative"],
     "samples": [
       {
