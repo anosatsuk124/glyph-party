@@ -10,7 +10,7 @@
     "dev": "bun run build && cf dev",
     "web": "bun run prepare:data && vite",
     "typecheck": "tsc -p tsconfig.web.json && tsc -p tsconfig.server.json && tsc -p tsconfig.tools.json",
-    "lint": "biome check --error-on-warnings .",
+    "lint": "biome check --diagnostic-level=warn --error-on-warnings .",
     "format": "biome check --write .",
     "test": "bun test tests",
     "check": "bun run prepare:data && bun run typecheck && bun run lint && bun run test",

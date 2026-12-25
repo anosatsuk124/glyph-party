@@ -1,8 +1,129 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
-  "formatter": { "enabled": true, "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
-  "linter": { "enabled": true, "rules": { "preset": "all" } },
-  "files": { "includes": ["**", "!!**/generated", "!!**/dist", "!!**/.wrangler"] },
-  "assist": { "actions": { "source": { "organizeImports": "on" } } }
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "all",
+      "security": "error",
+      "style": {
+        "useBlockStatements": "error"
+      },
+      "complexity": {
+        "useMaxParams": {
+          "level": "error",
+          "options": {
+            "max": 6
+          }
+        }
+      },
+      "suspicious": {
+        "noExplicitAny": "error",
+        "noDoubleEquals": "error",
+        "noDebugger": "error"
+      },
+      "correctness": {
+        "noUnusedVariables": "error",
+        "noUnusedImports": "error",
+        "noUnusedFunctionParameters": "error",
+        "noUndeclaredVariables": "error"
+      }
+    }
+  },
+  "files": {
+    "includes": ["**", "!!**/generated", "!!**/dist", "!!**/.wrangler", "!!**/.cloudflare"]
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["web/src/**/*.tsx", "web/src/session.ts"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noReactNativeRawText": "off",
+            "useQwikValidLexicalScope": "off",
+            "useUniqueElementIds": "off"
+          },
+          "suspicious": {
+            "noUnknownAttribute": "off"
+          },
+          "performance": {
+            "noJsxPropsBind": "off",
+            "noImgElement": "off"
+          },
+          "style": {
+            "useComponentExportOnlyModules": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["web/src/ja.ts"],
+      "linter": {
+        "rules": {
+          "security": {
+            "noSecrets": "info"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["web/src/theme.css"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noDescendingSpecificity": "info"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["scripts/**", "tests/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "off"
+          }
+        }
+      },
+      "javascript": {
+        "globals": ["Bun"]
+      }
+    },
+    {
+      "includes": ["scripts/smoke.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noMisplacedAssertion": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": ["server/worker.ts"],
+      "linter": {
+        "rules": {}
+      },
+      "javascript": {
+        "globals": ["WebSocketPair"]
+      }
+    }
+  ]
 }

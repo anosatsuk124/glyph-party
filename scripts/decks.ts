@@ -7,8 +7,10 @@ const files = (await readdir("decks"))
   .sort();
 const rows: unknown[] = [];
 for (const file of files) {
-  const data: unknown = await Bun.file("decks/" + file).json();
-  if (!Array.isArray(data)) throw new TypeError(file);
+  const data: unknown = await Bun.file(`decks/${file}`).json();
+  if (!Array.isArray(data)) {
+    throw new TypeError(file);
+  }
   rows.push(...data);
 }
 const deck = validate(rows);
@@ -17,4 +19,4 @@ const count = deck.reduce((n, l) => n + l.samples.length, 0);
 await mkdir("generated", { recursive: true });
 await Bun.write("generated/deck.txt", JSON.stringify(deck));
 await Bun.write("generated/catalog.json", JSON.stringify({ catalog, count }));
-process.stdout.write(deck.length + " languages / " + count + " samples\n");
+process.stdout.write(`${deck.length} languages / ${count} samples\n`);

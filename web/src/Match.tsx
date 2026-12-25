@@ -24,8 +24,8 @@ export function Players(p: Scene) {
               <div class="person-name">
                 <b>{v.name}</b>
                 <small>
-                  {v.id === p.state.host ? t.host + " " : ""}
-                  {v.id === p.room.me() ? t.you + " " : ""}
+                  {v.id === p.state.host ? `${t.host} ` : ""}
+                  {v.id === p.room.me() ? `${t.you} ` : ""}
                   {v.online
                     ? !v.playing && p.state.phase !== "lobby"
                       ? t.spectator
@@ -62,8 +62,8 @@ function Timer(p: { state: Snapshot }) {
     const until = performance.now() + s.deadline - s.now;
     const update = () => setRemain(Math.max(0, until - performance.now()));
     update();
-    const handle = window.setInterval(update, 100);
-    onCleanup(() => window.clearInterval(handle));
+    const handle = globalThis.setInterval(update, 100);
+    onCleanup(() => globalThis.clearInterval(handle));
   });
   return (
     <span class="timer" data-urgent={remain() <= 5000}>
@@ -109,9 +109,15 @@ function Prompt(p: { front: Face }) {
   );
 }
 function nextLabel(s: Snapshot) {
-  if (s.phase === "over") return t.again;
-  if (s.phase === "between") return t.goSet;
-  if (s.question === s.settings.questions) return s.set === s.total ? t.result : t.nextSteps;
+  if (s.phase === "over") {
+    return t.again;
+  }
+  if (s.phase === "between") {
+    return t.goSet;
+  }
+  if (s.question === s.settings.questions) {
+    return s.set === s.total ? t.result : t.nextSteps;
+  }
   return t.next;
 }
 function Next(p: Scene) {
@@ -130,7 +136,9 @@ function Next(p: Scene) {
   );
 }
 function promptTitle(s: Snapshot, q: PublicQuiz) {
-  if (s.round.style === "identify") return t.questionName;
+  if (s.round.style === "identify") {
+    return t.questionName;
+  }
   switch (q.front.kind) {
     case "ops":
       return t.ops;
@@ -201,7 +209,7 @@ function Quiz(p: Scene & { quiz: PublicQuiz }) {
               <h2>
                 {player()?.playing
                   ? correct()
-                    ? t.good + " +100"
+                    ? `${t.good} +100`
                     : player()?.answered
                       ? t.wrong
                       : t.timeout
@@ -232,14 +240,16 @@ function Board(p: Scene) {
   const matched = () => p.state.tiles.filter((v) => v.owner).length / 2;
   const isPair = () => p.state.flips.every((i) => p.state.tiles[i]?.owner);
   const status = () => {
-    if (peeking()) return isPair() ? t.found + " +100" : t.miss;
+    if (peeking()) {
+      return isPair() ? `${t.found} +100` : t.miss;
+    }
     return mine()
       ? t.yourTurn
       : p.state.players.find((v) => v.id === p.state.turn)?.name + t.theirTurn;
   };
   const [review, setReview] = createSignal<number>();
   const visible = () =>
-    p.state.flips.length ? p.state.flips : review() === undefined ? [] : [review() ?? 0];
+    p.state.flips.length > 0 ? p.state.flips : review() === undefined ? [] : [review() ?? 0];
   function click(i: number) {
     const tile = p.state.tiles[i];
     if (tile?.owner) {
@@ -312,7 +322,7 @@ function Board(p: Scene) {
             </Show>
           )}
         </For>
-        <Show when={review() !== undefined && !p.state.flips.length}>
+        <Show when={review() !== undefined && p.state.flips.length === 0}>
           <button
             type="button"
             class="plain square"
@@ -354,7 +364,7 @@ function Results(p: Scene) {
               <b>
                 {i() + 1}. {modesJa[set.round.style].title}
               </b>
-              <span>{set.points.map((v) => v.name + " +" + v.gain).join(" ・ ")}</span>
+              <span>{set.points.map((v) => `${v.name} +${v.gain}`).join(" ・ ")}</span>
             </div>
           )}
         </For>
@@ -366,7 +376,10 @@ function Results(p: Scene) {
 export function MatchView(p: Scene) {
   const watching = () => !p.state.players.find((v) => v.id === p.room.me())?.playing;
   function reset() {
-    if (window.confirm(t.stop)) p.room.send({ type: "reset", step: p.state.step });
+    // biome-ignore lint/suspicious/noAlert: Confirm the host is ending play for everyone.
+    if (globalThis.confirm(t.stop)) {
+      p.room.send({ type: "reset", step: p.state.step });
+    }
   }
   return (
     <div class="match">

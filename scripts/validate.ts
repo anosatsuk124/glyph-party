@@ -12,8 +12,10 @@ const invalid = /[\p{Cc}\p{Cf}]/u;
 const whitespace = /\s+/gu;
 const lineSpace = /[\r\n\t]/gu;
 const slug = /^[a-z0-9][a-z0-9-]{0,64}$/u;
-function check(value: unknown, context: string): asserts value {
-  if (!value) throw new Error(context);
+function check(condition: unknown, context: string): asserts condition {
+  if (!condition) {
+    throw new Error(context);
+  }
 }
 function value(x: unknown, max: number, context: string): asserts x is string {
   check(
@@ -23,10 +25,14 @@ function value(x: unknown, max: number, context: string): asserts x is string {
 }
 function label(x: unknown, max: number, context: string): asserts x is Localized {
   check(isRecord(x) && Object.hasOwn(x, "ja"), context);
-  for (const v of Object.values(x)) value(v, max, context);
+  for (const v of Object.values(x)) {
+    value(v, max, context);
+  }
 }
 function source(x: unknown, context: string) {
-  if (x === undefined) return;
+  if (x === undefined) {
+    return;
+  }
   value(x, 512, context);
   const u = new URL(x);
   check(u.protocol === "https:" && !u.username && !u.password, context);
@@ -35,7 +41,9 @@ function sample(x: unknown, context: string): asserts x is Sample {
   check(isRecord(x) && member(kinds, x["kind"]), context);
   value(x["text"], 1600, context);
   label(x["meaning"], 320, context);
-  if (x["note"] !== undefined) value(x["note"], 1200, context);
+  if (x["note"] !== undefined) {
+    value(x["note"], 1200, context);
+  }
   source(x["source"], context);
 }
 function language(item: unknown, context: string): asserts item is Language {
@@ -51,19 +59,21 @@ function language(item: unknown, context: string): asserts item is Language {
       keys.length &&
       new Set(keys).size === keys.length &&
       keys.every((k: unknown) => typeof k === "string" && Object.hasOwn(tags, k)),
-    id + " tags",
+    `${id} tags`,
   );
   const samples: unknown = item["samples"];
-  check(Array.isArray(samples) && samples.length >= 12, id + " needs at least 12 samples");
+  check(Array.isArray(samples) && samples.length >= 12, `${id} needs at least 12 samples`);
   const meanings = new Set<string>();
   for (const [i, s] of samples.entries()) {
-    sample(s, id + " #" + i);
+    sample(s, `${id} #${i}`);
     meanings.add(s.meaning.ja);
   }
-  check(meanings.size >= 2, id + " needs different meanings");
+  check(meanings.size >= 2, `${id} needs different meanings`);
 }
 export function validate(input: unknown): Language[] {
-  for (const [t, v] of Object.entries(tags)) label(v, 64, t);
+  for (const [t, v] of Object.entries(tags)) {
+    label(v, 64, t);
+  }
   check(Array.isArray(input) && input.length, "An array of languages is required");
   const ids = new Set<string>();
   const names = new Set<string>();
@@ -72,14 +82,14 @@ export function validate(input: unknown): Language[] {
   for (const [index, item] of input.entries()) {
     language(item, String(index));
     const name = item.name.ja.normalize().toLowerCase();
-    check(!(ids.has(item.id) || names.has(name)), "Duplicate language " + name);
+    check(!(ids.has(item.id) || names.has(name)), `Duplicate language ${name}`);
     ids.add(item.id);
     names.add(name);
     for (const s of item.samples) {
       const key = s.text.normalize().replace(whitespace, "");
       check(
         !texts.has(key),
-        "Duplicate sample in " + item.id + " and " + texts.get(key) + " " + key.slice(0, 35),
+        `Duplicate sample in ${item.id} and ${texts.get(key)} ${key.slice(0, 35)}`,
       );
       texts.set(key, item.id);
     }

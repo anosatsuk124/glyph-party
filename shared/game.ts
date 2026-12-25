@@ -50,7 +50,9 @@ function validTags(value: unknown): value is string[] {
   );
 }
 export function settings(x: unknown): Settings | null {
-  if (!isRecord(x)) return null;
+  if (!isRecord(x)) {
+    return null;
+  }
   const { mode, pace, cap, shuffle, tags, intersect, choices, pairs, questions, sets, seconds } = x;
   if (
     !(
@@ -66,13 +68,18 @@ export function settings(x: unknown): Settings | null {
       within(sets, 1, 12) &&
       member(durations, seconds)
     )
-  )
+  ) {
     return null;
-  if (mode === "mix" && sets < 2) return null;
+  }
+  if (mode === "mix" && sets < 2) {
+    return null;
+  }
   return { mode, pace, cap, shuffle, tags, intersect, choices, pairs, questions, sets, seconds };
 }
 export function filtered<T extends Listing>(all: readonly T[], s: Settings): readonly T[] {
-  if (!s.tags.length) return all;
+  if (s.tags.length === 0) {
+    return all;
+  }
   return all.filter((item) =>
     s.intersect
       ? s.tags.every((t) => item.tags.includes(t))
@@ -83,9 +90,15 @@ export function poolSize(length: number, s: Settings): number {
   return Math.min(length, s.cap || length);
 }
 export function required(s: Settings): number {
-  if (s.mode === "interpret") return 1;
-  if (s.mode === "memory") return s.pairs;
-  if (s.mode === "identify") return s.choices;
+  if (s.mode === "interpret") {
+    return 1;
+  }
+  if (s.mode === "memory") {
+    return s.pairs;
+  }
+  if (s.mode === "identify") {
+    return s.choices;
+  }
   return Math.max(s.pairs, s.choices);
 }
 export type Action =
@@ -93,15 +106,23 @@ export type Action =
   | { type: "start" | "next" | "reset"; step: number }
   | { type: "pick"; index: number; step: number };
 export function action(raw: unknown): Action | null {
-  if (!isRecord(raw)) return null;
+  if (!isRecord(raw)) {
+    return null;
+  }
   const { type, index, step } = raw;
   if (type === "settings") {
     const parsed = settings(raw["settings"]);
     return parsed ? { type, settings: parsed } : null;
   }
-  if (!within(step, 0, Number.MAX_SAFE_INTEGER)) return null;
-  if (type === "start" || type === "next" || type === "reset") return { type, step };
-  if (type === "pick" && within(index, 0, 23)) return { type, index, step };
+  if (!within(step, 0, Number.MAX_SAFE_INTEGER)) {
+    return null;
+  }
+  if (type === "start" || type === "next" || type === "reset") {
+    return { type, step };
+  }
+  if (type === "pick" && within(index, 0, 23)) {
+    return { type, index, step };
+  }
   return null;
 }
 export type Phase = "lobby" | "memory" | "peek" | "quiz" | "reveal" | "between" | "over";

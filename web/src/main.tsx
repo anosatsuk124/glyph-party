@@ -31,18 +31,21 @@ function Room(p: Scene) {
               class="link-btn"
               type="button"
               onClick={() => {
-                if (window.confirm(t.leaving)) p.room.home();
+                // biome-ignore lint/suspicious/noAlert: Confirm an intentional disconnect.
+                if (globalThis.confirm(t.leaving)) {
+                  p.room.home();
+                }
               }}
             >
               {t.leave}
             </button>
           </div>
           <div class="room-code">
-            <button type="button" title={t.copyCode} onClick={() => void copy(p.room.code())}>
+            <button type="button" title={t.copyCode} onClick={() => copy(p.room.code())}>
               {p.room.code()}
               <Icon name="copy" size={17} />
             </button>
-            <button class="secondary" type="button" onClick={() => void copy(p.room.url())}>
+            <button class="secondary" type="button" onClick={() => copy(p.room.url())}>
               <Icon name="link" size={19} />
               {t.copy}
             </button>
@@ -103,5 +106,7 @@ function App() {
   );
 }
 const root = document.getElementById("root");
-if (!root) throw new Error("Missing mount point");
+if (!root) {
+  throw new Error("Missing mount point");
+}
 render(App, root);

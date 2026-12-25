@@ -1,4 +1,4 @@
-export type Localized = { ja: string; [locale: string]: string };
+export type Localized = { ja: string; [identifier: string]: string };
 export const locale = "ja";
 export function translate(value: Localized, language: string = locale): string {
   return value[language] ?? value.ja;
@@ -41,7 +41,7 @@ export function member<T extends string | number>(keys: readonly T[], x: unknown
 export function at<T>(items: readonly T[], index: number): T {
   const item = items[index];
   if (item === undefined) {
-    throw new RangeError("Missing item at index " + index);
+    throw new RangeError(`Missing item at index ${index}`);
   }
   return item;
 }

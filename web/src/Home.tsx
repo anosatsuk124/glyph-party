@@ -33,7 +33,7 @@ export function Home(p: { room: RoomSession }) {
           class="start frame"
           onSubmit={(event) => {
             event.preventDefault();
-            void r.enter(Boolean(!r.code().trim()));
+            return r.enter(!r.code().trim());
           }}
         >
           <div class="name-row">
@@ -65,7 +65,7 @@ export function Home(p: { room: RoomSession }) {
             <button
               class="primary create"
               type="button"
-              onClick={() => void r.enter(true)}
+              onClick={() => r.enter(true)}
               disabled={busy()}
             >
               <Icon name="plus" size={26} />
@@ -240,7 +240,14 @@ export function Dialog(p: { book: boolean; close: () => void }) {
   let dialog: HTMLDialogElement | undefined;
   onMount(() => dialog?.showModal());
   return (
-    <dialog class="frame" ref={dialog} onClose={p.close} aria-label={p.book ? t.book : t.play}>
+    <dialog
+      class="frame"
+      ref={(element) => {
+        dialog = element;
+      }}
+      onClose={p.close}
+      aria-label={p.book ? t.book : t.play}
+    >
       <div class="dialog-head">
         <h2>
           <Icon name={p.book ? "book" : "help"} />

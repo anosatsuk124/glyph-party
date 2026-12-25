@@ -37,17 +37,19 @@ export function useRoom() {
   let attempts = 0;
   const notify = (message: string) => {
     setNotice(message);
-    window.clearTimeout(timer);
-    timer = window.setTimeout(() => setNotice(""), 4100);
+    globalThis.clearTimeout(timer);
+    timer = globalThis.setTimeout(() => setNotice(""), 4100);
   };
-  const url = () => location.origin + "/r/" + code();
+  const url = () => `${location.origin}/r/${code()}`;
   const owner = () => Boolean(me() && me() === state()?.host);
   function send(a: Action) {
-    if (current?.readyState === WebSocket.OPEN) current.send(JSON.stringify(a));
+    if (current?.readyState === WebSocket.OPEN) {
+      current.send(JSON.stringify(a));
+    }
   }
   function stop() {
     generation++;
-    window.clearTimeout(reconnect);
+    globalThis.clearTimeout(reconnect);
     current?.close(1000);
     current = undefined;
   }
@@ -58,18 +60,20 @@ export function useRoom() {
     setCode("");
     setMe("");
     history.replaceState(null, "", "/");
-    window.scrollTo(0, 0);
+    globalThis.scrollTo(0, 0);
   }
   function connect(id: string, secret: string, first: boolean) {
     const no = generation;
-    const target = new URL("/api/rooms/" + id, location.origin);
+    const target = new URL(`/api/rooms/${id}`, location.origin);
     target.protocol = location.protocol === "https:" ? "wss:" : "ws:";
     target.searchParams.set("name", nick().trim());
-    const socket = new WebSocket(target, ["glyph-v1", "p." + secret]);
+    const socket = new WebSocket(target, ["glyph-v1", `p.${secret}`]);
     current = socket;
     let prepare = first;
     socket.onmessage = (event: MessageEvent<string>) => {
-      if (no !== generation || socket !== current) return;
+      if (no !== generation || socket !== current) {
+        return;
+      }
       const packet: Message = JSON.parse(event.data);
       if (packet.type === "error") {
         notify(t.invalid);
@@ -79,13 +83,20 @@ export function useRoom() {
         setMe(packet.id);
         return;
       }
-      if (packet.type !== "state") return;
+      if (packet.type !== "state") {
+        return;
+      }
       const s = packet.state;
       if (
         s.phase !== state()?.phase &&
-        (s.phase === "quiz" || s.phase === "over" || s.phase === "lobby" || s.phase === "between")
-      )
-        window.scrollTo(0, 0);
+        (s.phase === "quiz" ||
+          (s.phase === "memory" && s.moves === 0 && s.flips.length === 0) ||
+          s.phase === "over" ||
+          s.phase === "lobby" ||
+          s.phase === "between")
+      ) {
+        globalThis.scrollTo(0, 0);
+      }
       setState(s);
       setStatus("ready");
       attempts = 0;
@@ -104,14 +115,16 @@ export function useRoom() {
       }
     };
     socket.onclose = (event) => {
-      if (no !== generation || socket !== current) return;
+      if (no !== generation || socket !== current) {
+        return;
+      }
       if (event.code === 4001 || event.code === 4004 || event.code === 4008 || attempts >= 5) {
         home();
         notify(event.code === 4001 ? t.moved : t.closed);
         return;
       }
       setStatus("retry");
-      reconnect = window.setTimeout(
+      reconnect = globalThis.setTimeout(
         () => connect(id, secret, false),
         Math.min(8000, 600 * 2 ** attempts),
       );
@@ -119,7 +132,9 @@ export function useRoom() {
     };
   }
   async function enter(create: boolean) {
-    if (status() !== "home") return;
+    if (status() !== "home") {
+      return;
+    }
     const name = nick().trim();
     if (!name || [...name].length > 18 || unsafeName.test(name)) {
       notify(t.badName);
@@ -141,33 +156,42 @@ export function useRoom() {
           !(res.ok && isRecord(json)) ||
           typeof json["code"] !== "string" ||
           !roomPattern.test(json["code"])
-        )
+        ) {
           throw new Error(t.error);
+        }
         id = json["code"];
       } else {
-        const res = await fetch("/api/rooms/" + id, { cache: "no-store" });
-        if (!res.ok) throw new Error(t.missing);
+        const res = await fetch(`/api/rooms/${id}`, { cache: "no-store" });
+        if (!res.ok) {
+          throw new Error(t.missing);
+        }
       }
-      if (no !== generation) return;
+      if (no !== generation) {
+        return;
+      }
       setCode(id);
-      const secret = sessionStorage.getItem("glyph-" + id) ?? crypto.randomUUID();
-      sessionStorage.setItem("glyph-" + id, secret);
+      const secret = sessionStorage.getItem(`glyph-${id}`) ?? crypto.randomUUID();
+      sessionStorage.setItem(`glyph-${id}`, secret);
       localStorage.setItem("glyph-nick", name);
-      history.replaceState(null, "", "/r/" + id);
+      history.replaceState(null, "", `/r/${id}`);
       attempts = 0;
       connect(id, secret, create);
     } catch (error) {
-      if (no !== generation) return;
+      if (no !== generation) {
+        return;
+      }
       setStatus("home");
       notify(error instanceof Error && error.message === t.missing ? t.missing : t.error);
     }
   }
   onMount(() => {
-    if (invited && sessionStorage.getItem("glyph-" + invited)) void enter(false);
+    if (invited && sessionStorage.getItem(`glyph-${invited}`)) {
+      enter(false).catch(() => notify(t.error));
+    }
   });
   onCleanup(() => {
     stop();
-    window.clearTimeout(timer);
+    globalThis.clearTimeout(timer);
   });
   return {
     code,

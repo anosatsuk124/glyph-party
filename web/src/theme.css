@@ -407,6 +407,9 @@ nav {
   flex: 1;
   border-top: 2px dashed #d6d1de;
 }
+.invite-row button {
+  flex-shrink: 0;
+}
 .invite-row input {
   letter-spacing: 0.045em;
   text-transform: uppercase;
@@ -541,7 +544,6 @@ dialog {
 }
 dialog::backdrop {
   background: #1f1a48a8;
-  backdrop-filter: blur(3px);
 }
 .dialog-head {
   display: flex;
@@ -1468,6 +1470,8 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
   }
   .score-row {
     display: flex;
+    flex-wrap: wrap;
+    max-height: 90px;
     overflow-x: auto;
     gap: 6px;
   }
@@ -1492,13 +1496,14 @@ button:disabled:not(.mode, .answer, .tile, .primary, .secondary, [aria-pressed="
   .score {
     font-size: 13px;
   }
+  .room .panel.invite {
+    margin-bottom: 3px;
+  }
   .panel {
     border-radius: 19px;
     margin-bottom: 16px;
   }
-  .invite {
-    margin-bottom: 3px;
-  }
+
   .start-bar {
     padding: 10px 13px;
     border-radius: 15px;

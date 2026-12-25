@@ -82,7 +82,9 @@ export function catalog(entries: readonly Language[]): Catalog {
 }
 function language(data: Catalog, id: string): Language {
   const lang = data.byId.get(id);
-  if (!lang) throw new Error("Missing deck " + id);
+  if (!lang) {
+    throw new Error(`Missing deck ${id}`);
+  }
   return lang;
 }
 function sample(data: Catalog, card: Card): Sample {
@@ -113,26 +115,28 @@ export function shuffled<T>(items: readonly T[], rng: Random): T[] {
 }
 function draw(data: Catalog, g: Game, id: string, rng: Random, except = -1): Card {
   const samples = language(data, id).samples;
-  const used = g.used["lang-" + id] ?? [];
+  const used = g.used[`lang-${id}`] ?? [];
   const indices = samples.map((_, i) => i).filter((i) => i !== except);
   let available = indices.filter((i) => !used.includes(i));
-  if (!available.length) {
+  if (available.length === 0) {
     used.length = 0;
     available = indices;
   }
   const chosen = at(available, Math.floor(rng() * available.length));
-  g.used["lang-" + id] = [...used, chosen];
+  g.used[`lang-${id}`] = [...used, chosen];
   return { lang: id, sample: chosen };
 }
 const cycle: Style[] = ["identify", "interpret", "memory"];
 function plan(s: Settings, rng: Random): Round[] {
   const total = s.mode === "mix" || s.mode === "random" ? s.sets : 1;
   const rounds: Round[] = [];
-  let previous: Style | undefined;
+
   for (let i = 0; i < total; i++) {
+    const previous = rounds.at(-1)?.style;
     let style: Style;
-    if (s.mode === "mix") style = at(cycle, i % cycle.length);
-    else if (s.mode === "random")
+    if (s.mode === "mix") {
+      style = at(cycle, i % cycle.length);
+    } else if (s.mode === "random") {
       style = at(
         shuffled(
           cycle.filter((m) => m !== previous),
@@ -140,11 +144,16 @@ function plan(s: Settings, rng: Random): Round[] {
         ),
         0,
       );
-    else style = s.mode;
-    previous = style;
+    } else {
+      style = s.mode;
+    }
+
     let speed: Speed;
-    if (s.pace === "alternate") speed = i % 2 === 0 ? "all" : "buzz";
-    else speed = s.pace;
+    if (s.pace === "alternate") {
+      speed = i % 2 === 0 ? "all" : "buzz";
+    } else {
+      speed = s.pace;
+    }
     rounds.push({ style, speed });
   }
   return rounds;
@@ -169,27 +178,39 @@ function optionList(data: Catalog, g: Game, target: Card, rng: Random): Quiz {
   if (identify) {
     for (const id of shuffled(g.pool, rng)) {
       choices.add(translate(language(data, id).name));
-      if (choices.size >= limit) break;
+      if (choices.size >= limit) {
+        break;
+      }
     }
   } else {
     const near = language(data, target.lang).samples;
     for (const s of shuffled(near, rng)) {
-      if (s.kind === item.kind) choices.add(translate(s.meaning));
-      if (choices.size >= limit) break;
+      if (s.kind === item.kind) {
+        choices.add(translate(s.meaning));
+      }
+      if (choices.size >= limit) {
+        break;
+      }
     }
     if (choices.size < limit) {
       for (const s of shuffled(near, rng)) {
         choices.add(translate(s.meaning));
-        if (choices.size >= limit) break;
+        if (choices.size >= limit) {
+          break;
+        }
       }
     }
     if (choices.size < limit) {
       for (const lang of data.entries) {
         for (const s of lang.samples) {
           choices.add(translate(s.meaning));
-          if (choices.size >= limit) break;
+          if (choices.size >= limit) {
+            break;
+          }
         }
-        if (choices.size >= limit) break;
+        if (choices.size >= limit) {
+          break;
+        }
       }
     }
   }
@@ -197,7 +218,9 @@ function optionList(data: Catalog, g: Game, target: Card, rng: Random): Quiz {
   return { target, options, correct: options.indexOf(correct), answers: {} };
 }
 function ask(data: Catalog, g: Game, now: number, rng: Random) {
-  if (!g.bag.length) g.bag = shuffled(g.pool, rng);
+  if (g.bag.length === 0) {
+    g.bag = shuffled(g.pool, rng);
+  }
   const lang = at(g.bag, g.bag.length - 1);
   g.bag.pop();
   g.question++;
@@ -248,7 +271,7 @@ function advanceTurn(g: Game, now: number, keep: boolean) {
     }
   }
   g.flips = [];
-  stage(g, "memory", active(g).length ? now + g.settings.seconds * 1000 : 0);
+  stage(g, "memory", active(g).length > 0 ? now + g.settings.seconds * 1000 : 0);
 }
 function reward(g: Game, id: string) {
   const p = g.players.find((person) => person.id === id);
@@ -258,9 +281,13 @@ function reward(g: Game, id: string) {
   }
 }
 function reveal(g: Game) {
-  if (!g.quiz || g.phase !== "quiz") return;
+  if (!g.quiz || g.phase !== "quiz") {
+    return;
+  }
   for (const [id, answer] of Object.entries(g.quiz.answers)) {
-    if (answer === g.quiz.correct) reward(g, id);
+    if (answer === g.quiz.correct) {
+      reward(g, id);
+    }
   }
   stage(g, "reveal");
 }
@@ -269,7 +296,9 @@ function answered(g: Game): boolean {
 }
 function flip(g: Game, id: string, index: number, now: number): boolean {
   const tile = g.tiles[index];
-  if (g.turn !== id || !tile || tile.owner || g.flips.includes(index)) return false;
+  if (g.turn !== id || !tile || tile.owner || g.flips.includes(index)) {
+    return false;
+  }
   g.flips.push(index);
   if (g.flips.length === 1) {
     stage(g, "memory", now + g.settings.seconds * 1000);
@@ -286,7 +315,9 @@ function flip(g: Game, id: string, index: number, now: number): boolean {
   return true;
 }
 export function tick(g: Game, now: number): boolean {
-  if (!g.deadline || now < g.deadline) return false;
+  if (!g.deadline || now < g.deadline) {
+    return false;
+  }
   if (g.phase === "quiz") {
     reveal(g);
     return true;
@@ -306,13 +337,20 @@ export function tick(g: Game, now: number): boolean {
   return false;
 }
 function choose(g: Game, id: string, index: number, now: number): boolean {
-  if (!active(g).some((p) => p.id === id)) return false;
-  if (g.phase === "memory") return flip(g, id, index, now);
-  const q = g.quiz;
-  if (g.phase !== "quiz" || !q || q.answers[id] !== undefined || q.options[index] === undefined)
+  if (!active(g).some((p) => p.id === id)) {
     return false;
+  }
+  if (g.phase === "memory") {
+    return flip(g, id, index, now);
+  }
+  const q = g.quiz;
+  if (g.phase !== "quiz" || !q || q.answers[id] !== undefined || q.options[index] === undefined) {
+    return false;
+  }
   q.answers[id] = index;
-  if ((round(g).speed === "buzz" && index === q.correct) || answered(g)) reveal(g);
+  if ((round(g).speed === "buzz" && index === q.correct) || answered(g)) {
+    reveal(g);
+  }
   return true;
 }
 export function act(
@@ -323,11 +361,18 @@ export function act(
   now: number,
   rng: Random,
 ): boolean {
-  if (!g.players.some((p) => p.id === id && p.online)) return false;
-  if (a.type !== "settings" && (a.step !== g.step || (g.deadline !== 0 && now >= g.deadline)))
+  if (!g.players.some((p) => p.id === id && p.online)) {
     return false;
-  if (a.type === "pick") return choose(g, id, a.index, now);
-  if (g.host !== id) return false;
+  }
+  if (a.type !== "settings" && (a.step !== g.step || (g.deadline !== 0 && now >= g.deadline))) {
+    return false;
+  }
+  if (a.type === "pick") {
+    return choose(g, id, a.index, now);
+  }
+  if (g.host !== id) {
+    return false;
+  }
   if (a.type === "settings" && g.phase === "lobby") {
     g.settings = a.settings;
     g.step++;
@@ -344,16 +389,23 @@ export function act(
   if (a.type === "start" && g.phase === "lobby") {
     const list = filtered(data.entries, g.settings);
     const size = poolSize(list.length, g.settings);
-    if (size < required(g.settings)) return false;
+    if (size < required(g.settings)) {
+      return false;
+    }
     g.pool = (g.settings.shuffle ? shuffled(list, rng) : list).slice(0, size).map((l) => l.id);
     g.plan = plan(g.settings, rng);
     startSet(data, g, now, rng);
     return true;
   }
-  if (a.type !== "next") return false;
+  if (a.type !== "next") {
+    return false;
+  }
   if (g.phase === "reveal") {
-    if (g.question >= g.settings.questions) finishSet(g);
-    else ask(data, g, now, rng);
+    if (g.question >= g.settings.questions) {
+      finishSet(g);
+    } else {
+      ask(data, g, now, rng);
+    }
     return true;
   }
   if (g.phase === "between") {
@@ -369,33 +421,60 @@ export function arrive(g: Game, id: string, name: string, now: number) {
   if (old) {
     old.online = true;
     old.name = name;
-  } else g.players.push({ id, name, playing: false, score: 0, gain: 0, online: true });
-  if (!g.players.some((p) => p.online && p.id === g.host)) g.host = id;
-  // If every seated player left, let a returning visitor resume the table.
-  if (!active(g).length && g.phase !== "lobby" && g.phase !== "over" && g.phase !== "between") {
-    const visitor = g.players.find((p) => p.id === id);
-    if (visitor) visitor.playing = true;
+  } else {
+    g.players.push({ id, name, playing: false, score: 0, gain: 0, online: true });
   }
-  if (g.phase === "memory" && !g.deadline) advanceTurn(g, now, true);
+  if (!g.players.some((p) => p.online && p.id === g.host)) {
+    g.host = id;
+  }
+  // If every seated player left, let a returning visitor resume the table.
+  if (
+    active(g).length === 0 &&
+    g.phase !== "lobby" &&
+    g.phase !== "over" &&
+    g.phase !== "between"
+  ) {
+    const visitor = g.players.find((p) => p.id === id);
+    if (visitor) {
+      visitor.playing = true;
+    }
+  }
+  if (g.phase === "memory" && !g.deadline) {
+    advanceTurn(g, now, true);
+  }
 }
 export function depart(g: Game, id: string, now: number) {
   const p = g.players.find((person) => person.id === id);
-  if (!p?.online) return;
+  if (!p?.online) {
+    return;
+  }
   p.online = false;
-  if (g.host === id) g.host = g.players.find((person) => person.online)?.id ?? "";
-  if (g.phase === "lobby") g.players = g.players.filter((person) => person.online);
-  if (g.phase === "memory" && g.turn === id) advanceTurn(g, now, false);
-  if (g.phase === "quiz" && answered(g)) reveal(g);
+  if (g.host === id) {
+    g.host = g.players.find((person) => person.online)?.id ?? "";
+  }
+  if (g.phase === "lobby") {
+    g.players = g.players.filter((person) => person.online);
+  }
+  if (g.phase === "memory" && g.turn === id) {
+    advanceTurn(g, now, false);
+  }
+  if (g.phase === "quiz" && answered(g)) {
+    reveal(g);
+  }
   if (
-    !active(g).length &&
+    active(g).length === 0 &&
     g.host &&
     g.phase !== "lobby" &&
     g.phase !== "between" &&
     g.phase !== "over"
   ) {
     const host = g.players.find((person) => person.id === g.host);
-    if (host) host.playing = true;
-    if (g.phase === "memory") advanceTurn(g, now, true);
+    if (host) {
+      host.playing = true;
+    }
+    if (g.phase === "memory") {
+      advanceTurn(g, now, true);
+    }
   }
 }
 export function view(data: Catalog, g: Game, now: number): Snapshot {
@@ -407,7 +486,9 @@ export function view(data: Catalog, g: Game, now: number): Snapshot {
     choice: revealQuiz ? (q?.answers[p.id] ?? null) : null,
   }));
   const tiles = g.tiles.map((t, i) => {
-    if (!(t.owner || g.flips.includes(i))) return { owner: "", front: null, solution: null };
+    if (!(t.owner || g.flips.includes(i))) {
+      return { owner: "", front: null, solution: null };
+    }
     const info = key(data, t.card);
     return {
       front: { text: info.text, kind: info.kind },

@@ -33,7 +33,7 @@ function Stepper(p: Dial) {
         <button
           type="button"
           disabled={p.disabled || p.value <= p.min}
-          aria-label={p.label + " −"}
+          aria-label={`${p.label} −`}
           onClick={() => p.update(p.value - 1)}
         >
           <Icon name="minus" size={16} />
@@ -45,7 +45,7 @@ function Stepper(p: Dial) {
         <button
           type="button"
           disabled={p.disabled || p.value >= p.max}
-          aria-label={p.label + " ＋"}
+          aria-label={`${p.label} ＋`}
           onClick={() => p.update(p.value + 1)}
         >
           <Icon name="plus" size={16} />
@@ -232,13 +232,19 @@ export function Lobby(p: Scene) {
       if (patch.mode === "mix" || patch.mode === "random") {
         next.sets = Math.max(2, next.sets);
         next.pace = "alternate";
-      } else if (next.pace === "alternate") next.pace = "all";
-      if (patch.mode === "random") next.shuffle = true;
+      } else if (next.pace === "alternate") {
+        next.pace = "all";
+      }
+      if (patch.mode === "random") {
+        next.shuffle = true;
+      }
     }
     if (patch.tags || patch.intersect !== undefined || patch.cap !== undefined) {
       const max = Math.max(2, poolSize(filtered(catalog, next).length, next));
       next.pairs = Math.min(max, next.pairs);
-      if (next.mode !== "interpret") next.choices = Math.min(max, next.choices);
+      if (next.mode !== "interpret") {
+        next.choices = Math.min(max, next.choices);
+      }
     }
     p.room.send({ type: "settings", settings: next });
   }

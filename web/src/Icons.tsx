@@ -1,6 +1,6 @@
 import { For } from "solid-js";
 import { type Mode, modes } from "../../shared/game.ts";
-import { modesJa, t } from "./ja.ts";
+import { modesJa } from "./ja.ts";
 
 const paths = {
   arrow: "M4 12h16m-7-7 7 7-7 7",
@@ -118,7 +118,7 @@ export function Modes(p: { mode: Mode; onChange: (m: Mode) => void; disabled?: b
               <b>{modesJa[m].title}</b>
               <small>{modesJa[m].brief}</small>
             </span>
-            <span class="chosen" aria-label={t.selected}>
+            <span class="chosen" aria-hidden="true">
               <Icon name="check" size={13} />
             </span>
           </button>
