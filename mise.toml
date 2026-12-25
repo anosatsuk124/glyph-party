@@ -1,0 +1,13 @@
+[tools]
+bun = "1.5.0"
+node = "24.24.0"
+
+[tasks.deploy]
+description = "Check, build and deploy with Wrangler"
+run = "bun install --frozen-lockfile && bun run deploy"
+
+[tasks.dev]
+run = "bun install --frozen-lockfile && bun run dev"
+
+[tasks.check]
+run = "bun install --frozen-lockfile && bun run check && bun run dry"

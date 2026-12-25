@@ -1,0 +1,34 @@
+{
+  "name": "glyph-party",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-or-later",
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "prepare:data": "bun scripts/decks.ts",
+    "dev": "bun run build && wrangler dev",
+    "web": "bun run prepare:data && vite",
+    "typecheck": "tsc -p tsconfig.web.json && tsc -p tsconfig.server.json && tsc -p tsconfig.tools.json",
+    "lint": "biome check --error-on-warnings .",
+    "format": "biome check --write .",
+    "test": "bun test tests",
+    "check": "bun run prepare:data && bun run typecheck && bun run lint && bun run test",
+    "build": "bun run prepare:data && vite build",
+    "dry": "bun run build && wrangler deploy --dry-run --outdir .wrangler/dry",
+    "deploy": "bun run check && vite build && wrangler deploy",
+    "smoke": "bun scripts/smoke.ts"
+  },
+  "dependencies": {
+    "solid-js": "^1.9.9"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@cloudflare/workers-types": "5.20261223.1",
+    "@types/bun": "1.5.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vite-plugin-solid": "2.11.17",
+    "wrangler": "4.177.0"
+  }
+}
