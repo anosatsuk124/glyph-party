@@ -42,7 +42,7 @@ export const t = {
   title: "コトバト",
   play: "遊び方",
   book: "言語図鑑",
-  tagline: "コードも、数式も、架空の言葉も。",
+  tagline: "世界の言葉も、コードも、数式も、架空の言葉も。",
   name: "ニックネーム",
   dice: "名前をランダムに選ぶ",
   newRoom: "ルームをつくる",

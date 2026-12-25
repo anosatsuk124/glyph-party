@@ -85,7 +85,7 @@ function Tags(p: { s: Settings; edit: Change; locked: boolean }) {
         </Show>
       </div>
       <div class="options">
-        <For each={keys.filter((k, i) => more() || i < 14 || p.s.tags.includes(k))}>
+        <For each={keys.filter((k, i) => more() || i < 15 || p.s.tags.includes(k))}>
           {(k) => (
             <button
               type="button"

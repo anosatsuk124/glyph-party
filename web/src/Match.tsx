@@ -302,7 +302,7 @@ function Board(p: Scene) {
               >
                 {(f) => (
                   <>
-                    <pre>{f().text}</pre>
+                    <pre dir="auto">{f().text}</pre>
                     <Show when={tile().solution}>{(info) => <b>{info().name}</b>}</Show>
                   </>
                 )}
@@ -320,7 +320,7 @@ function Board(p: Scene) {
                   <b>
                     #{n + 1}　{kindsJa[face().kind]}
                   </b>
-                  <pre>{face().text}</pre>
+                  <pre dir="auto">{face().text}</pre>
                   <Show when={p.state.tiles[n]?.solution}>{(a) => <Solution answer={a()} />}</Show>
                 </article>
               )}
