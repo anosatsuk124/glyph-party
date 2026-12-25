@@ -501,44 +501,44 @@
     "tags": ["code", "oop", "typed", "classic", "focus"],
     "samples": [
       {
-        "text": "System.out.println(14 + 3);",
+        "text": "System.out.println(\"rain\".substring(1, 3));",
         "meaning": {
-          "ja": "数値 17 を表示する"
+          "ja": "ai を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "System.out.println(14 - 3);",
+        "text": "int[] a = {4, 8, 12};\nSystem.out.println(a.length);",
         "meaning": {
-          "ja": "数値 11 を表示する"
+          "ja": "配列の長さ 3 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "System.out.println(3 * 14);",
+        "text": "System.out.println(Integer.toBinaryString(13));",
         "meaning": {
-          "ja": "数値 42 を表示する"
+          "ja": "1101 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "System.out.println((3 + 14) * 3);",
+        "text": "System.out.println(\"abc\".equals(\"ABC\"));",
         "meaning": {
-          "ja": "数値 51 を表示する"
+          "ja": "false を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "System.out.println(14 * 3 - 3);",
+        "text": "var s = new StringBuilder(\"loop\");\nSystem.out.println(s.reverse());",
         "meaning": {
-          "ja": "数値 39 を表示する"
+          "ja": "pool を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "System.out.println(14 + 3 * 3);",
+        "text": "System.out.println(java.util.stream.IntStream.range(2, 5).sum());",
         "meaning": {
-          "ja": "数値 23 を表示する"
+          "ja": "数値 9 を表示する"
         },
         "kind": "snippet"
       },
@@ -624,44 +624,44 @@
     "tags": ["code", "functional", "typed", "classic", "focus"],
     "samples": [
       {
-        "text": "main = print (19 + 3)",
+        "text": "main = print $ take 4 [1,3..]",
         "meaning": {
-          "ja": "数値 22 を表示する"
+          "ja": "[1,3,5,7] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "main = print (19 - 1)",
+        "text": "main = print [x*x | x <- [1..4], even x]",
         "meaning": {
-          "ja": "数値 18 を表示する"
+          "ja": "[4,16] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "main = print (3 * 19)",
+        "text": "main = print $ foldr (:) [] \"ab\"",
         "meaning": {
-          "ja": "数値 57 を表示する"
+          "ja": "文字列 \"ab\" を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "main = print ((1 + 19) * 3)",
+        "text": "main = print (fmap (+3) (Just 4))",
         "meaning": {
-          "ja": "数値 60 を表示する"
+          "ja": "Just 7 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "main = print (19 * 1 - 3)",
+        "text": "main = print $ zip \"ab\" [1,2]",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "[('a',1),('b',2)] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "main = print (19 + 3 * 1)",
+        "text": "main = putStrLn . reverse $ \"day\"",
         "meaning": {
-          "ja": "数値 22 を表示する"
+          "ja": "yad を表示する"
         },
         "kind": "snippet"
       },
@@ -748,44 +748,44 @@
     "tags": ["code", "oop", "systems", "typed", "classic", "focus"],
     "samples": [
       {
-        "text": "std::cout << (20 + 4) << std::endl;",
+        "text": "std::string s = \"sketch\";\nstd::cout << s.substr(2, 3);",
         "meaning": {
-          "ja": "数値 24 を表示する"
+          "ja": "etc を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "std::cout << (20 - 1) << std::endl;",
+        "text": "std::vector<int> xs{1, 5, 9};\nstd::cout << xs.back();",
         "meaning": {
-          "ja": "数値 19 を表示する"
+          "ja": "末尾の値 9 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "std::cout << (4 * 20) << std::endl;",
+        "text": "auto twice = [](int n) { return n * 2; };\nstd::cout << twice(6);",
         "meaning": {
-          "ja": "数値 80 を表示する"
+          "ja": "数値 12 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "std::cout << ((1 + 20) * 4) << std::endl;",
+        "text": "for (auto c : std::string(\"kit\")) std::cout << c << '!';",
         "meaning": {
-          "ja": "数値 84 を表示する"
+          "ja": "k!i!t! を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "std::cout << (20 * 1 - 4) << std::endl;",
+        "text": "std::cout << std::boolalpha << (4 < 3);",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "false を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "std::cout << (20 + 4 * 1) << std::endl;",
+        "text": "std::cout << std::hex << 31;",
         "meaning": {
-          "ja": "数値 24 を表示する"
+          "ja": "16 進表記の 1f を表示する"
         },
         "kind": "snippet"
       },
@@ -872,44 +872,44 @@
     "tags": ["code", "oop", "script", "classic", "focus"],
     "samples": [
       {
-        "text": "puts (16 + 5)",
+        "text": "puts %w[red blue].join(\"-\")",
         "meaning": {
-          "ja": "数値 21 を表示する"
+          "ja": "red-blue を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "puts (16 - 5)",
+        "text": "p (1..5).select(&:odd?)",
         "meaning": {
-          "ja": "数値 11 を表示する"
+          "ja": "[1, 3, 5] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "puts (5 * 16)",
+        "text": "puts \"ha\" * 3",
         "meaning": {
-          "ja": "数値 80 を表示する"
+          "ja": "hahaha を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "puts ((5 + 16) * 5)",
+        "text": "p [3, 1, 3].tally",
         "meaning": {
-          "ja": "数値 105 を表示する"
+          "ja": "{3=>2, 1=>1} を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "puts (16 * 5 - 5)",
+        "text": "puts 4.times.map { |i| i*i }.sum",
         "meaning": {
-          "ja": "数値 75 を表示する"
+          "ja": "数値 14 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "puts (16 + 5 * 5)",
+        "text": "puts \"rising\".gsub(\"i\", \"o\")",
         "meaning": {
-          "ja": "数値 41 を表示する"
+          "ja": "rosong を表示する"
         },
         "kind": "snippet"
       },
@@ -996,44 +996,44 @@
     "tags": ["code", "shell", "script", "classic", "focus"],
     "samples": [
       {
-        "text": "echo $((11 + 5))",
+        "text": "s=morning\necho \"${s:1:3}\"",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "orn を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "echo $((11 - 2))",
+        "text": "a=(cat owl bee)\necho \"${a[1]}\"",
         "meaning": {
-          "ja": "数値 9 を表示する"
+          "ja": "owl を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "echo $((5 * 11))",
+        "text": "for x in {3..1}; do printf '%s' \"$x\"; done",
         "meaning": {
-          "ja": "数値 55 を表示する"
+          "ja": "321 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "echo $(((2 + 11) * 5))",
+        "text": "unset letter\necho \"${letter:-X}\"",
         "meaning": {
-          "ja": "数値 65 を表示する"
+          "ja": "X を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "echo $((11 * 2 - 5))",
+        "text": "path=src/main.rs\necho \"${path##*/}\"",
         "meaning": {
-          "ja": "数値 17 を表示する"
+          "ja": "main.rs を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "echo $((11 + 5 * 2))",
+        "text": "[[ abc == a* ]] && echo yes",
         "meaning": {
-          "ja": "数値 21 を表示する"
+          "ja": "yes を表示する"
         },
         "kind": "snippet"
       },
@@ -1120,44 +1120,44 @@
     "tags": ["code", "functional", "oop", "typed", "modern", "focus"],
     "samples": [
       {
-        "text": "fun main() = println(8 + 2)",
+        "text": "fun main() = println((1..4).map { it * it })",
         "meaning": {
-          "ja": "数値 10 を表示する"
+          "ja": "[1, 4, 9, 16] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fun main() = println(8 - 4)",
+        "text": "fun main() = println(\"Kettle\".takeLast(3))",
         "meaning": {
-          "ja": "数値 4 を表示する"
+          "ja": "tle を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fun main() = println(2 * 8)",
+        "text": "fun main() { val x: Int? = null; println(x ?: 7) }",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "数値 7 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fun main() = println((4 + 8) * 2)",
+        "text": "fun main() = println(listOf(3, 2, 3).distinct())",
         "meaning": {
-          "ja": "数値 24 を表示する"
+          "ja": "[3, 2] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fun main() = println(8 * 4 - 2)",
+        "text": "fun main() = println((1..9 step 2).sum())",
         "meaning": {
-          "ja": "数値 30 を表示する"
+          "ja": "数値 25 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fun main() = println(8 + 2 * 4)",
+        "text": "fun main() = println(\"sea\".uppercase())",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "SEA を表示する"
         },
         "kind": "snippet"
       },
@@ -1244,44 +1244,44 @@
     "tags": ["code", "functional", "oop", "typed", "modern", "focus"],
     "samples": [
       {
-        "text": "let total: Int = 9 + 5\nprint(total)",
+        "text": "let x: Int? = nil\nprint(x ?? 42)",
         "meaning": {
-          "ja": "数値 14 を表示する"
+          "ja": "数値 42 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "let total: Int = 9 - 1\nprint(total)",
+        "text": "let nums = [1, 2, 3]\nprint(nums.map { $0 * $0 })",
         "meaning": {
-          "ja": "数値 8 を表示する"
+          "ja": "[1, 4, 9] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "let total: Int = 5 * 9\nprint(total)",
+        "text": "print(Array(1..<4))",
         "meaning": {
-          "ja": "数値 45 を表示する"
+          "ja": "[1, 2, 3] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "let total: Int = (1 + 9) * 5\nprint(total)",
+        "text": "print(String(\"apple\".reversed()))",
         "meaning": {
-          "ja": "数値 50 を表示する"
+          "ja": "elppa を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "let total: Int = 9 * 1 - 5\nprint(total)",
+        "text": "print([2, 3, 4].reduce(1, *))",
         "meaning": {
-          "ja": "数値 4 を表示する"
+          "ja": "数値 24 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "let total: Int = 9 + 5 * 1\nprint(total)",
+        "text": "let names = [\"A\", \"B\"]\nprint(names.joined(separator: \"+\"))",
         "meaning": {
-          "ja": "数値 14 を表示する"
+          "ja": "A+B を表示する"
         },
         "kind": "snippet"
       },
@@ -1368,44 +1368,44 @@
     "tags": ["code", "script", "classic", "focus"],
     "samples": [
       {
-        "text": "local total = 7 + 3\nprint(total)",
+        "text": "local a = {\"sora\", \"umi\"}\nprint(a[1])",
         "meaning": {
-          "ja": "数値 10 を表示する"
+          "ja": "sora を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "local total = 7 - 4\nprint(total)",
+        "text": "print(string.rep(\"la\", 3))",
         "meaning": {
-          "ja": "数値 3 を表示する"
+          "ja": "lalala を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "local total = 3 * 7\nprint(total)",
+        "text": "local n = 0\nfor i = 2, 8, 2 do n = n + i end\nprint(n)",
         "meaning": {
-          "ja": "数値 21 を表示する"
+          "ja": "数値 20 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "local total = (4 + 7) * 3\nprint(total)",
+        "text": "print(\"ab\" .. \"cd\")",
         "meaning": {
-          "ja": "数値 33 を表示する"
+          "ja": "abcd を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "local total = 7 * 4 - 3\nprint(total)",
+        "text": "print(#{\"one\", \"two\", \"three\"})",
         "meaning": {
-          "ja": "数値 25 を表示する"
+          "ja": "要素数 3 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "local total = 7 + 3 * 4\nprint(total)",
+        "text": "local x = nil\nprint(x or \"moon\")",
         "meaning": {
-          "ja": "数値 19 を表示する"
+          "ja": "moon を表示する"
         },
         "kind": "snippet"
       },
@@ -1491,44 +1491,44 @@
     "tags": ["code", "oop", "functional", "typed", "modern", "focus"],
     "samples": [
       {
-        "text": "Console.WriteLine(15 + 2);",
+        "text": "Console.WriteLine(string.Join(\"/\", new[] { \"a\", \"b\" }));",
         "meaning": {
-          "ja": "数値 17 を表示する"
+          "ja": "a/b を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "Console.WriteLine(15 - 3);",
+        "text": "int? score = null;\nConsole.WriteLine(score ?? -1);",
         "meaning": {
-          "ja": "数値 12 を表示する"
+          "ja": "数値 -1 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "Console.WriteLine(2 * 15);",
+        "text": "Console.WriteLine($\"[{7:D3}]\");",
         "meaning": {
-          "ja": "数値 30 を表示する"
+          "ja": "[007] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "Console.WriteLine((3 + 15) * 2);",
+        "text": "var nums = new[] { 4, 7, 3 };\nConsole.WriteLine(nums[^1]);",
         "meaning": {
-          "ja": "数値 36 を表示する"
+          "ja": "最後の要素 3 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "Console.WriteLine(15 * 3 - 2);",
+        "text": "Console.WriteLine(\"planet\"[1..4]);",
         "meaning": {
-          "ja": "数値 43 を表示する"
+          "ja": "lan を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "Console.WriteLine(15 + 2 * 3);",
+        "text": "Console.WriteLine(12 switch { < 10 => \"S\", _ => \"L\" });",
         "meaning": {
-          "ja": "数値 21 を表示する"
+          "ja": "L を表示する"
         },
         "kind": "snippet"
       },
@@ -1615,44 +1615,44 @@
     "tags": ["code", "systems", "concurrent", "typed", "modern", "focus"],
     "samples": [
       {
-        "text": "fmt.Println(12 + 2)",
+        "text": "xs := []int{5, 7, 9}\nfmt.Println(xs[1:])",
         "meaning": {
-          "ja": "数値 14 を表示する"
+          "ja": "[7 9] を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fmt.Println(12 - 5)",
+        "text": "fmt.Println(len(\"あ\"))",
         "meaning": {
-          "ja": "数値 7 を表示する"
+          "ja": "UTF-8 のバイト数 3 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "fmt.Println(2 * 12)",
+        "text": "m := map[string]int{\"one\": 1}\nfmt.Println(m[\"two\"])",
+        "meaning": {
+          "ja": "未登録のキーに対するゼロ値 0 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "fmt.Printf(\"%04d\", 18)",
+        "meaning": {
+          "ja": "0018 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "defer fmt.Print(\"A\")\nfmt.Print(\"B\")",
+        "meaning": {
+          "ja": "関数から戻るときまでに BA と表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "n := 1\nfor i := 1; i <= 4; i++ { n *= i }\nfmt.Println(n)",
         "meaning": {
           "ja": "数値 24 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "fmt.Println((5 + 12) * 2)",
-        "meaning": {
-          "ja": "数値 34 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "fmt.Println(12 * 5 - 2)",
-        "meaning": {
-          "ja": "数値 58 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "fmt.Println(12 + 2 * 5)",
-        "meaning": {
-          "ja": "数値 22 を表示する"
         },
         "kind": "snippet"
       },
@@ -1738,44 +1738,44 @@
     "tags": ["code", "science", "functional", "classic", "focus"],
     "samples": [
       {
-        "text": "print(as.integer(18 + 2))",
+        "text": "print(sum(c(1, NA, 5), na.rm = TRUE))",
         "meaning": {
-          "ja": "数値 20 を表示する"
+          "ja": "欠損値を除いた和 6 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "print(as.integer(18 - 4))",
+        "text": "x <- c(9, 4, 8)\nprint(x[x > 5])",
         "meaning": {
-          "ja": "数値 14 を表示する"
+          "ja": "9 と 8 を順に表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "print(as.integer(2 * 18))",
+        "text": "print(mean(2:6))",
         "meaning": {
-          "ja": "数値 36 を表示する"
+          "ja": "平均値 4 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "print(as.integer((4 + 18) * 2))",
+        "text": "print(paste0(\"v\", 1:3))",
         "meaning": {
-          "ja": "数値 44 を表示する"
+          "ja": "\"v1\"、\"v2\"、\"v3\" を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "print(as.integer(18 * 4 - 2))",
+        "text": "print(which(c(FALSE, TRUE, TRUE)))",
         "meaning": {
-          "ja": "数値 70 を表示する"
+          "ja": "真となる位置 2 と 3 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "print(as.integer(18 + 2 * 4))",
+        "text": "print(length(unique(c(2, 4, 2, 4, 6))))",
         "meaning": {
-          "ja": "数値 26 を表示する"
+          "ja": "異なる要素の個数 3 を表示する"
         },
         "kind": "snippet"
       },
@@ -1862,44 +1862,44 @@
     "tags": ["code", "web", "oop", "typed", "functional", "modern", "focus"],
     "samples": [
       {
-        "text": "const total: number = 14 + 2;\nconsole.log(total);",
+        "text": "type Pair = readonly [string, number];\nconst p: Pair = [\"sun\", 4];\nconsole.log(p[0]);",
         "meaning": {
-          "ja": "数値 16 を表示する"
+          "ja": "sun を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "const total: number = 14 - 5;\nconsole.log(total);",
+        "text": "const id = <T,>(x: T): T => x;\nconsole.log(id<boolean>(false));",
+        "meaning": {
+          "ja": "false を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "type User = { age?: number };\nconst u: User = {};\nconsole.log(u.age ?? 18);",
+        "meaning": {
+          "ja": "数値 18 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "const parts: string[] = [\"co\", \"de\"];\nconsole.log(parts.join(\"\"));",
+        "meaning": {
+          "ja": "code を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "function twice(x: number): number { return x * 2; }\nconsole.log(twice(7));",
+        "meaning": {
+          "ja": "数値 14 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "type Key = \"a\" | \"b\";\nconst m: Record<Key, number> = { a: 3, b: 9 };\nconsole.log(m.b);",
         "meaning": {
           "ja": "数値 9 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "const total: number = 2 * 14;\nconsole.log(total);",
-        "meaning": {
-          "ja": "数値 28 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "const total: number = (5 + 14) * 2;\nconsole.log(total);",
-        "meaning": {
-          "ja": "数値 38 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "const total: number = 14 * 5 - 2;\nconsole.log(total);",
-        "meaning": {
-          "ja": "数値 68 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "const total: number = 14 + 2 * 5;\nconsole.log(total);",
-        "meaning": {
-          "ja": "数値 24 を表示する"
         },
         "kind": "snippet"
       },
@@ -1985,44 +1985,44 @@
     "tags": ["code", "functional", "oop", "typed", "modern", "focus"],
     "samples": [
       {
-        "text": "val score: Int = 9 + 5\nprintln(score)",
+        "text": "println((1 to 4).map(_ * 2).mkString(\",\"))",
         "meaning": {
-          "ja": "数値 14 を表示する"
+          "ja": "2,4,6,8 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "val score: Int = 9 - 3\nprintln(score)",
+        "text": "val x: Option[Int] = None\nprintln(x.getOrElse(8))",
+        "meaning": {
+          "ja": "数値 8 を表示する"
+        },
+        "kind": "snippet"
+      },
+      {
+        "text": "println(List(1, 2, 3).foldLeft(0)(_ + _))",
         "meaning": {
           "ja": "数値 6 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "val score: Int = 5 * 9\nprintln(score)",
+        "text": "println(List(1, 3, 5).headOption)",
         "meaning": {
-          "ja": "数値 45 を表示する"
+          "ja": "Some(1) を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "val score: Int = (3 + 9) * 5\nprintln(score)",
+        "text": "println(Vector(\"S\", \"T\").mkString(\"-\"))",
         "meaning": {
-          "ja": "数値 60 を表示する"
+          "ja": "S-T を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "val score: Int = 9 * 3 - 5\nprintln(score)",
+        "text": "println((1 until 7).count(_ % 2 == 0))",
         "meaning": {
-          "ja": "数値 22 を表示する"
-        },
-        "kind": "snippet"
-      },
-      {
-        "text": "val score: Int = 9 + 5 * 3\nprintln(score)",
-        "meaning": {
-          "ja": "数値 24 を表示する"
+          "ja": "偶数の個数 3 を表示する"
         },
         "kind": "snippet"
       },

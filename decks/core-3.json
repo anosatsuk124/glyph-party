@@ -2737,9 +2737,9 @@
         "kind": "formula"
       },
       {
-        "text": "λx.λy.y",
+        "text": "(λf.f u) (λz.z z)",
         "meaning": {
-          "ja": "第 2 引数を返す関数"
+          "ja": "簡約すると u u になる"
         },
         "kind": "formula"
       },

@@ -3015,7 +3015,7 @@
     ]
   },
   {
-    "id": "ml",
+    "id": "fantom",
     "name": {
       "ja": "Fantom"
     },
@@ -3256,58 +3256,58 @@
     "tags": ["code", "functional", "oop", "macro", "classic", "focus"],
     "samples": [
       {
-        "text": "(format t \"~A\" (+ 24 8))",
+        "text": "(format t \"~{~A~^,~}\" '(1 3 5))",
         "meaning": {
-          "ja": "計算結果は 32"
+          "ja": "1,3,5 を表示する"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (- 18 3))",
+        "text": "(mapcar #'1+ '(4 7 9))",
         "meaning": {
-          "ja": "計算結果は 15"
+          "ja": "リスト (5 8 10) を返す"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (* 16 5))",
+        "text": "(loop for i from 1 to 4 sum (* i i))",
         "meaning": {
-          "ja": "計算結果は 80"
+          "ja": "平方和 30 を返す"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (* (+ 13 6) 3))",
+        "text": "(multiple-value-bind (q r) (floor 17 5) (list q r))",
         "meaning": {
-          "ja": "計算結果は 57"
+          "ja": "商と余りのリスト (3 2) を返す"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (+ 14 (* 8 1)))",
+        "text": "(let* ((x 2) (y (+ x 3))) (* x y))",
         "meaning": {
-          "ja": "計算結果は 22"
+          "ja": "10 を返す"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (- (* 15 3) 6))",
+        "text": "(defun square (x) (* x x))",
         "meaning": {
-          "ja": "計算結果は 39"
+          "ja": "引数を二乗する関数を定義する"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (* (- 15 8) (+ 3 1)))",
+        "text": "(reduce #'+ '(1 2 3))",
         "meaning": {
-          "ja": "計算結果は 28"
+          "ja": "要素の和 6 を返す"
         },
         "kind": "snippet"
       },
       {
-        "text": "(format t \"~A\" (+ (* 14 14) (* 3 3)))",
+        "text": "(car (cdr '(alpha beta gamma)))",
         "meaning": {
-          "ja": "計算結果は 205"
+          "ja": "2 番目のシンボル BETA を返す"
         },
         "kind": "snippet"
       },
@@ -4211,51 +4211,51 @@
         "kind": "snippet"
       },
       {
-        "text": "#eval ((21 * 1) - 4)",
+        "text": "theorem swapAnd (p q : Prop) (h : p ∧ q) : q ∧ p := ⟨h.2, h.1⟩",
         "meaning": {
-          "ja": "計算結果は 17"
+          "ja": "連言の左右を交換する定理を証明する"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval ((23 - 6) * (1 + 1))",
+        "text": "example (n : Nat) : 0 + n = n := by simp",
         "meaning": {
-          "ja": "計算結果は 34"
+          "ja": "左から 0 を足しても変わらないことを証明する"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval ((12 * 12) + (4 * 4))",
+        "text": "#eval (List.range 5).map (· * 2)",
         "meaning": {
-          "ja": "計算結果は 160"
+          "ja": "[0, 2, 4, 6, 8] に評価される"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval (20 - (8 + 1))",
+        "text": "example (P : Prop) : P → P := by\n  intro h\n  exact h",
         "meaning": {
-          "ja": "計算結果は 11"
+          "ja": "自己含意を証明する"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval ((26 + 2) * (5 + 2))",
+        "text": "#check @List.map",
         "meaning": {
-          "ja": "計算結果は 196"
+          "ja": "List.map の型を暗黙の引数も含めて確認する"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval ((23 - 8) + 3)",
+        "text": "inductive Switch where\n  | on\n  | off",
         "meaning": {
-          "ja": "計算結果は 18"
+          "ja": "2 つの構成子を持つ型を宣言する"
         },
         "kind": "snippet"
       },
       {
-        "text": "#eval (16 * (5 * 1))",
+        "text": "#eval (some 21).map (· + 1)",
         "meaning": {
-          "ja": "計算結果は 80"
+          "ja": "some 22 に評価される"
         },
         "kind": "snippet"
       },
@@ -4420,42 +4420,42 @@
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = (20 × 8)",
+        "text": "x : ℕ\nx = (20 * 8)",
         "meaning": {
           "ja": "計算結果は 160"
         },
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((20 + 4) × 3)",
+        "text": "x : ℕ\nx = ((20 + 4) * 3)",
         "meaning": {
           "ja": "計算結果は 72"
         },
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = (27 + (3 × 3))",
+        "text": "x : ℕ\nx = (27 + (3 * 3))",
         "meaning": {
           "ja": "計算結果は 36"
         },
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((15 × 3) ∸ 4)",
+        "text": "x : ℕ\nx = ((15 * 3) ∸ 4)",
         "meaning": {
           "ja": "計算結果は 41"
         },
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((24 ∸ 4) × (2 + 1))",
+        "text": "x : ℕ\nx = ((24 ∸ 4) * (2 + 1))",
         "meaning": {
           "ja": "計算結果は 60"
         },
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((18 × 18) + (7 × 7))",
+        "text": "x : ℕ\nx = ((18 * 18) + (7 * 7))",
         "meaning": {
           "ja": "計算結果は 373"
         },
@@ -4469,7 +4469,7 @@
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((26 + 1) × (5 + 2))",
+        "text": "x : ℕ\nx = ((26 + 1) * (5 + 2))",
         "meaning": {
           "ja": "計算結果は 189"
         },
@@ -4483,7 +4483,7 @@
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = (12 × (4 × 2))",
+        "text": "x : ℕ\nx = (12 * (4 * 2))",
         "meaning": {
           "ja": "計算結果は 96"
         },
@@ -4497,7 +4497,7 @@
         "kind": "snippet"
       },
       {
-        "text": "x : ℕ\nx = ((18 × 18) ∸ (4 × 4))",
+        "text": "x : ℕ\nx = ((18 * 18) ∸ (4 * 4))",
         "meaning": {
           "ja": "計算結果は 308"
         },
@@ -4671,37 +4671,37 @@
         "kind": "snippet"
       },
       {
-        "text": "?- X is ((14 * 1) - 5).",
+        "text": "?- [H|T] = [red,blue,green].",
         "meaning": {
-          "ja": "計算結果は 9"
+          "ja": "H は red、T は [blue,green] に束縛される"
         },
         "kind": "snippet"
       },
       {
-        "text": "?- X is ((26 - 3) * (3 + 1)).",
+        "text": "?- X = foo(a), X = foo(b).",
         "meaning": {
-          "ja": "計算結果は 92"
+          "ja": "定数 a と b が異なるので単一化に失敗する"
         },
         "kind": "snippet"
       },
       {
-        "text": "?- X is ((26 * 26) + (8 * 8)).",
+        "text": "?- findall(N, between(2,4,N), L).",
         "meaning": {
-          "ja": "計算結果は 740"
+          "ja": "L に [2,3,4] を集める"
         },
         "kind": "snippet"
       },
       {
-        "text": "?- X is (14 - (6 + 2)).",
+        "text": "?- X = 1 + 2.",
         "meaning": {
-          "ja": "計算結果は 6"
+          "ja": "X は未評価の項 1+2 に束縛される"
         },
         "kind": "snippet"
       },
       {
-        "text": "?- X is ((25 + 3) * (3 + 2)).",
+        "text": "?- X is 1 + 2.",
         "meaning": {
-          "ja": "計算結果は 140"
+          "ja": "X は計算済みの整数 3 に束縛される"
         },
         "kind": "snippet"
       },
